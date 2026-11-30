@@ -1,6 +1,6 @@
 ---
 source_path: "CHANGELOG.md"
-source_commit: "f621116eb"
+source_commit: "1b0179e19"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
@@ -11,6 +11,14 @@ All notable changes to this project will be documented in this file.
 The format is inspired by [Keep a Changelog](https://keepachangelog.com/) and this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
+
+## [1.0.71-beta.1] - 2026-11-30
+
+### Fixed
+
+- Fit the `dingtalk-misc` description within the Agent Skills limit so clients that enforce the limit can discover the skill (#1629).
+
+- **Network `NO_PROXY` IPv6 and environment compatibility** — accepts bracketed IPv6 literals (such as `[::1]`) and bracketed IPv6 CIDRs in bypass rules, normalizes trailing dots on hostnames, includes the configuration source in validation errors, and skips unrecognized non-standard entries from ambient `NO_PROXY`/`no_proxy` environment variables while keeping `--no-proxy`, `DWS_NO_PROXY`, and saved profiles strictly validated.
 
 ## [1.0.70] - 2026-11-26
 

@@ -1,6 +1,6 @@
 ---
 source_path: "skills/mono/references/products/oa/template/components/InnerContactField.md"
-source_commit: "f621116eb"
+source_commit: "1b0179e19"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 

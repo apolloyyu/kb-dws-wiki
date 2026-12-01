@@ -1,6 +1,6 @@
 ---
 source_path: "skills/mono/references/products/oa/oa-process-nodes.md"
-source_commit: "1b0179e19"
+source_commit: "185017b7e"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
@@ -113,7 +113,9 @@ layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 |------|---------------|-----------|------|
 | 会签 | `"ALL"` | `true` | 所有审批人都必须审批通过 |
 | 或签 | `"ALL"` | `false` | 任一审批人审批即可 |
-| 依次审批 | `"ONE_BY_ONE"` | `true` | 按顺序逐级审批 |
+| 依次审批 | `"ONE_BY_ONE"` | `false` | 按顺序逐级审批 |
+
+> 说明：`activateType: "ONE_BY_ONE"` 时，`agreeAll` 不参与运行时判定，两种取值等价；建议写 `false`，与设计器保存的口径一致。
 
 ---
 

@@ -2,15 +2,22 @@
 title: DWS CLI 组织权限管控:几层开关、各自默认值与生效时延
 maintenance: manual
 intents: cliperm
-triggers: cli 数据访问, cli数据访问, cli 使用权限, cli使用权限, cli 权限, cli权限, cli 设置, cli设置, cli 管控, cli管控, cli 开通, cli开通, 开通 cli, 开通cli, 组织总开关, agent 渠道, agent渠道, 其他渠道, 千问办公渠道, 生效范围, 申请开关, 成员权限申请, 立即申请
+triggers: cli 数据访问, cli数据访问, cli 使用权限, cli使用权限, cli 权限, cli权限, cli 设置, cli设置, cli 管控, cli管控, cli 开通, cli开通, 开通 cli, 开通cli, cli 访问管理, cli访问管理, cli 授权入口, cli授权入口, cli 授权, cli授权, 组织总开关, agent 渠道, agent渠道, 其他渠道, 千问办公渠道, 生效范围, 申请开关, 成员权限申请, 立即申请
 contract:
+  - cliperm_menu：旧文档仍写「CLI 访问管理」，现行管理入口已更名为「CLI 设置」（钉钉开发者后台 → 更多 → 基本信息 → 左侧 CLI 设置）；此为组织级后台总开关/权限管控入口，不是 `dws dev` 应用管理命令，也不是 `dws upgrade`。
   - cliperm_timing：原文只给了一个时延——Agent 渠道「生效范围」修改保存后约 5 分钟生效；组织总开关、渠道启用开关、申请开关、权限项的生效时延原文都没写，不得套用「5 分钟」。总开关重新开启后原文只说成员需重新登录授权(dws auth login)。
   - cliperm_values：渠道生效范围只有「全员可用」「部分成员可用(按部门、角色圈选)」两种；渠道能不能用由该渠道的「启用开关」决定，不是生效范围的某个取值，原文没有「全员禁止」这类取值。
 ---
 
 # DWS CLI 组织权限管控
 
-回答「CLI 怎么开通 / 成员登录提示组织已禁止 CLI 数据访问 / 生效范围怎么设 / 开了多久生效」时以本篇为准。管控原文在开放平台文档站的几篇里,本篇只把它们串起来;每条结论后的原文行逐字摘自镜像。
+回答「CLI 访问管理 / CLI 授权入口在哪 / CLI 怎么开通 / 成员登录提示组织已禁止 CLI 数据访问 / 生效范围怎么设 / 开了多久生效」时以本篇为准。管控原文在开放平台文档站的几篇里,本篇只把它们串起来;每条结论后的原文行逐字摘自镜像。
+
+## 管理入口与名称沿革
+
+- **现行入口名为「CLI 设置」**（旧文档里仍称「CLI 访问管理」，指同一后台管控入口）：需由组织管理员前往钉钉开发者后台 → 导航栏**更多** → **基本信息** → 左侧**CLI 设置**。
+  {{quote: docs/external/open-platform/dws-permission-management-guide.md | **管理入口**}}
+  {{quote: docs/external/open-platform/dingtalk-cli-performing-tasks-within.md | CLI 访问管理}}
 
 ## 管控分几层,各自默认值
 

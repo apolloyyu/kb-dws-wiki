@@ -275,8 +275,8 @@ def _intent(q):
         # 生效范围的时延套到组织总开关上、编出原文没有的取值(11-04 验收 13 道目标题新答 8 个 C)。
         # 主题词取自声明 cliperm 的 note 的 triggers;另认「CLI + 开通/权限/授权/禁止」这类问法(「CLI怎么开通」
         # 「dingtalk cli 要组织授权吗」),cli 须是独立词(client_id 不算)。
-        "cliperm": (_subject("cliperm", q, r"cli ?(?:数据访问|使用权限|权限|设置|管控)|组织总开关")
-                    or bool(re.search(r"(?<![a-z])cli(?![a-z]).{0,12}(?:开通|权限|授权|数据访问|访问个人数据|管控"
+        "cliperm": (_subject("cliperm", q, r"cli ?(?:数据访问|使用权限|权限|设置|管控|访问管理|授权入口|授权)|组织总开关")
+                    or bool(re.search(r"(?<![a-z])cli(?![a-z]).{0,12}(?:开通|权限|授权|访问管理|数据访问|访问个人数据|管控"
                                       r"|总开关|渠道开关|禁止)|(?:开通|授权|禁止|允许).{0,6}(?<![a-z])cli(?![a-z])", q))),
         "version": (any(k in q for k in ("版本", "兼容", "升级", "上线", "发布版", "还能用", "正常使用"))
                     or bool(re.search(r"\bv?\d+\.\d+(?:\.\d+)?\b", q))),
@@ -798,6 +798,8 @@ def ctx_impl(q, raw_terms, force_full=False, prev_q=""):
         hays = [keyf(r) for r in rows]
         n_rows = len(rows) or 1
         kws = _tokenize(kws, hays)
+        # 裸词 cli/dws 是工具总称，不应靠 IDF 把 desc 含 "升级 DWS CLI" 的 `dws upgrade` 顶成首卡
+        kws = [w for w in kws if w not in ("cli", "dws")]
         if not kws:
             return []
         wt = {}
@@ -955,7 +957,11 @@ def ctx_impl(q, raw_terms, force_full=False, prev_q=""):
     top_score, top_kind, top_row, top_family = choices[0] if choices else (0, "", None, [])
     top_key = ((top_row["cmd"].strip()) if top_kind == "command" else
                (f"{top_row.get('product', '')} {top_row['cmd']}".strip()) if top_row else "")
-    top_card = _read_card(top_kind, top_key) if cards_enabled and top_row else None
+    _upgrade_intent = bool(re.search(r"upgrade|升级|更新到最新|最新版本", q, re.I))
+    if top_row and top_kind == "command" and top_row.get("cmd", "").strip() == "upgrade" and not _upgrade_intent:
+        top_card = None
+    else:
+        top_card = _read_card(top_kind, top_key) if cards_enabled and top_row else None
     # 卡片只回答命令契约；支持性、因果、校验、机制、数值、报错、枚举、版本、
     # 语义后果与未闭合输入必须保留正文/notes，不能由“命令存在”直接推出结论。
     card_blocked = any(intent[k] for k in
@@ -1078,7 +1084,7 @@ def ctx_impl(q, raw_terms, force_full=False, prev_q=""):
         if owned_scores[0][0] > 0:
             owned_external = owned_scores[0][2]
     first_external = docs_hits[0] if docs_hits and docs_hits[0]["path"].startswith("docs/external/") else None
-    ext_doc = first_external or owned_external
+    ext_doc = owned_external or first_external
     ext_added = bool(ext_doc and ext_doc not in body_docs)
     if ext_added:
         body_docs = body_docs + [ext_doc]

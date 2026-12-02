@@ -6,7 +6,7 @@ usage: dws chat group members
 description: List members of a group chat; can also be used against the current user to enumerate their groups' members.
 example: dws chat group members --id <openconversation_id>
 use_when: When the agent needs the roster of a group before mentioning, removing, or auditing members.
-source: internal/helpers/chat.go:3759
+source: internal/helpers/chat.go:3840
 visible_flags: 2
 
 ## Flags
@@ -15,8 +15,8 @@ visible_flags: 2
 
 ## Related
 - dws chat group audit-join-validation
+- dws chat group batch-audit-join-validation
 - dws chat group bots
 - dws chat group create
 - dws chat group dismiss
 - dws chat group get-by-group-id
-- dws chat group get-info-by-invite-url

@@ -6,7 +6,7 @@ usage: dws chat group create
 description: Create a new internal group chat with a set of initial members.
 example: dws chat group create --name "Q1 项目冲刺群" --users userId1,userId2,userId3
 use_when: When the agent needs to spin up a dedicated group for a new project, incident, or discussion thread.
-source: internal/helpers/chat.go:3600
+source: internal/helpers/chat.go:3681
 visible_flags: 3
 
 ## Flags
@@ -16,8 +16,8 @@ visible_flags: 3
 
 ## Related
 - dws chat group audit-join-validation
+- dws chat group batch-audit-join-validation
 - dws chat group bots
 - dws chat group dismiss
 - dws chat group get-by-group-id
 - dws chat group get-info-by-invite-url
-- dws chat group get-mute-config

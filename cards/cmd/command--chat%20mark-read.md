@@ -5,7 +5,7 @@ completeness: full
 usage: dws chat mark-read
 description: 标记消息已读
 example: dws chat mark-read --conversation-id <openConversationId> --message-id <openMessageId>
-source: internal/helpers/chat.go:11016
+source: internal/helpers/chat.go:11233
 visible_flags: 2
 
 ## Flags
@@ -13,9 +13,9 @@ visible_flags: 2
 - --message-id <String> required: 消息 openMessageId (必填)
 
 ## Related
+- dws chat +messages-resource-folder
 - dws chat bot
 - dws chat category
 - dws chat chmod
 - dws chat clear-all-red-point
 - dws chat clear-messages
-- dws chat clear-red-point

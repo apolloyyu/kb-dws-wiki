@@ -6,6 +6,8 @@
 {"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/chatmsg.go | func richItemTexts(node any) []string", "ok": true, "detail": "", "line": 1312}
 {"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/decrypt.go | DecryptChatMessageItems decrypts encrypted message items in place before", "ok": true, "detail": "", "line": 65}
 {"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/decrypt.go | messageDecryptClient == nil || messageDecryptClient.BackendReady == nil", "ok": true, "detail": "", "line": 73}
+{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | **管理入口**", "ok": true, "detail": "", "line": 35}
+{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dingtalk-cli-performing-tasks-within.md | CLI 访问管理", "ok": true, "detail": "", "line": 144}
 {"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | 「DWS CLI管理」卡片右上角开关", "ok": true, "detail": "", "line": 55}
 {"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | 当组织总开关关闭时，该组织成员没有CLI的使用权限", "ok": true, "detail": "", "line": 59}
 {"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | 与钉钉深度集成，开箱即用，默认开启", "ok": true, "detail": "", "line": 43}
@@ -36,7 +38,7 @@
 {"note": "digital-employee.md", "kind": "quote", "arg": "docs/skills/dingtalk-tag.md | 不要回退到机器人创建流程", "ok": true, "detail": "", "line": 53}
 {"note": "digital-employee.md", "kind": "absent", "arg": "robotcode @ internal/helpers/deap_agent*.go", "ok": true, "detail": "", "line": 0}
 {"note": "event-system.md", "kind": "code", "arg": "internal/event/bus/lockfile.go | func Acquire(path string)", "ok": true, "detail": "", "line": 71}
-{"note": "event-system.md", "kind": "code", "arg": "internal/app/event_command.go | 仅 --foreground 模式生效：跳过单实例锁", "ok": true, "detail": "", "line": 370}
+{"note": "event-system.md", "kind": "code", "arg": "internal/app/event_command.go | 仅 --foreground 模式生效：跳过单实例锁", "ok": true, "detail": "", "line": 395}
 {"note": "event-system.md", "kind": "code", "arg": "internal/event/source/personal.go | emit(raw)", "ok": true, "detail": "", "line": 364}
 {"note": "event-system.md", "kind": "code", "arg": "internal/event/source/personal.go | resp := payload.NewSuccessDataFrameResponse()", "ok": true, "detail": "", "line": 342}
 {"note": "event-system.md", "kind": "code", "arg": "internal/event/source/personal.go | personal source: write ack:", "ok": true, "detail": "", "line": 370}
@@ -56,7 +58,7 @@
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/transport/client.go | defaultMaxRetries    = 1", "ok": true, "detail": "", "line": 71}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/transport/client.go | statusCode == http.StatusTooManyRequests || statusCode >= http.StatusInternalServerError", "ok": true, "detail": "", "line": 1029}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/runner.go | \"business_error\",", "ok": true, "detail": "", "line": 1042}
-{"note": "rate-limit-and-backend.md", "kind": "quote", "arg": "docs/products/chat.md | `--page-delay` 默认 200ms", "ok": true, "detail": "", "line": 32}
+{"note": "rate-limit-and-backend.md", "kind": "quote", "arg": "docs/products/chat.md | `--page-delay` 默认 200ms", "ok": true, "detail": "", "line": 33}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/helpers/devapp_connect.go | \"user-rate-limit\", 20", "ok": true, "detail": "", "line": 624}
 {"note": "rate-limit-and-backend.md", "kind": "absent", "arg": "x-ratelimit @ internal/transport/*.go !_test.go", "ok": true, "detail": "", "line": 0}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/shortcut/chat/active_conversations_result.go | details[\"retryAfter\"]", "ok": true, "detail": "", "line": 164}

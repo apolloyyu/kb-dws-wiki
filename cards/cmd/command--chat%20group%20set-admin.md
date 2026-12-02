@@ -5,7 +5,7 @@ completeness: full
 usage: dws chat group set-admin
 description: 设置 / 取消群管理员
 example: dws chat group set-admin --conversation-id <openConversationId> --users userId1,userId2
-source: internal/helpers/chat.go:8912
+source: internal/helpers/chat.go:9019
 visible_flags: 4
 
 ## Flags
@@ -16,8 +16,8 @@ visible_flags: 4
 
 ## Related
 - dws chat group audit-join-validation
+- dws chat group batch-audit-join-validation
 - dws chat group bots
 - dws chat group create
 - dws chat group dismiss
 - dws chat group get-by-group-id
-- dws chat group get-info-by-invite-url

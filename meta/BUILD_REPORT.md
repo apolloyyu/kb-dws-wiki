@@ -1,10 +1,10 @@
 # 构建对账
 
-- 源码 commit:185017b7e
+- 源码 commit:ac3ade488
 - 镜像文件:238
-- 主命令:1305(带 flags:958,归属未定:195)
-- shortcuts:502
-- 答案卡:1807(full:1336,73.9%;partial:471)
+- 主命令:1315(带 flags:962,归属未定:201)
+- shortcuts:506
+- 答案卡:1821(full:1342,73.7%;partial:479)
 - 文档索引:252 篇
 
 ## 归属未定(退回源码 grep,不影响存在性判断)
@@ -15,6 +15,9 @@
 - agoal strategy
 - agoal user
 - aitable advperm
+- aitable app inspect
+- aitable app page
+- aitable app page list-readonly
 - aitable attachment
 - aitable base
 - aitable chart
@@ -60,6 +63,7 @@
 - calendar event
 - calendar participant
 - calendar room
+- chat +messages-resource-folder
 - chat bot
 - chat category
 - chat conversation-file
@@ -185,7 +189,9 @@
 - plugin config
 - report
 - report entry
+- report entry submit --scheduled-send-time
 - report outbox
+- report scheduled
 - report template
 - sheet chart
 - sheet cond-format

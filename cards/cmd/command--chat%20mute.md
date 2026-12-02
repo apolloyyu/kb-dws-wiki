@@ -5,7 +5,7 @@ completeness: full
 usage: dws chat mute
 description: 会话消息免打扰
 example: dws chat mute --conversation-id <openConversationId>
-source: internal/helpers/chat.go:8202
+source: internal/helpers/chat.go:8309
 visible_flags: 4
 
 ## Flags
@@ -15,9 +15,9 @@ visible_flags: 4
 - --off <Bool>: 关闭免打扰（不传则开启免打扰）
 
 ## Related
+- dws chat +messages-resource-folder
 - dws chat bot
 - dws chat category
 - dws chat chmod
 - dws chat clear-all-red-point
 - dws chat clear-messages
-- dws chat clear-red-point

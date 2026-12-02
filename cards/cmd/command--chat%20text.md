@@ -13,9 +13,9 @@ partial_reason: unverified_flags,missing_description,missing_source
 - none
 
 ## Related
+- dws chat +messages-resource-folder
 - dws chat bot
 - dws chat category
 - dws chat chmod
 - dws chat clear-all-red-point
 - dws chat clear-messages
-- dws chat clear-red-point

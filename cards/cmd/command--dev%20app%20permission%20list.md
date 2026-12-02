@@ -4,7 +4,7 @@ kind: command
 completeness: partial
 usage: dws dev app permission list
 description: —
-source: internal/helpers/devapp.go:1055
+source: internal/helpers/devapp.go:1056
 visible_flags: 6
 partial_reason: missing_description
 

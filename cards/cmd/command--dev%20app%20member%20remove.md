@@ -4,7 +4,7 @@ kind: command
 completeness: partial
 usage: dws dev app member remove
 description: —
-source: internal/helpers/devapp.go:1250
+source: internal/helpers/devapp.go:1251
 visible_flags: 3
 partial_reason: missing_description
 

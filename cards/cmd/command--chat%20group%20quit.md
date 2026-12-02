@@ -5,7 +5,7 @@ completeness: full
 usage: dws chat group quit
 description: 退出群聊
 example: dws chat group quit --conversation-id <openConversationId>
-source: internal/helpers/chat.go:8257
+source: internal/helpers/chat.go:8262
 visible_flags: 1
 
 ## Flags

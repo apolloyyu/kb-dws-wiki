@@ -4,7 +4,7 @@ kind: command
 completeness: partial
 usage: dws dev app credentials get
 description: —
-source: internal/helpers/devapp.go:675
+source: internal/helpers/devapp.go:676
 visible_flags: 1
 partial_reason: missing_description
 

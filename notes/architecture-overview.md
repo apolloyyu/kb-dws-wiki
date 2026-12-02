@@ -21,6 +21,8 @@ source_refs: cmd/main.go, internal/app/root.go, internal/app/schema_source_regis
 - `NewSchemaSourceRootCommand`(约 L783)构建 Schema 装配专用的声明树;
 - 二者汇聚于 `newRootCommandWithMode`;
 - `PersistentPreRunE` 中消费网络覆盖参数并经 `configureNetworkInvocation` 装配网络调用;`PersistentPostRunE` 与退出清理回调都会关闭 `flags.network`; （来源：`internal/app/root.go:931-946`、`internal/app/root.go:1027-1033`、`internal/app/root.go:1123-1131`、`internal/app/root.go:1152-1158`）
+- `PersistentPreRunE` 另经 `consumeTokenInvocationFlag` 消费 `--token` 标志(仅在显式传入时保留 `flags.Token`,并复位 `Changed`),auth exchange/provider login/OIDC exchange 命令会提前单独消费 token 标志;执行前经 `withMessageCryptoAuthContext` 将 `flags.Token` 与 `flags.ClientID` 注入执行上下文。
+- `PersistentPostRunE` 的 defer 清理在关闭 `flags.network` 之前先清空 `flags.Token`。 （来源：`internal/app/root.go:840-866`、`internal/app/root.go:1087-1093`、`internal/app/root.go:1103-1109`、`internal/app/root.go:1175-1184`）
 - 约 L930–958 挂载 `cli.NewSchemaCommand()`、`cli.NewMCPCommand()`,以及 auth/profile/skill/config/doctor 等 utility 命令。
 - 其中 config 命令改由 `newConfigCommand(flags)` 构建,接收全局 `GlobalFlags`; （来源：`internal/app/root.go:1248-1254`）
 

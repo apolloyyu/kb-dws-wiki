@@ -1,6 +1,6 @@
 ---
 source_path: "docs/deap-agent-skill-mcp.md"
-source_commit: "f621116eb"
+source_commit: "185017b7e"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 

@@ -1,6 +1,6 @@
 ---
 source_path: "skills/mono/references/products/oa/template/nodes/approver.md"
-source_commit: "f621116eb"
+source_commit: "185017b7e"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
@@ -39,7 +39,9 @@ layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 |---------|---------------|-----------|------|
 | 会签 | `"ALL"` | `true` | 所有审批人同时收到，全部同意才通过 |
 | 或签 | `"ALL"` | `false` | 所有审批人同时收到，任一同意即通过 |
-| 依次审批 | `"ONE_BY_ONE"` | `true` | 按顺序逐个审批，全部同意才通过 |
+| 依次审批 | `"ONE_BY_ONE"` | `false` | 按顺序逐个审批，全部同意才通过 |
+
+> 说明：`activateType: "ONE_BY_ONE"` 时，`agreeAll` 不参与运行时判定，两种取值等价；建议写 `false`，与设计器保存的口径一致。
 
 ## 支持的选人规则
 

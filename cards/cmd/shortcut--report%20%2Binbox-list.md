@@ -17,4 +17,6 @@ visible_flags: 5
 ## Related
 - dws report +outbox-list
 - dws report +report-latest
+- dws report +scheduled-cancel
+- dws report +scheduled-list
 - dws report +template-search

@@ -14,3 +14,5 @@ visible_flags: 1
 - dws report +inbox-list
 - dws report +outbox-list
 - dws report +report-latest
+- dws report +scheduled-cancel
+- dws report +scheduled-list

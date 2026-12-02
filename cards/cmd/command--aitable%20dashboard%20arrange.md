@@ -5,7 +5,7 @@ completeness: full
 usage: dws aitable dashboard arrange
 description: 统一按行重排仪表盘图表位置和尺寸
 example: dws aitable dashboard arrange --base-id BASE_ID --dashboard-id DASHBOARD_ID
-source: internal/helpers/aitable.go:8094
+source: internal/helpers/aitable.go:8099
 visible_flags: 4
 
 ## Flags

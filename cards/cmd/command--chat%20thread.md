@@ -11,9 +11,9 @@ visible_flags: 0
 - none
 
 ## Related
+- dws chat +messages-resource-folder
 - dws chat bot
 - dws chat category
 - dws chat chmod
 - dws chat clear-all-red-point
 - dws chat clear-messages
-- dws chat clear-red-point

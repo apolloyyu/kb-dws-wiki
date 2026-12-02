@@ -6,7 +6,7 @@ usage: dws report template detail
 description: Retrieve the detailed schema of a report template by name, including required fields.
 example: dws report template detail --name <templateName>
 use_when: When the agent needs to know a template's field structure before calling `report create`.
-source: internal/helpers/report.go:177
+source: internal/helpers/report.go:186
 visible_flags: 1
 
 ## Flags

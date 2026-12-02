@@ -5,7 +5,7 @@ completeness: full
 usage: dws report entry stats
 description: 读取单份日报的已读统计
 example: dws report entry stats --report-id <reportId>
-source: internal/helpers/report.go:236
+source: internal/helpers/report.go:245
 visible_flags: 1
 
 ## Flags

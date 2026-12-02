@@ -6,7 +6,7 @@ usage: dws chat list-top-conversations
 description: Fetch the list of conversations the current user has pinned to the top of their chat list.
 example: dws chat list-top-conversations --limit 1000
 use_when: When the agent needs to prioritize the user's most important conversations in a summary or dashboard.
-source: internal/helpers/chat.go:5244
+source: internal/helpers/chat.go:5338
 visible_flags: 3
 
 ## Flags
@@ -15,9 +15,9 @@ visible_flags: 3
 - --exclude-muted <Bool>: 是否排除已设置免打扰的会话（默认 false）
 
 ## Related
+- dws chat +messages-resource-folder
 - dws chat bot
 - dws chat category
 - dws chat chmod
 - dws chat clear-all-red-point
 - dws chat clear-messages
-- dws chat clear-red-point

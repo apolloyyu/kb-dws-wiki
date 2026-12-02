@@ -5,7 +5,7 @@ completeness: full
 usage: dws chat group list-join-validations
 description: 分页拉取入群验证记录
 example: dws chat group list-join-validations
-source: internal/helpers/chat.go:10312
+source: internal/helpers/chat.go:10419
 visible_flags: 2
 
 ## Flags
@@ -14,8 +14,8 @@ visible_flags: 2
 
 ## Related
 - dws chat group audit-join-validation
+- dws chat group batch-audit-join-validation
 - dws chat group bots
 - dws chat group create
 - dws chat group dismiss
 - dws chat group get-by-group-id
-- dws chat group get-info-by-invite-url

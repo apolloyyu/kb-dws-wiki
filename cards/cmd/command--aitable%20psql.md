@@ -20,7 +20,7 @@ visible_flags: 8
 ## Related
 - dws aitable advperm
 - dws aitable app
+- dws aitable ask
 - dws aitable attachment
 - dws aitable base
 - dws aitable chart
-- dws aitable comment

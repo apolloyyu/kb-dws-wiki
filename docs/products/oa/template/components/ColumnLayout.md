@@ -1,6 +1,6 @@
 ---
 source_path: "skills/mono/references/products/oa/template/components/ColumnLayout.md"
-source_commit: "185017b7e"
+source_commit: "ac3ade488"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 

@@ -14,7 +14,7 @@ visible_flags: 7
 - --format <String>: 导出格式
 - --table-id <String>: Table ID（scope=table/view 时）
 - --view-id <String>: View ID（scope=view 时）
-- --timeout-ms <Int>: 同步等待超时（毫秒，可选）
+- --timeout-ms <Int>: 单次等待超时（毫秒）；未指定时默认 5000ms 并按 --timeout 自动续等（可选）
 
 ## Related
 - dws aitable +advperm-disable

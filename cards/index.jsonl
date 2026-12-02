@@ -49,6 +49,10 @@
 {"completeness": "partial", "key": "aitable advperm role-query-user", "kind": "command", "path": "cards/cmd/command--aitable%20advperm%20role-query-user.md", "product": "aitable"}
 {"completeness": "full", "key": "aitable advperm role-update", "kind": "command", "path": "cards/cmd/command--aitable%20advperm%20role-update.md", "product": "aitable"}
 {"completeness": "full", "key": "aitable app", "kind": "command", "path": "cards/cmd/command--aitable%20app.md", "product": "aitable"}
+{"completeness": "partial", "key": "aitable app inspect", "kind": "command", "path": "cards/cmd/command--aitable%20app%20inspect.md", "product": "aitable"}
+{"completeness": "partial", "key": "aitable app page", "kind": "command", "path": "cards/cmd/command--aitable%20app%20page.md", "product": "aitable"}
+{"completeness": "partial", "key": "aitable app page list-readonly", "kind": "command", "path": "cards/cmd/command--aitable%20app%20page%20list-readonly.md", "product": "aitable"}
+{"completeness": "full", "key": "aitable ask", "kind": "command", "path": "cards/cmd/command--aitable%20ask.md", "product": "aitable"}
 {"completeness": "partial", "key": "aitable attachment", "kind": "command", "path": "cards/cmd/command--aitable%20attachment.md", "product": "aitable"}
 {"completeness": "full", "key": "aitable attachment remove", "kind": "command", "path": "cards/cmd/command--aitable%20attachment%20remove.md", "product": "aitable"}
 {"completeness": "full", "key": "aitable attachment upload", "kind": "command", "path": "cards/cmd/command--aitable%20attachment%20upload.md", "product": "aitable"}
@@ -327,6 +331,7 @@
 {"completeness": "full", "key": "calendar room list-groups", "kind": "command", "path": "cards/cmd/command--calendar%20room%20list-groups.md", "product": "calendar"}
 {"completeness": "full", "key": "calendar room search", "kind": "command", "path": "cards/cmd/command--calendar%20room%20search.md", "product": "calendar"}
 {"completeness": "full", "key": "chat", "kind": "command", "path": "cards/cmd/command--chat.md", "product": "chat"}
+{"completeness": "partial", "key": "chat +messages-resource-folder", "kind": "command", "path": "cards/cmd/command--chat%20%2Bmessages-resource-folder.md", "product": "chat"}
 {"completeness": "partial", "key": "chat bot", "kind": "command", "path": "cards/cmd/command--chat%20bot.md", "product": "chat"}
 {"completeness": "full", "key": "chat bot find", "kind": "command", "path": "cards/cmd/command--chat%20bot%20find.md", "product": "chat"}
 {"completeness": "full", "key": "chat bot search", "kind": "command", "path": "cards/cmd/command--chat%20bot%20search.md", "product": "chat"}
@@ -358,6 +363,7 @@
 {"completeness": "full", "key": "chat emotion send", "kind": "command", "path": "cards/cmd/command--chat%20emotion%20send.md", "product": "chat"}
 {"completeness": "partial", "key": "chat group", "kind": "command", "path": "cards/cmd/command--chat%20group.md", "product": "chat"}
 {"completeness": "partial", "key": "chat group audit-join-validation", "kind": "command", "path": "cards/cmd/command--chat%20group%20audit-join-validation.md", "product": "chat"}
+{"completeness": "partial", "key": "chat group batch-audit-join-validation", "kind": "command", "path": "cards/cmd/command--chat%20group%20batch-audit-join-validation.md", "product": "chat"}
 {"completeness": "full", "key": "chat group bots", "kind": "command", "path": "cards/cmd/command--chat%20group%20bots.md", "product": "chat"}
 {"completeness": "full", "key": "chat group create", "kind": "command", "path": "cards/cmd/command--chat%20group%20create.md", "product": "chat"}
 {"completeness": "full", "key": "chat group dismiss", "kind": "command", "path": "cards/cmd/command--chat%20group%20dismiss.md", "product": "chat"}
@@ -1112,11 +1118,15 @@
 {"completeness": "full", "key": "report entry get", "kind": "command", "path": "cards/cmd/command--report%20entry%20get.md", "product": "report"}
 {"completeness": "full", "key": "report entry stats", "kind": "command", "path": "cards/cmd/command--report%20entry%20stats.md", "product": "report"}
 {"completeness": "full", "key": "report entry submit", "kind": "command", "path": "cards/cmd/command--report%20entry%20submit.md", "product": "report"}
+{"completeness": "partial", "key": "report entry submit --scheduled-send-time", "kind": "command", "path": "cards/cmd/command--report%20entry%20submit%20--scheduled-send-time.md", "product": "report"}
 {"completeness": "full", "key": "report inbox", "kind": "command", "path": "cards/cmd/command--report%20inbox.md", "product": "report"}
 {"completeness": "full", "key": "report inbox list", "kind": "command", "path": "cards/cmd/command--report%20inbox%20list.md", "product": "report"}
 {"completeness": "full", "key": "report list", "kind": "command", "path": "cards/cmd/command--report%20list.md", "product": "report"}
 {"completeness": "partial", "key": "report outbox", "kind": "command", "path": "cards/cmd/command--report%20outbox.md", "product": "report"}
 {"completeness": "full", "key": "report outbox list", "kind": "command", "path": "cards/cmd/command--report%20outbox%20list.md", "product": "report"}
+{"completeness": "partial", "key": "report scheduled", "kind": "command", "path": "cards/cmd/command--report%20scheduled.md", "product": "report"}
+{"completeness": "partial", "key": "report scheduled cancel", "kind": "command", "path": "cards/cmd/command--report%20scheduled%20cancel.md", "product": "report"}
+{"completeness": "full", "key": "report scheduled list", "kind": "command", "path": "cards/cmd/command--report%20scheduled%20list.md", "product": "report"}
 {"completeness": "full", "key": "report sent", "kind": "command", "path": "cards/cmd/command--report%20sent.md", "product": "report"}
 {"completeness": "full", "key": "report stats", "kind": "command", "path": "cards/cmd/command--report%20stats.md", "product": "report"}
 {"completeness": "partial", "key": "report template", "kind": "command", "path": "cards/cmd/command--report%20template.md", "product": "report"}
@@ -1504,6 +1514,7 @@
 {"completeness": "full", "key": "chat +category-rename", "kind": "shortcut", "path": "cards/cmd/shortcut--chat%20%2Bcategory-rename.md", "product": "chat"}
 {"completeness": "full", "key": "chat +chat-add-bot", "kind": "shortcut", "path": "cards/cmd/shortcut--chat%20%2Bchat-add-bot.md", "product": "chat"}
 {"completeness": "full", "key": "chat +chat-audit-join", "kind": "shortcut", "path": "cards/cmd/shortcut--chat%20%2Bchat-audit-join.md", "product": "chat"}
+{"completeness": "full", "key": "chat +chat-batch-audit-join", "kind": "shortcut", "path": "cards/cmd/shortcut--chat%20%2Bchat-batch-audit-join.md", "product": "chat"}
 {"completeness": "full", "key": "chat +chat-bots", "kind": "shortcut", "path": "cards/cmd/shortcut--chat%20%2Bchat-bots.md", "product": "chat"}
 {"completeness": "full", "key": "chat +chat-create", "kind": "shortcut", "path": "cards/cmd/shortcut--chat%20%2Bchat-create.md", "product": "chat"}
 {"completeness": "full", "key": "chat +chat-dismiss", "kind": "shortcut", "path": "cards/cmd/shortcut--chat%20%2Bchat-dismiss.md", "product": "chat"}
@@ -1577,6 +1588,7 @@
 {"completeness": "full", "key": "chat +messages-remove-text-emotion", "kind": "shortcut", "path": "cards/cmd/shortcut--chat%20%2Bmessages-remove-text-emotion.md", "product": "chat"}
 {"completeness": "partial", "key": "chat +messages-reply", "kind": "shortcut", "path": "cards/cmd/shortcut--chat%20%2Bmessages-reply.md", "product": "chat"}
 {"completeness": "full", "key": "chat +messages-resource-download", "kind": "shortcut", "path": "cards/cmd/shortcut--chat%20%2Bmessages-resource-download.md", "product": "chat"}
+{"completeness": "full", "key": "chat +messages-resource-folder", "kind": "shortcut", "path": "cards/cmd/shortcut--chat%20%2Bmessages-resource-folder.md", "product": "chat"}
 {"completeness": "full", "key": "chat +messages-resource-url", "kind": "shortcut", "path": "cards/cmd/shortcut--chat%20%2Bmessages-resource-url.md", "product": "chat"}
 {"completeness": "partial", "key": "chat +messages-send", "kind": "shortcut", "path": "cards/cmd/shortcut--chat%20%2Bmessages-send.md", "product": "chat"}
 {"completeness": "full", "key": "chat +messages-send-by-bot", "kind": "shortcut", "path": "cards/cmd/shortcut--chat%20%2Bmessages-send-by-bot.md", "product": "chat"}
@@ -1777,6 +1789,8 @@
 {"completeness": "full", "key": "report +inbox-list", "kind": "shortcut", "path": "cards/cmd/shortcut--report%20%2Binbox-list.md", "product": "report"}
 {"completeness": "full", "key": "report +outbox-list", "kind": "shortcut", "path": "cards/cmd/shortcut--report%20%2Boutbox-list.md", "product": "report"}
 {"completeness": "full", "key": "report +report-latest", "kind": "shortcut", "path": "cards/cmd/shortcut--report%20%2Breport-latest.md", "product": "report"}
+{"completeness": "full", "key": "report +scheduled-cancel", "kind": "shortcut", "path": "cards/cmd/shortcut--report%20%2Bscheduled-cancel.md", "product": "report"}
+{"completeness": "full", "key": "report +scheduled-list", "kind": "shortcut", "path": "cards/cmd/shortcut--report%20%2Bscheduled-list.md", "product": "report"}
 {"completeness": "full", "key": "report +template-search", "kind": "shortcut", "path": "cards/cmd/shortcut--report%20%2Btemplate-search.md", "product": "report"}
 {"completeness": "full", "key": "sheet +list-sheets", "kind": "shortcut", "path": "cards/cmd/shortcut--sheet%20%2Blist-sheets.md", "product": "sheet"}
 {"completeness": "full", "key": "sheet +read", "kind": "shortcut", "path": "cards/cmd/shortcut--sheet%20%2Bread.md", "product": "sheet"}

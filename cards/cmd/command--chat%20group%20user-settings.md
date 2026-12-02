@@ -14,8 +14,8 @@ partial_reason: unverified_flags,missing_description,missing_source
 
 ## Related
 - dws chat group audit-join-validation
+- dws chat group batch-audit-join-validation
 - dws chat group bots
 - dws chat group create
 - dws chat group dismiss
 - dws chat group get-by-group-id
-- dws chat group get-info-by-invite-url

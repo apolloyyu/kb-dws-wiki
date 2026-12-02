@@ -5,7 +5,7 @@ completeness: full
 usage: dws chat group set-history
 description: 设置新成员入群可查看历史消息选项
 example: dws chat group set-history --conversation-id <openConversationId> --option RECENT_100
-source: internal/helpers/chat.go:9695
+source: internal/helpers/chat.go:9802
 visible_flags: 2
 
 ## Flags
@@ -14,8 +14,8 @@ visible_flags: 2
 
 ## Related
 - dws chat group audit-join-validation
+- dws chat group batch-audit-join-validation
 - dws chat group bots
 - dws chat group create
 - dws chat group dismiss
 - dws chat group get-by-group-id
-- dws chat group get-info-by-invite-url

@@ -5,7 +5,7 @@ completeness: partial
 usage: dws chat list-all-conversations
 description: 分页获取当前用户的全部会话列表
 example: dws chat list-all-conversations
-source: internal/helpers/chat.go:10886
+source: internal/helpers/chat.go:11103
 visible_flags: 3
 partial_reason: unverified_flags
 
@@ -15,9 +15,9 @@ partial_reason: unverified_flags
 - --exclude-muted <Bool>: 是否排除已免打扰会话（默认 false）
 
 ## Related
+- dws chat +messages-resource-folder
 - dws chat bot
 - dws chat category
 - dws chat chmod
 - dws chat clear-all-red-point
 - dws chat clear-messages
-- dws chat clear-red-point

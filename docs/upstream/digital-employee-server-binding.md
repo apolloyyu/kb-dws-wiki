@@ -1,6 +1,6 @@
 ---
 source_path: "docs/digital-employee-server-binding.md"
-source_commit: "ac3ade488"
+source_commit: "d16ee1e4"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 

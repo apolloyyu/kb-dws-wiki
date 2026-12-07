@@ -5,7 +5,7 @@ completeness: partial
 usage: dws chat thread send
 description: Publish a new topic.
 use_when: When the agent needs to create a new top-level discussion.
-source: internal/helpers/chat.go:4295
+source: internal/helpers/chat.go:4260
 visible_flags: 15
 partial_reason: unverified_flags,too_many_flags:15,empty_flag_name
 

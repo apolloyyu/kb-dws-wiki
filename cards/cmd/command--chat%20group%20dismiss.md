@@ -5,7 +5,7 @@ completeness: full
 usage: dws chat group dismiss
 description: 解散群聊
 example: dws chat group dismiss --conversation-id <openConversationId>
-source: internal/helpers/chat.go:9749
+source: internal/helpers/chat.go:9714
 visible_flags: 1
 
 ## Flags

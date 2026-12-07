@@ -6,7 +6,7 @@ usage: dws chat search [query]
 description: Search group conversations the user belongs to by group name keyword; optional `--group-type INTERNAL/EXTERNAL/NORMAL` filter.
 example: dws chat search --query "项目冲刺"
 use_when: When the agent needs to resolve a group name to a conversation ID.
-source: internal/helpers/chat.go:2195
+source: internal/helpers/chat.go:2160
 visible_flags: 5
 
 ## Flags

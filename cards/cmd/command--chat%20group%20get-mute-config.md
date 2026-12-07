@@ -5,7 +5,7 @@ completeness: full
 usage: dws chat group get-mute-config
 description: 查询群用户禁言配置
 example: dws chat group get-mute-config --conversation-id <openConversationId>
-source: internal/helpers/chat.go:8806
+source: internal/helpers/chat.go:8771
 visible_flags: 2
 
 ## Flags

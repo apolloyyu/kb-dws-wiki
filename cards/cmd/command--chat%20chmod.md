@@ -5,7 +5,7 @@ completeness: full
 usage: dws chat chmod <scope>
 description: 授予 chat 高风险操作权限
 example: dws chat chmod chat.message:send --agentCode agt-wukong-xxxx --grant-type timed --ttl 24h --permParam openCid=cidXXXXXXXXXX
-source: internal/helpers/chat.go:3436
+source: internal/helpers/chat.go:3487
 visible_flags: 9
 
 ## Flags
@@ -20,9 +20,9 @@ visible_flags: 9
 - --yes (-y) <Bool>: 确认执行 chat 高风险授权操作
 
 ## Related
+- dws chat +messages-resource-folder
 - dws chat bot
 - dws chat category
 - dws chat clear-all-red-point
 - dws chat clear-messages
 - dws chat clear-red-point
-- dws chat conversation-file

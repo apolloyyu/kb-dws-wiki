@@ -3,11 +3,11 @@
 kind: command
 completeness: partial
 usage: dws chat search-common
-description: Find group chats the current user and a specified other user both belong to.
+description: Find group chats the current user and a specified other user both belong to; optional `--group-type INTERNAL/EXTERNAL/NORMAL` filter.
 example: dws chat search-common --nicks "风雷,山乔" --limit 20 --cursor 0
 use_when: When the agent needs an existing shared channel to contact another user without creating a new group.
-source: internal/helpers/chat.go:5757
-visible_flags: 5
+source: internal/helpers/chat.go:5818
+visible_flags: 6
 partial_reason: unverified_flags
 
 ## Flags
@@ -16,11 +16,12 @@ partial_reason: unverified_flags
 - --limit <Int>: 每页返回数量（默认 20）
 - --cursor <String>: 分页游标（默认 \"0\"，翻页传 nextCursor）
 - --exclude-muted <Bool>: 是否排除已设置免打扰的群聊（默认 false）
+- --group-type <String>: 按群类型过滤：INTERNAL 内部群、EXTERNAL 外部群（含新旧外部群）、NORMAL 普通群；不传保持原范围
 
 ## Related
+- dws chat +messages-resource-folder
 - dws chat bot
 - dws chat category
 - dws chat chmod
 - dws chat clear-all-red-point
 - dws chat clear-messages
-- dws chat clear-red-point

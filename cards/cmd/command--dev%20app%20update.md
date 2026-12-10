@@ -4,7 +4,7 @@ kind: command
 completeness: partial
 usage: dws dev app update
 description: —
-source: internal/helpers/devapp.go:628
+source: internal/helpers/devapp.go:629
 visible_flags: 4
 partial_reason: missing_description
 

@@ -5,7 +5,7 @@ completeness: full
 usage: dws skill get
 description: 获取技能压缩文件
 example: dws skill get --skill-id <skillId>
-source: internal/app/skill_command.go:308
+source: internal/app/skill_command.go:309
 visible_flags: 1
 
 ## Flags
@@ -17,3 +17,4 @@ visible_flags: 1
 - dws skill install
 - dws skill search
 - dws skill setup
+- dws skill sync-installed

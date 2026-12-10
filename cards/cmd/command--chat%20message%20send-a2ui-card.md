@@ -5,8 +5,8 @@ completeness: full
 usage: dws chat message send-a2ui-card
 description: 创建并推送 A2UI 卡片
 example: dws chat message send-a2ui-card --conversation-id <openConversationId> --content '["{\"version\":\"v1.0\"}"]'
-source: internal/helpers/chat.go:7538
-visible_flags: 10
+source: internal/helpers/chat.go:7603
+visible_flags: 11
 
 ## Flags
 - --conversation-id <String>: 群聊 openConversationId（群聊时必填，与 --open-dingtalk-id 互斥）
@@ -18,6 +18,7 @@ visible_flags: 10
 - --at-open-dingtalk-ids <StringSlice>: @ 的成员 openDingTalkId（仅群聊；检查静态 Markdown 与同批绑定值，合法绑定可延后填充；透传 atOpenDingTalkIds，声明总数含重复不超过 100）
 - --at-all <Bool>: @所有人（仅群聊；静态正文须含 <a atId=\"all\">，合法绑定可延后填充；线上传 atAll 并改写已知标签为高亮别名）
 - --summary <String>: 卡片无法渲染时的降级文案；省略时为“互动卡片”，显式传入时不能为空
+- --xpn-content <String>: 可选通知文案，与 --summary 独立；省略沿用默认通知行为，显式空白会被拒绝
 - --content <String> required: A2UI 卡片消息 JSON 字符串数组，或 - 从 stdin 读取 (必填)
 
 ## Related

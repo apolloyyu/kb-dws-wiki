@@ -5,7 +5,7 @@ completeness: full
 usage: dws skill search
 description: 从钉钉技能市场搜索技能
 example: dws skill search --query 关键词
-source: internal/app/skill_command.go:322
+source: internal/app/skill_command.go:323
 visible_flags: 3
 
 ## Flags
@@ -19,3 +19,4 @@ visible_flags: 3
 - dws skill get
 - dws skill install
 - dws skill setup
+- dws skill sync-installed

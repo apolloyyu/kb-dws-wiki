@@ -22,3 +22,4 @@ visible_flags: 6
 - dws skill get
 - dws skill install
 - dws skill search
+- dws skill sync-installed

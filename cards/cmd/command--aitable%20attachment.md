@@ -15,7 +15,7 @@ partial_reason: unverified_flags,missing_description,missing_source
 ## Related
 - dws aitable advperm
 - dws aitable app
+- dws aitable ask
 - dws aitable base
 - dws aitable chart
 - dws aitable comment
-- dws aitable create

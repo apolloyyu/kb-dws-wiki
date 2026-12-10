@@ -4,7 +4,7 @@ kind: command
 completeness: partial
 usage: dws minutes tag delete
 description: —
-source: internal/helpers/minutes.go:2527
+source: internal/helpers/minutes.go:2534
 visible_flags: 1
 partial_reason: missing_description
 

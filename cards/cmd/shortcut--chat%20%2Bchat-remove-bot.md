@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws chat +chat-remove-bot
 description: 从群内移除机器人
-source: internal/shortcut/chat/chat_group.go:1441
+source: internal/shortcut/chat/chat_group.go:1551
 visible_flags: 2
 
 ## Flags

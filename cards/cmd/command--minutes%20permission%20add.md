@@ -4,7 +4,7 @@ kind: command
 completeness: partial
 usage: dws minutes permission add
 description: —
-source: internal/helpers/minutes.go:1717
+source: internal/helpers/minutes.go:1718
 visible_flags: 6
 partial_reason: missing_description
 

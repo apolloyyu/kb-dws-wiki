@@ -1,11 +1,11 @@
 # 构建对账
 
-- 源码 commit:f621116eb
-- 镜像文件:238
-- 主命令:1305(带 flags:958,归属未定:195)
-- shortcuts:502
-- 答案卡:1807(full:1336,73.9%;partial:471)
-- 文档索引:252 篇
+- 源码 commit:6d7c05c9
+- 镜像文件:239
+- 主命令:1330(带 flags:962,归属未定:204)
+- shortcuts:506
+- 答案卡:1836(full:1342,73.1%;partial:494)
+- 文档索引:253 篇
 
 ## 归属未定(退回源码 grep,不影响存在性判断)
 - agoal contract
@@ -15,6 +15,9 @@
 - agoal strategy
 - agoal user
 - aitable advperm
+- aitable app inspect
+- aitable app page
+- aitable app page list-readonly
 - aitable attachment
 - aitable base
 - aitable chart
@@ -60,6 +63,7 @@
 - calendar event
 - calendar participant
 - calendar room
+- chat +messages-resource-folder
 - chat bot
 - chat category
 - chat conversation-file
@@ -136,6 +140,9 @@
 - drive publish
 - drive recycle
 - drive star
+- ec source
+- ec task
+- ec task watch
 - event
 - hrbrain profile
 - hrbrain search
@@ -185,7 +192,9 @@
 - plugin config
 - report
 - report entry
+- report entry submit --scheduled-send-time
 - report outbox
+- report scheduled
 - report template
 - sheet chart
 - sheet cond-format

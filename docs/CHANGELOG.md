@@ -1,6 +1,6 @@
 ---
 source_path: "CHANGELOG.md"
-source_commit: "f621116eb"
+source_commit: "6d7c05c9"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
@@ -11,6 +11,159 @@ All notable changes to this project will be documented in this file.
 The format is inspired by [Keep a Changelog](https://keepachangelog.com/) and this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
+
+## [1.0.72] - 2026-12-10
+
+本版本将已交付的 `v1.0.72-beta.1` 晋级正式版，并纳入 beta 后合入的变更。
+
+### Changed
+
+- **SafeChat 引用消息** — 群聊快捷指令、智能读取和原生指令支持解密引用消息；解密失败按消息报告（#1671）。
+- **Windows 遥测进程** — 命令会尽力在后台清理同一安装中超时的发送进程，包括在计时器启动前被挂起的进程（#1687）。
+- **审计身份解析** — 复用请求 OAuth 快照，减少命令结束时的 Keychain 读取；本地缓存仅在凭据版本一致且未过期时使用。
+- **临时凭证状态** — `dws --token "$TOKEN" auth status` 支持只读验证注入凭证，区分认证拒绝和未验证状态。
+
+### Changes since `v1.0.72-beta.1`
+
+### Added
+
+- **EC knowledge spaces** (#1719) — Manage sources, search, read Wiki pages, and expand graphs. The CLI and its Skill follow the account's rollout grants.
+
+- **Context refresh management** — Add `ec stat --view metadata`, `ec task watch update`, `ec source log`, and `ec source refresh`. Refresh policies support default and DingTalk/Feishu category schedules plus DingTalk knowledge-base event toggles. Change lists retain all pages and availability fields; source refresh reports acceptance as pending.
+
+- **Context 空间管理**（DINGEC-94）：新增空间元数据读取、资料更新、增量/全量刷新、归档/恢复、删除、空间 MCP 开关，以及组织访问和成员授权管理。写操作保留版本检查与幂等键，支持离线预览。
+
+- **Meeting invitation event** — `dws event +listen-meeting-invited` (equivalent
+  to `dws event consume user_meeting_invited --flatten`) receives invitations
+  addressed to the current user. The flattened output projects `room_id` for
+  MeetingSDK join, `invite_time`, the optional `inviter_nick_name`, and the
+  MeetingSDK credential group `sdk_app_id`/`sdk_app_uid`/`sdk_expire_time`/
+  `sdk_token`. `sdk_token` is sensitive and emitted by default: pipe stdout
+  directly into the joining process instead of logging or forwarding it, and
+  treat the whole `sdk_*` group as absent when the server did not sign a
+  credential. `corp_id` stays optional because invitations also reach members
+  outside the meeting organization and meetings without an organization.
+  Invitations exclude calendar-only invites; VoIP call invitations remain
+  `user_voip_call_receive_invite`.
+
+- **宜搭个人事件**。使用 `dws event +listen-yida` 一次订阅审批任务、审批单和普通表单的 10 类个人事件。`dws event list --category yida` 可查看目录，`event schema` 和 `event consume` 支持按事件码查询字段及监听。
+
+### Changed
+
+- **Personal chat sends** (#1719) — Accept ordinary user IDs while retaining the open-ID route.
+
+- **Speech records** (#1719) — Document the existing entry point for audio memos, AI calls, and AI conversations.
+
+### Removed
+
+- **Meeting member joined identity fields** — `user_meeting_member_joined`
+  flattened output no longer carries `member.user_id` or `member.corp_id`;
+  `member` keeps only the required `join_time` and the optional `nick_name`.
+  The server no longer resolves the joining member's staffId in the meeting
+  organization, so joins by members outside that organization are delivered
+  instead of dropped. Read the meeting organization from the top-level
+  `corp_id`.
+
+### Fixed
+
+- Add an opt-in Windows telemetry startup experiment that contains a sender until its pipe handoff completes. Set `DWS_TELEMETRY_STARTUP_EXPERIMENT=guarded` to compare it with the default sender on machines affected by #1687.
+
+- **Whiteboard and OSS** (#1719) — Verify appends at the committed revision and show readable OSS errors with 403 authorization guidance.
+
+- **EC source wait** — Wait for the selected sources to publish, preserving their IDs and the server's space summary in the result.
+
+- **EC space creation and deletion** (DINGEC-1266) — preserve the original request key when the write receipt is incomplete and use the known space ID to check the original operation. Creation guidance asks assistants to use one key from the first submission through recovery.
+
+- **Context 创建恢复**（DINGEC-94）：空空间、来源清单和 adoc 创建入口支持显式幂等键，便于记录和恢复中断请求；预览保留同一操作键。补充覆盖全部 12 个管理工具及写后回读的回环 TLS/HTTP 集成验收。
+
+- **EC file upload** — Use `text/markdown` for Markdown files and validate HTTPS storage endpoints before transferring a file.
+
+
+## [1.0.72-beta.1] - 2026-12-07
+
+### Fixed
+
+- **SafeChat chat reads** (#1671) — decrypt quoted messages in chat shortcuts, smart reads, and native chat commands, with per-message failure reporting when a quote remains unreadable.
+
+- **Windows telemetry workers** (#1687) — Windows commands now start a best-effort background cleanup of expired senders from the same installation, including workers suspended before their own timer starts.
+
+- **审计身份解析** — 复用请求 OAuth 快照中的用户和组织信息，避免命令结束时再次读取 Keychain。跳过鉴权的本地执行只会复用凭据版本一致且未过期的 OAuth 缓存。外部令牌、自定义后端缺少身份快照或鉴权失败时，审计身份留空。
+
+- **临时凭证状态检查** — `dws --token "$TOKEN" auth status` 使用注入凭证进行只读身份验证，成功后返回已认证；区分认证拒绝、无法判断和未验证状态，支持 `--readonly`，不持久化或刷新临时凭证。
+
+
+## [1.0.71] - 2026-12-03
+
+本版本将已交付的 `v1.0.71-beta.1` 晋级正式版，并纳入冻结基线前已合入的 beta 后变更。
+
+### Changed
+
+- **beta 修复晋级** — 缩短 `dingtalk-misc` 描述以符合 Agent Skills 长度限制；完善 `NO_PROXY` 的 IPv6、域名尾点与环境变量兼容性，显式参数和已保存配置继续严格校验（#1663、#1666）。
+- **SafeChat 临时凭据** — 支持使用 `--token` 完成无状态 SafeChat 认证，身份查询使用同一临时凭据，并逐次清理调用状态；密钥清理失败继续返回错误（#1660）。
+- **持续集成** — 纳入截至 #1691 的测试启动、覆盖率依赖、精确基线分片与竞态测试分区优化，以及审计写入器关闭后的快速失败；保留九项准入检查和独立评审要求。
+
+### Changes since `v1.0.71-beta.1`
+
+### Added
+
+- Add opt-in dashboard chart component contracts. Read type schemas with `--include-schema` on `chart templates` or `+chart-templates`, and bind a version with `--component-contract-version` on `chart create`, `chart update`, or `+charts-create`. Writes with unconfirmed delivery preserve candidate chart IDs for readback.
+- Clarify when to create a board view or a dashboard, how to choose stacked and combination charts, and how to verify dashboard filters, ordering, and numeric results.
+
+- **AI 表格对象事件** — 支持记录、字段、视图、数据表和仪表盘的 15 类事件。订阅前用 `--preflight-base-id` 通过同一身份预检管理员资格和服务端能力。创建和更新保留源值及显式 `null`，删除仅输出对象标识和事件元数据。优先使用公开 `baseId`，旧版内部文档 ID 单独输出。
+- **AI 表格记录更新** — 更新和 upsert 的更新分支会跳过 `null` 字段。用空字符串清空文本，用空数组清空附件。创建项仍保留 `null`。
+
+- **AI 表格 App 只读查询** — 使用 `aitable app inspect` 和 `aitable app page list-readonly` 查询一个身份下的现有 App 和页面。CLI 在查询前检查服务端是否支持 `autoCreate=false`。原有 App 查询入口保留默认初始化行为，Shortcut 仍要求确认。
+
+- **Contact employee change personal event** — registers `user_contact_emp_modify` (category `contact`, `ruleType=all`, public) so `dws event list --category contact`, `dws event schema user_contact_emp_modify --flatten`, and `dws event consume user_contact_emp_modify --flatten -f ndjson` cover organization-member title and dept changes delivered by the organization service. The flattened projection aligns with the publisher body (`bizid`, `corpid`, `orgId`, `targetUid`, `staffId`, `changedFields`, `title{prev,curr}`, `dept{prevChains,curChains}`, `occurTime`) and fails closed on a missing business identity, empty `changedFields`, a changed field without its section, or an unsupported field, emitting the raw envelope with a warning instead of an empty projection. Event delivery still requires platform event registration and the org subscription provider; catalog visibility does not mean the event is live in the current environment.
+
+- **AI 表格问数与导出** — 用 `aitable ask` 提问并按问数 ID 续等。导出默认以短等待发起请求并按任务 ID 续等。
+- **群管理与查询** — 同一群可以批量审批 1–50 条入群申请。支持按群类型筛选群搜索。
+- **定时日志** — 支持创建、列出和取消日志发送计划。
+- **文档节点事件** — 支持订阅 11 种文档节点、评论、成员和共享范围变化事件。
+
+- A2UI 卡片发送支持可选 `--xpn-content` 通知文案，适用于 `chat message send-a2ui-card` 与 `chat +messages-send --a2ui-messages`，并与卡片降级摘要独立。省略时沿用默认通知，显式空白会被拒绝。
+
+- **群消息 @群身份**（IM-1263）：`dws chat message send` 和 `dws chat +messages-send --as user --markdown` 支持用 `--at-open-group-role-ids` 提及群身份，正文需写对应的 `<@openGroupRoleId>`。快捷指令带群身份时使用 `--markdown`。
+
+### Changed
+
+- `dws chat emotion favorite --file-path` compresses oversized animated GIFs faster by reusing palette lookups across pixels.
+
+- **钉盘文件夹浏览** — 使用 `dws chat +messages-resource-folder --folder <文件夹ID或URL>` 浏览目录，可选 `--recursive`。原有 `chat message resource-folder` 和按消息或会话定位的参数已移除。
+
+- **VoIP caller openDingTalkId** — `dws event consume
+  user_voip_call_receive_invite --flatten` now projects
+  `body.callerOpenDingTalkId` as the top-level `caller_open_dingtalk_id`
+  field: the caller's openDingTalkId from the subscriber's perspective
+  (prefix `D`). The field is omitted when the server does not provide it.
+
+### Removed
+
+- **VoIP internal identifiers removed** — the flattened VoIP invite output no
+  longer emits `org_id` or `target_uid`. Both were transport-internal identity
+  fields; the subscribing user already has their own identity and the callee
+  is available as `callee_uid`. Confirmed by author review that no consumer
+  of the VoIP event flatten output depends on them.
+
+### Fixed
+
+- `dws drive +rename` now verifies the display name of a knowledge-base file when Drive still returns its storage filename after a rename (#1557).
+
+- 修复群聊引用回复的成员和全员提及。两条个人身份回复命令现在保留字面提及标记，并在引用内容中同步提及对象（#1610）。
+
+- `dws dev mcp credential list` now preserves credentials on the final page when the server returns `hasMore: false` with a non-string cursor (#1664).
+- Developer list commands such as `dws dev mcp service list` now return a usable string `next_token` when the server sends an integer cursor for the next page (#1664).
+
+- 审计日志写入器关闭后，同一进程再次写入会立即返回已关闭错误，避免每条事件等待三秒文件锁超时。
+
+
+## [1.0.71-beta.1] - 2026-11-30
+
+### Fixed
+
+- Fit the `dingtalk-misc` description within the Agent Skills limit so clients that enforce the limit can discover the skill (#1629).
+
+- **Network `NO_PROXY` IPv6 and environment compatibility** — accepts bracketed IPv6 literals (such as `[::1]`) and bracketed IPv6 CIDRs in bypass rules, normalizes trailing dots on hostnames, includes the configuration source in validation errors, and skips unrecognized non-standard entries from ambient `NO_PROXY`/`no_proxy` environment variables while keeping `--no-proxy`, `DWS_NO_PROXY`, and saved profiles strictly validated.
 
 ## [1.0.70] - 2026-11-26
 

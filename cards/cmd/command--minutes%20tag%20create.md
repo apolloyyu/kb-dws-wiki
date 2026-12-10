@@ -4,7 +4,7 @@ kind: command
 completeness: partial
 usage: dws minutes tag create
 description: —
-source: internal/helpers/minutes.go:2511
+source: internal/helpers/minutes.go:2518
 visible_flags: 1
 partial_reason: missing_description
 

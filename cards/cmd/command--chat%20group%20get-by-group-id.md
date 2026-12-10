@@ -5,7 +5,7 @@ completeness: full
 usage: dws chat group get-by-group-id
 description: 根据群号获取群聊信息
 example: dws chat group get-by-group-id --group-id 12345678
-source: internal/helpers/chat.go:6924
+source: internal/helpers/chat.go:6989
 visible_flags: 1
 
 ## Flags
@@ -13,8 +13,8 @@ visible_flags: 1
 
 ## Related
 - dws chat group audit-join-validation
+- dws chat group batch-audit-join-validation
 - dws chat group bots
 - dws chat group create
 - dws chat group dismiss
 - dws chat group get-info-by-invite-url
-- dws chat group get-mute-config

@@ -4,7 +4,7 @@ kind: command
 completeness: partial
 usage: dws skill add
 description: 兼容旧用法，提示使用 skill install
-source: internal/app/skill_command.go:379
+source: internal/app/skill_command.go:380
 visible_flags: 0
 partial_reason: unverified_flags
 
@@ -17,3 +17,4 @@ partial_reason: unverified_flags
 - dws skill install
 - dws skill search
 - dws skill setup
+- dws skill sync-installed

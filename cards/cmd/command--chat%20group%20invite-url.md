@@ -5,7 +5,7 @@ completeness: full
 usage: dws chat group invite-url
 description: 获取群邀请链接
 example: dws chat group invite-url --conversation-id <openConversationId>
-source: internal/helpers/chat.go:8142
+source: internal/helpers/chat.go:8216
 visible_flags: 2
 
 ## Flags
@@ -14,8 +14,8 @@ visible_flags: 2
 
 ## Related
 - dws chat group audit-join-validation
+- dws chat group batch-audit-join-validation
 - dws chat group bots
 - dws chat group create
 - dws chat group dismiss
 - dws chat group get-by-group-id
-- dws chat group get-info-by-invite-url

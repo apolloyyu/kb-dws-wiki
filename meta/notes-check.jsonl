@@ -1,31 +1,33 @@
 {"note": "calendar-agenda-completeness.md", "kind": "code", "arg": "skills/multi/dingtalk-calendar/scripts/calendar_today_agenda.py | def select_calendars", "ok": true, "detail": "", "line": 86}
 {"note": "calendar-agenda-completeness.md", "kind": "code", "arg": "skills/mono/scripts/calendar_today_agenda.py | MAX_PAGES = 20", "ok": true, "detail": "", "line": 23}
 {"note": "calendar-agenda-completeness.md", "kind": "code", "arg": "skills/multi/dingtalk-calendar/scripts/calendar_today_agenda.py | target[\"sources\"].append(source)", "ok": true, "detail": "", "line": 250}
-{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/chatmsg.go | func ProjectMessageV1(m map[string]any, includeReactions bool)", "ok": true, "detail": "", "line": 347}
-{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/chatmsg.go | func Text(m map[string]any) any", "ok": true, "detail": "", "line": 240}
-{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/chatmsg.go | func richItemTexts(node any) []string", "ok": true, "detail": "", "line": 1312}
-{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/decrypt.go | DecryptChatMessageItems decrypts encrypted message items in place before", "ok": true, "detail": "", "line": 65}
-{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/decrypt.go | messageDecryptClient == nil || messageDecryptClient.BackendReady == nil", "ok": true, "detail": "", "line": 73}
-{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | 「DWS CLI管理」卡片右上角开关", "ok": true, "detail": "", "line": 55}
-{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | 当组织总开关关闭时，该组织成员没有CLI的使用权限", "ok": true, "detail": "", "line": 59}
-{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | 与钉钉深度集成，开箱即用，默认开启", "ok": true, "detail": "", "line": 43}
-{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | 默认关闭，其他渠道包含企业自建Agent和其他Agent产品", "ok": true, "detail": "", "line": 44}
-{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | **启用开关**：控制该渠道 CLI 能力是否可用", "ok": true, "detail": "", "line": 87}
-{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | **生效范围**：支持全员可用，或按部门、角色圈选", "ok": true, "detail": "", "line": 88}
-{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | 生效范围选择部分成员可用", "ok": true, "detail": "", "line": 145}
-{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | **可用范围**：全员可用或指定人员", "ok": true, "detail": "", "line": 107}
+{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/chatmsg.go | func ProjectMessageV1(m map[string]any, includeReactions bool)", "ok": true, "detail": "", "line": 370}
+{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/chatmsg.go | func Text(m map[string]any) any", "ok": true, "detail": "", "line": 278}
+{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/chatmsg.go | func richItemTexts(node any) []string", "ok": true, "detail": "", "line": 1338}
+{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/decrypt.go | DecryptChatMessageItems decrypts encrypted message items in place before", "ok": true, "detail": "", "line": 229}
+{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/decrypt.go | messageDecryptClient == nil || messageDecryptClient.BackendReady == nil", "ok": true, "detail": "", "line": 237}
+{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | **管理入口**", "ok": true, "detail": "", "line": 43}
+{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dingtalk-cli-performing-tasks-within.md | CLI 访问管理", "ok": true, "detail": "", "line": 144}
+{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | 「DWS CLI管理」卡片右上角开关", "ok": true, "detail": "", "line": 68}
+{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | 当组织总开关关闭时，该组织成员没有CLI的使用权限", "ok": true, "detail": "", "line": 72}
+{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | 与钉钉深度集成，开箱即用，默认开启", "ok": true, "detail": "", "line": 56}
+{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | 默认关闭，其他渠道包含企业自建Agent和其他Agent产品", "ok": true, "detail": "", "line": 57}
+{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | **启用开关**：控制该渠道 CLI 能力是否可用", "ok": true, "detail": "", "line": 100}
+{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | **生效范围**：支持全员可用，或按部门、角色圈选", "ok": true, "detail": "", "line": 101}
+{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | 生效范围选择部分成员可用", "ok": true, "detail": "", "line": 158}
+{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | **可用范围**：全员可用或指定人员", "ok": true, "detail": "", "line": 120}
 {"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/cli-permissions-organizational-members.md | **申请开关位置**：CLI 设置页 -Agent渠道-设置-组织成员权限申请开关", "ok": true, "detail": "", "line": 33}
 {"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dingtalk-dws-cli-install-guide.md | 管理员收到请求卡片后进行审批", "ok": true, "detail": "", "line": 113}
-{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | 然后保存，5分钟后生效", "ok": true, "detail": "", "line": 85}
+{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | 然后保存，5分钟后生效", "ok": true, "detail": "", "line": 98}
 {"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/cli-permissions-organizational-members.md | 生效范围修改保存后约 5 分钟生效", "ok": true, "detail": "", "line": 68}
-{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | 重新开启后成员需重新登录授权", "ok": true, "detail": "", "line": 127}
-{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | 按顺序检查四处", "ok": true, "detail": "", "line": 118}
+{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | 重新开启后成员需重新登录授权", "ok": true, "detail": "", "line": 140}
+{"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | 按顺序检查四处", "ok": true, "detail": "", "line": 131}
 {"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/cli-permissions-organizational-members.md | ④ 该成员是否已通过权限申请审批", "ok": true, "detail": "", "line": 65}
 {"note": "digital-employee.md", "kind": "quote", "arg": "docs/products/dingtalk-tag/dingtalk-tag-index.md | 数字员工标识只使用", "ok": true, "detail": "", "line": 41}
 {"note": "digital-employee.md", "kind": "quote", "arg": "docs/products/dingtalk-tag/dingtalk-tag-index.md | deap-dev", "ok": true, "detail": "", "line": 42}
 {"note": "digital-employee.md", "kind": "confirmed", "arg": "产品方 2026-10-15", "ok": true, "detail": "", "line": 0}
 {"note": "digital-employee.md", "kind": "quote", "arg": "docs/products/dingtalk-tag/dingtalk-tag-index.md | 创建 / 新建数字员工", "ok": true, "detail": "", "line": 22}
-{"note": "digital-employee.md", "kind": "quote", "arg": "docs/external/open-platform/dws-cli-log.md | 数字员工创建灰度申请", "ok": true, "detail": "", "line": 478}
+{"note": "digital-employee.md", "kind": "quote", "arg": "docs/external/open-platform/dws-cli-log.md | 数字员工创建灰度申请", "ok": true, "detail": "", "line": 556}
 {"note": "digital-employee.md", "kind": "code", "arg": "internal/helpers/deap_agent_access_policy.go | validMachineString(b.RuntimeBindingID)", "ok": true, "detail": "", "line": 23}
 {"note": "digital-employee.md", "kind": "quote", "arg": "docs/upstream/digital-employee-adapters.md | 钉钉平台保证私聊可见即可以聊天", "ok": true, "detail": "", "line": 75}
 {"note": "digital-employee.md", "kind": "quote", "arg": "docs/upstream/digital-employee-adapters.md | 投递权限由平台生效", "ok": true, "detail": "", "line": 77}
@@ -36,7 +38,7 @@
 {"note": "digital-employee.md", "kind": "quote", "arg": "docs/skills/dingtalk-tag.md | 不要回退到机器人创建流程", "ok": true, "detail": "", "line": 53}
 {"note": "digital-employee.md", "kind": "absent", "arg": "robotcode @ internal/helpers/deap_agent*.go", "ok": true, "detail": "", "line": 0}
 {"note": "event-system.md", "kind": "code", "arg": "internal/event/bus/lockfile.go | func Acquire(path string)", "ok": true, "detail": "", "line": 71}
-{"note": "event-system.md", "kind": "code", "arg": "internal/app/event_command.go | 仅 --foreground 模式生效：跳过单实例锁", "ok": true, "detail": "", "line": 370}
+{"note": "event-system.md", "kind": "code", "arg": "internal/app/event_command.go | 仅 --foreground 模式生效：跳过单实例锁", "ok": true, "detail": "", "line": 418}
 {"note": "event-system.md", "kind": "code", "arg": "internal/event/source/personal.go | emit(raw)", "ok": true, "detail": "", "line": 364}
 {"note": "event-system.md", "kind": "code", "arg": "internal/event/source/personal.go | resp := payload.NewSuccessDataFrameResponse()", "ok": true, "detail": "", "line": 342}
 {"note": "event-system.md", "kind": "code", "arg": "internal/event/source/personal.go | personal source: write ack:", "ok": true, "detail": "", "line": 370}
@@ -55,8 +57,8 @@
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/transport/diagnostics.go | \"retryable\", \"server_retryable\"", "ok": true, "detail": "", "line": 64}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/transport/client.go | defaultMaxRetries    = 1", "ok": true, "detail": "", "line": 71}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/transport/client.go | statusCode == http.StatusTooManyRequests || statusCode >= http.StatusInternalServerError", "ok": true, "detail": "", "line": 1029}
-{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/runner.go | \"business_error\",", "ok": true, "detail": "", "line": 1042}
-{"note": "rate-limit-and-backend.md", "kind": "quote", "arg": "docs/products/chat.md | `--page-delay` 默认 200ms", "ok": true, "detail": "", "line": 32}
+{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/runner.go | \"business_error\",", "ok": true, "detail": "", "line": 1073}
+{"note": "rate-limit-and-backend.md", "kind": "quote", "arg": "docs/products/chat.md | `--page-delay` 默认 200ms", "ok": true, "detail": "", "line": 33}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/helpers/devapp_connect.go | \"user-rate-limit\", 20", "ok": true, "detail": "", "line": 624}
 {"note": "rate-limit-and-backend.md", "kind": "absent", "arg": "x-ratelimit @ internal/transport/*.go !_test.go", "ok": true, "detail": "", "line": 0}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/shortcut/chat/active_conversations_result.go | details[\"retryAfter\"]", "ok": true, "detail": "", "line": 164}
@@ -69,7 +71,7 @@
 {"note": "token-lifetime.md", "kind": "code", "arg": "pkg/config/constants.go | DefaultAccessTokenExpiry = 7200", "ok": true, "detail": "", "line": 124}
 {"note": "token-lifetime.md", "kind": "code", "arg": "internal/auth/oauth_helpers.go | expiresIn = config.DefaultAccessTokenExpiry", "ok": true, "detail": "", "line": 417}
 {"note": "token-lifetime.md", "kind": "code", "arg": "internal/auth/token.go | Give 5-minute buffer before actual expiry", "ok": true, "detail": "", "line": 253}
-{"note": "token-lifetime.md", "kind": "code", "arg": "internal/app/auth_command.go | json:\"refresh_expires_at,omitempty\"", "ok": true, "detail": "", "line": 1880}
+{"note": "token-lifetime.md", "kind": "code", "arg": "internal/app/auth_command.go | json:\"refresh_expires_at,omitempty\"", "ok": true, "detail": "", "line": 1905}
 {"note": "token-lifetime.md", "kind": "code", "arg": "pkg/config/constants.go | ManualTokenExpiry = 24 * time.Hour", "ok": true, "detail": "", "line": 114}
 {"note": "token-lifetime.md", "kind": "code", "arg": "internal/app/auth_command.go | ExpiresAt:   time.Now().Add(config.ManualTokenExpiry)", "ok": true, "detail": "", "line": 191}
 {"note": "token-lifetime.md", "kind": "code", "arg": "internal/app/auth_command.go | AccessToken: cfg.Token,", "ok": true, "detail": "", "line": 190}

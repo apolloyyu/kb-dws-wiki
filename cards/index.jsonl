@@ -861,6 +861,20 @@
 {"completeness": "full", "key": "drive task get", "kind": "command", "path": "cards/cmd/command--drive%20task%20get.md", "product": "drive"}
 {"completeness": "full", "key": "drive upload", "kind": "command", "path": "cards/cmd/command--drive%20upload.md", "product": "drive"}
 {"completeness": "full", "key": "drive upload-info", "kind": "command", "path": "cards/cmd/command--drive%20upload-info.md", "product": "drive"}
+{"completeness": "partial", "key": "ec", "kind": "command", "path": "cards/cmd/command--ec.md", "product": "ec"}
+{"completeness": "partial", "key": "ec add-resource", "kind": "command", "path": "cards/cmd/command--ec%20add-resource.md", "product": "ec"}
+{"completeness": "partial", "key": "ec ls", "kind": "command", "path": "cards/cmd/command--ec%20ls.md", "product": "ec"}
+{"completeness": "partial", "key": "ec mkdir", "kind": "command", "path": "cards/cmd/command--ec%20mkdir.md", "product": "ec"}
+{"completeness": "partial", "key": "ec retry", "kind": "command", "path": "cards/cmd/command--ec%20retry.md", "product": "ec"}
+{"completeness": "partial", "key": "ec source", "kind": "command", "path": "cards/cmd/command--ec%20source.md", "product": "ec"}
+{"completeness": "partial", "key": "ec source log", "kind": "command", "path": "cards/cmd/command--ec%20source%20log.md", "product": "ec"}
+{"completeness": "partial", "key": "ec source ls", "kind": "command", "path": "cards/cmd/command--ec%20source%20ls.md", "product": "ec"}
+{"completeness": "partial", "key": "ec source refresh", "kind": "command", "path": "cards/cmd/command--ec%20source%20refresh.md", "product": "ec"}
+{"completeness": "partial", "key": "ec source status", "kind": "command", "path": "cards/cmd/command--ec%20source%20status.md", "product": "ec"}
+{"completeness": "partial", "key": "ec source validate", "kind": "command", "path": "cards/cmd/command--ec%20source%20validate.md", "product": "ec"}
+{"completeness": "partial", "key": "ec task", "kind": "command", "path": "cards/cmd/command--ec%20task.md", "product": "ec"}
+{"completeness": "partial", "key": "ec task watch", "kind": "command", "path": "cards/cmd/command--ec%20task%20watch.md", "product": "ec"}
+{"completeness": "partial", "key": "ec task watch update", "kind": "command", "path": "cards/cmd/command--ec%20task%20watch%20update.md", "product": "ec"}
 {"completeness": "partial", "key": "event", "kind": "command", "path": "cards/cmd/command--event.md", "product": "event"}
 {"completeness": "partial", "key": "event consume", "kind": "command", "path": "cards/cmd/command--event%20consume.md", "product": "event"}
 {"completeness": "partial", "key": "event list", "kind": "command", "path": "cards/cmd/command--event%20list.md", "product": "event"}
@@ -1243,6 +1257,7 @@
 {"completeness": "full", "key": "skill install", "kind": "command", "path": "cards/cmd/command--skill%20install.md", "product": "skill"}
 {"completeness": "full", "key": "skill search", "kind": "command", "path": "cards/cmd/command--skill%20search.md", "product": "skill"}
 {"completeness": "full", "key": "skill setup", "kind": "command", "path": "cards/cmd/command--skill%20setup.md", "product": "skill"}
+{"completeness": "partial", "key": "skill sync-installed", "kind": "command", "path": "cards/cmd/command--skill%20sync-installed.md", "product": "skill"}
 {"completeness": "full", "key": "sport", "kind": "command", "path": "cards/cmd/command--sport.md", "product": "sport"}
 {"completeness": "full", "key": "sport competition", "kind": "command", "path": "cards/cmd/command--sport%20competition.md", "product": "sport"}
 {"completeness": "full", "key": "sport org", "kind": "command", "path": "cards/cmd/command--sport%20org.md", "product": "sport"}

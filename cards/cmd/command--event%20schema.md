@@ -5,7 +5,7 @@ completeness: partial
 usage: dws event schema <event_key>
 description: 显示事件 schema
 example: dws event schema user_card_action_triggered --flatten -f json
-source: internal/app/event_personal_command.go:186
+source: internal/app/event_personal_command.go:185
 visible_flags: 4
 partial_reason: unverified_flags
 

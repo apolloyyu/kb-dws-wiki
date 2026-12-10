@@ -1,6 +1,6 @@
 ---
 source_path: "skills/mono/references/products/oa/template/components/SignatureField.md"
-source_commit: "94fe317f"
+source_commit: "6d7c05c9"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 

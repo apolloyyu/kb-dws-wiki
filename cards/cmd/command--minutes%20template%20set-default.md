@@ -4,7 +4,7 @@ kind: command
 completeness: partial
 usage: dws minutes template set-default
 description: —
-source: internal/helpers/minutes.go:2432
+source: internal/helpers/minutes.go:2439
 visible_flags: 3
 partial_reason: missing_description
 

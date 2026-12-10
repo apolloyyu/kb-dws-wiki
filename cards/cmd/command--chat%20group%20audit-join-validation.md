@@ -5,7 +5,7 @@ completeness: partial
 usage: dws chat group audit-join-validation
 description: 审批入群验证（通过、删除、忽略、拒绝、拉黑）
 example: dws chat group audit-join-validation --conversation-id <openConversationId> --record-id 123456 --applicant <userId> --inviter <userId> --status AuditApprove
-source: internal/helpers/chat.go:10448
+source: internal/helpers/chat.go:10445
 visible_flags: 5
 partial_reason: unverified_flags
 

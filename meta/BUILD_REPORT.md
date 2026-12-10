@@ -1,11 +1,11 @@
 # 构建对账
 
-- 源码 commit:94fe317f
-- 镜像文件:238
-- 主命令:1315(带 flags:962,归属未定:201)
+- 源码 commit:6d7c05c9
+- 镜像文件:239
+- 主命令:1330(带 flags:962,归属未定:204)
 - shortcuts:506
-- 答案卡:1821(full:1342,73.7%;partial:479)
-- 文档索引:252 篇
+- 答案卡:1836(full:1342,73.1%;partial:494)
+- 文档索引:253 篇
 
 ## 归属未定(退回源码 grep,不影响存在性判断)
 - agoal contract
@@ -140,6 +140,9 @@
 - drive publish
 - drive recycle
 - drive star
+- ec source
+- ec task
+- ec task watch
 - event
 - hrbrain profile
 - hrbrain search

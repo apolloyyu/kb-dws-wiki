@@ -1,6 +1,6 @@
 ---
 source_path: "CHANGELOG.md"
-source_commit: "6d7c05c9"
+source_commit: "7c23b10f"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
@@ -11,6 +11,13 @@ All notable changes to this project will be documented in this file.
 The format is inspired by [Keep a Changelog](https://keepachangelog.com/) and this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
+
+## [1.0.73-beta.1] - 2026-12-12
+
+### Added
+
+- **Local Runner** (#1720) — eligible users can connect local agents to 小钉 with `dws dev runner connect`. Use `dws dev runner detect` to find available DWS agents, including Codex and Claude Code.
+
 
 ## [1.0.72] - 2026-12-10
 

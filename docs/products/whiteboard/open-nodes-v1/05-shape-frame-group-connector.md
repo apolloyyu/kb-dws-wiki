@@ -1,6 +1,6 @@
 ---
 source_path: "skills/mono/references/products/whiteboard/open-nodes-v1/05-shape-frame-group-connector.md"
-source_commit: "6d7c05c9"
+source_commit: "7c23b10f"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 

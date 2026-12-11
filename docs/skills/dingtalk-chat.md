@@ -1,6 +1,6 @@
 ---
 source_path: "skills/multi/dingtalk-chat/SKILL.md"
-source_commit: "6d7c05c9"
+source_commit: "7c23b10f"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 

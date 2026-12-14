@@ -1,6 +1,6 @@
 ---
 title: 企业运动的管理员预判与比赛群绑定
-source_refs: internal/helpers/sport.go, internal/helpers/sport_read.go, skills/mono/references/products/sport.md, skills/multi/dingtalk-misc/references/sport.md
+source_refs: internal/helpers/sport.go, internal/helpers/sport_read.go, skills/multi/dingtalk-misc/references/sport.md
 ---
 
 # 企业运动的管理员预判与比赛群绑定

@@ -384,13 +384,16 @@ class DwsdocCtxContractTest(unittest.TestCase):
                 self.assertIn(note_label(fn), out, args)
         out = run_dwsdoc("ctx", cases[0][0])
         self.assertIn("--- " + note_label("event-system.md") + " · 引用: 无(内部说明只作依据,不是出处", out)
-        self.assertIn("- 篇目 " + note_label("event-system.md") + ":", out)
+        # 上游 PR #1725 将 event.md 拆成多篇 event-im-*.md 后，IM 词把前 4 篇占满；
+        # 仍单独验证「否定前必读」命中 notes 时必须用中性名称而非 notes/ 路径。
+        self.assertIn("- 篇目 " + note_label("event-system.md") + ":",
+                      run_dwsdoc("ctx", "dws event 个人长连接 订阅 能不能支持"))
 
     def test_note_body_doc_header_uses_label(self):
         # notes 作为正文篇目展开时(问法只命中 notes 小标题)同样不给路径;截断提示给可直接 cat 的名称
         mod = runpy.run_path(DWSDOC)
         self.assertEqual(mod["_shown"]("notes/event-system.md"), note_label("event-system.md"))
-        self.assertEqual(mod["_shown"]("docs/products/event.md"), "docs/products/event.md")
+        self.assertEqual(mod["_shown"]("docs/products/event/event-im.md"), "docs/products/event/event-im.md")
         out = run_dwsdoc("ctx", "审计存储与链路")
         heads = re.findall(r"(?m)^== 篇目\[\d+/\d+\] (.+?) \[notes\] ==\n(.*)$", out)
         self.assertTrue(heads, out[:300])
@@ -442,7 +445,7 @@ class DwsdocCtxContractTest(unittest.TestCase):
         self.assertEqual(p.returncode, 1)
         self.assertIn("不存在", p.stdout)
         # 非 notes 篇照旧按路径读、照旧给引用链接
-        self.assertIn("引用: https://", run_dwsdoc("cat", "docs/products/event.md").splitlines()[0])
+        self.assertIn("引用: https://", run_dwsdoc("cat", "docs/products/event/event-im.md").splitlines()[0])
 
     def test_every_cited_source_has_a_link(self):
         # 只给本地路径时模型把 auth-and-credentials.md、event.md 当出处(10-15 全量 14/300 题);每个出处都附可照抄的引用行
@@ -504,9 +507,9 @@ class DwsdocCtxContractTest(unittest.TestCase):
     def test_find_splits_quoted_words_and_says_when_nothing_hits(self):
         # 引号多词按整串子串匹配恒为 0 且无任何输出(与 dkdoc 同修)
         one = run_dwsdoc("find", "event 订阅 取消")
-        self.assertIn("docs/products/event.md", one)
+        self.assertIn("docs/products/event/event-im-operations.md", one)
         self.assertIn("按命中词数排序", one)
-        self.assertIn("docs/products/event.md", run_dwsdoc("find", "event"))
+        self.assertIn("docs/products/event/event-im.md", run_dwsdoc("find", "event"))
         self.assertIn("篇目标题层无命中", run_dwsdoc("find", "不存在的词xyz 另一个xyz"))
         self.assertGreater(len(run_dwsdoc("find", "md").splitlines()), 30)   # 全中照旧全列，不截断
 

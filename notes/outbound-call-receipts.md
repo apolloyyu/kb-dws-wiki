@@ -1,6 +1,6 @@
 ---
 title: AI 语音外呼回执与后续查询
-source_refs: internal/helpers/outbound_call.go, internal/helpers/outbound_call_result.go, skills/mono/references/products/outbound-call.md, skills/multi/dingtalk-misc/references/outbound-call.md
+source_refs: internal/helpers/outbound_call.go, internal/helpers/outbound_call_result.go, skills/multi/dingtalk-misc/references/outbound-call.md
 ---
 
 # AI 语音外呼回执与后续查询

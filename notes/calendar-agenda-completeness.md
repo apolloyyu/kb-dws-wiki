@@ -1,6 +1,6 @@
 ---
 title: 个人日程汇总的范围、分页与来源
-source_refs: skills/mono/references/best_practices/03-meeting.md, skills/mono/references/best_practices/lite-recipes.md, skills/mono/references/products/calendar.md, skills/mono/scripts/calendar_today_agenda.py, skills/multi/dingtalk-calendar/SKILL.md, skills/multi/dingtalk-calendar/references/03-meeting.md, skills/multi/dingtalk-calendar/references/calendar.md, skills/multi/dingtalk-calendar/references/lite-recipes.md, skills/multi/dingtalk-calendar/scripts/calendar_today_agenda.py, skills/multi/dingtalk-shared/references/recipes/lite-catalog.md
+source_refs: skills/multi/dingtalk-calendar/SKILL.md, skills/multi/dingtalk-calendar/references/03-meeting.md, skills/multi/dingtalk-calendar/references/calendar.md, skills/multi/dingtalk-calendar/references/lite-recipes.md, skills/multi/dingtalk-calendar/scripts/calendar_today_agenda.py, skills/multi/dingtalk-shared/references/recipes/lite-catalog.md
 ---
 
 # 个人日程汇总的范围、分页与来源
@@ -19,7 +19,7 @@ source_refs: skills/mono/references/best_practices/03-meeting.md, skills/mono/re
 
 各本独立跟随 `nextCursor`，直到 `hasMore=false` 且游标为空，每本最多 20 页。查询失败、游标矛盾或重复时保留已有记录。JSON 的 `calendars` 和 `failures` 说明哪些范围还没查完，退出码 `1` 仍可能带有部分结果。`complete=true` 只表示所列日历在本次时间窗内已取完。
 
-{{code: skills/mono/scripts/calendar_today_agenda.py | MAX_PAGES = 20}}
+{{code: skills/multi/dingtalk-calendar/scripts/calendar_today_agenda.py | MAX_PAGES = 20}}
 
 ## 汇总后保留原始日历来源
 

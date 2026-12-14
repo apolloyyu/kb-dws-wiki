@@ -4,7 +4,7 @@ kind: command
 completeness: partial
 usage: dws dingtalk-tag connect stop
 description: —
-source: internal/helpers/deap_agent_adapter.go:391
+source: internal/helpers/deap_agent_adapter.go:394
 visible_flags: 1
 partial_reason: missing_description
 

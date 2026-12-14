@@ -29,11 +29,11 @@
 {"note": "digital-employee.md", "kind": "quote", "arg": "docs/products/dingtalk-tag/dingtalk-tag-index.md | 创建 / 新建数字员工", "ok": true, "detail": "", "line": 22}
 {"note": "digital-employee.md", "kind": "quote", "arg": "docs/external/open-platform/dws-cli-log.md | 数字员工创建灰度申请", "ok": true, "detail": "", "line": 607}
 {"note": "digital-employee.md", "kind": "code", "arg": "internal/helpers/deap_agent_access_policy.go | validMachineString(b.RuntimeBindingID)", "ok": true, "detail": "", "line": 23}
-{"note": "digital-employee.md", "kind": "quote", "arg": "docs/upstream/digital-employee-adapters.md | 钉钉平台保证私聊可见即可以聊天", "ok": true, "detail": "", "line": 75}
-{"note": "digital-employee.md", "kind": "quote", "arg": "docs/upstream/digital-employee-adapters.md | 投递权限由平台生效", "ok": true, "detail": "", "line": 77}
+{"note": "digital-employee.md", "kind": "quote", "arg": "docs/upstream/digital-employee-adapters.md | 钉钉平台保证私聊可见即可以聊天", "ok": true, "detail": "", "line": 82}
+{"note": "digital-employee.md", "kind": "quote", "arg": "docs/upstream/digital-employee-adapters.md | 投递权限由平台生效", "ok": true, "detail": "", "line": 84}
 {"note": "digital-employee.md", "kind": "code", "arg": "internal/helpers/deap_agent_runtime.go | employeeBindingAccessPolicy(r.cfg.Binding) == \"platform\"", "ok": true, "detail": "", "line": 258}
-{"note": "digital-employee.md", "kind": "quote", "arg": "docs/upstream/digital-employee-adapters.md | 其他本地通道和机器人保留本地用户/群白名单", "ok": true, "detail": "", "line": 77}
-{"note": "digital-employee.md", "kind": "quote", "arg": "docs/products/dingtalk-tag/manage-and-connect.md | 默认仅主管可用", "ok": true, "detail": "", "line": 60}
+{"note": "digital-employee.md", "kind": "quote", "arg": "docs/upstream/digital-employee-adapters.md | 其他本地通道和机器人保留本地用户/群白名单", "ok": true, "detail": "", "line": 84}
+{"note": "digital-employee.md", "kind": "quote", "arg": "docs/products/dingtalk-tag/manage-and-connect.md | 默认仅主管可用", "ok": true, "detail": "", "line": 61}
 {"note": "digital-employee.md", "kind": "quote", "arg": "docs/skills/dingtalk-tag.md | robotUid", "ok": true, "detail": "", "line": 52}
 {"note": "digital-employee.md", "kind": "quote", "arg": "docs/skills/dingtalk-tag.md | 不要回退到机器人创建流程", "ok": true, "detail": "", "line": 53}
 {"note": "digital-employee.md", "kind": "absent", "arg": "robotcode @ internal/helpers/deap_agent*.go", "ok": true, "detail": "", "line": 0}
@@ -59,7 +59,7 @@
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/transport/client.go | statusCode == http.StatusTooManyRequests || statusCode >= http.StatusInternalServerError", "ok": true, "detail": "", "line": 1029}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/runner.go | \"business_error\",", "ok": true, "detail": "", "line": 1118}
 {"note": "rate-limit-and-backend.md", "kind": "quote", "arg": "docs/products/chat/message-query.md | `--page-delay` 默认 200ms", "ok": true, "detail": "", "line": 43}
-{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/helpers/devapp_connect.go | \"user-rate-limit\", 20", "ok": true, "detail": "", "line": 624}
+{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/helpers/devapp_connect.go | \"user-rate-limit\", 20", "ok": true, "detail": "", "line": 644}
 {"note": "rate-limit-and-backend.md", "kind": "absent", "arg": "x-ratelimit @ internal/transport/*.go !_test.go", "ok": true, "detail": "", "line": 0}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/shortcut/chat/active_conversations_result.go | details[\"retryAfter\"]", "ok": true, "detail": "", "line": 164}
 {"note": "sport-admin-and-group-binding.md", "kind": "code", "arg": "internal/helpers/sport_read.go | func newSportOrgAdminCmd()", "ok": true, "detail": "", "line": 378}

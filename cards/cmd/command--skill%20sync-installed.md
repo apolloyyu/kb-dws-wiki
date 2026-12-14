@@ -4,7 +4,7 @@ kind: command
 completeness: partial
 usage: dws skill sync-installed
 description: —
-source: internal/app/gray_skill_setup.go:456
+source: internal/app/gray_skill_setup.go:648
 visible_flags: 0
 partial_reason: unverified_flags,missing_description
 

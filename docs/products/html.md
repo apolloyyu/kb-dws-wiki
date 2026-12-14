@@ -1,12 +1,14 @@
 ---
-source_path: "skills/mono/references/products/html.md"
-source_commit: "7c23b10f"
+source_path: "skills/multi/dingtalk-misc/references/html.md"
+source_commit: "f3d1119d"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
 # HTML 文件 (html) 命令参考
 
-`html` 面向钉盘或文档空间中的原生 `.html` / `.htm` 文件，把内容作为单个纯文本文件读写。在线富文本文档（`adoc`）仍使用 [`doc.md`](./doc.md)；原生 `.md` 文件使用 [`markdown.md`](./markdown.md)。
+> 本文件为 `dingtalk-misc` 内原生 HTML 产品入口。命令前缀：`dws html`。Distinct from `dingtalk-doc`（在线富文本文档与块编辑）、`dingtalk-drive`（任意类型文件的一般存储与传输）。
+
+`html` 面向钉盘或文档空间中的原生 `.html` / `.htm` 文件，把内容作为单个纯文本文件读写。在线富文本文档（`adoc`）仍使用 [`dingtalk-doc`](../../dingtalk-doc/references/doc.md)；原生 `.md` 文件使用 [`markdown.md`](./markdown.md)。
 
 ## 命令总览
 
@@ -17,7 +19,7 @@ layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 | `html overwrite` | 全量覆盖已有 `.html` / `.htm` 文件 |
 | `html patch` | 按字面量或 RE2 正则局部替换 |
 
-> 历史版本列表、下载指定版本、回滚与文件评论使用 [`drive.md`](./drive.md)。
+> 历史版本列表、下载指定版本、回滚与文件评论使用 [`dingtalk-drive`](../../dingtalk-drive/references/drive.md)。
 
 ## 读取 HTML
 
@@ -126,8 +128,8 @@ Flags:
 
 关键区分：
 
-- 原生 `.html` / `.htm` 内容读写用 `html`；在线富文本文档用 `doc`。
-- 任意类型文件的一般上传/下载用 [`drive.md`](./drive.md)；明确需要 HTML 文件类型契约（扩展名校验、`text/html` MIME）时用 `html`。
+- 原生 `.html` / `.htm` 内容读写用 `html`；在线富文本文档用 [`dingtalk-doc`](../../dingtalk-doc/references/doc.md)。
+- 任意类型文件的一般上传/下载用 [`dingtalk-drive`](../../dingtalk-drive/references/drive.md)；明确需要 HTML 文件类型契约（扩展名校验、`text/html` MIME）时用 `html`。
 - 原生 `.md` 文件的读取、对比、覆盖与局部替换用 [`markdown.md`](./markdown.md)。
 - 把本地文件导入并转换为在线文档用 `doc import`，不是 `html create`。
 - `create` 只创建新文件；覆盖已有文件用 `overwrite`。

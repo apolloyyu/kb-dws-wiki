@@ -5,11 +5,11 @@ completeness: full
 usage: dws skill setup
 description: 安装 dws 自身 skill 到 Agent 目录
 example: dws skill setup --mode multi --target claude --dry-run
-source: internal/app/skill_setup.go:230
+source: internal/app/skill_setup.go:223
 visible_flags: 6
 
 ## Flags
-- --mode <String>: skill 模式：mono | multi（不指定则交互询问）
+- --mode <String>: skill 模式：multi（默认）
 - --target <String>: 目标 Agent：all |
 - --source <String>: skill 源、dws-skills.zip 解压或源码仓库目录（默认使用当前二进制内嵌版本）
 - --yes <Bool>: 跳过确认提示（仅供脚本使用；删除操作仍会先备份到 ~/.dws/skill-backups/）

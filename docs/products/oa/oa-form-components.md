@@ -1,6 +1,6 @@
 ---
-source_path: "skills/mono/references/products/oa/oa-form-components.md"
-source_commit: "7c23b10f"
+source_path: "skills/multi/dingtalk-misc/references/oa/oa-form-components.md"
+source_commit: "f3d1119d"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
@@ -9,6 +9,16 @@ layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 本文档详细描述钉钉 OA 审批中每种表单控件（componentName）在**发起审批实例**时 `formComponentValues` 的 `value` 格式、约束和注意事项。
 
 > **核心原则：** `formComponentValues[].name` 必须与审批模板中控件的 `props.label` **完全一致**，`value` 为字符串类型（最大 65535 字符）。
+
+## 目录
+
+- [通用约束](#通用约束)
+- [基础控件](#基础控件)
+- [增强控件](#增强控件)
+- [复合控件](#复合控件)
+- [未定义稳定格式的控件](#未定义稳定格式的控件)
+- [API 不支持的控件](#api-不支持的控件)
+- [组装优先级](#组装优先级)
 
 ---
 
@@ -576,6 +586,18 @@ children 条目（位于容器 value 字符串内部，`key`=子控件 props.id�
 > - 明细级 `overtimeDurationStatus`（detailList[].approveInfo）：0=回填 / 1=回填并提示 message / 2=该日禁止加班（置灰禁提交；CLI 应终止并转告 message）。CLI 时长以服务端计算为准，天然满足回填语义。
 > - 提交侧对照注记（CLI 不组装）：startTime/finishTime extendValue 可注入 `timeZoneInfo`（跨时区场景）；`type` 加班类型多天按 detailList dayType 优先级（holiday>restDay>workDay）自动回填；`punchDetails` 打卡明细为纯展示组件（不收集不组装）；duration 手改会写 extendValue.customDuration（CLI 禁止手改，不产生该字段）；批量加班响应 `approveAlertInfo`（title/content/detailKey）为班次冲突提示，须原样转告。
 
+## 未定义稳定格式的控件
+
+以下控件可能出现在 `form-schema` 中，但当前 DWS Skill、CLI Schema 和可检索的官方开放平台资料没有提供经验证的稳定 value 契约。不要套用相似控件格式或用真实审批试探：
+
+| 控件 | componentName | 处理 |
+|---|---|---|
+| 未专项支持的业务套件 | `DDBizSuite` | 容器提交契约未知；即使套件本身非必填也停止，不把 children 当普通顶层字段提交 |
+| 级联选择 | `CascadeField` | Schema 未给出真实选项或 CLI 未公开稳定值时停止，不用显示文本猜 value |
+| 开放数据 | `OpenDataField` | 数据源选择结果没有 CLI 已公开的稳定值契约时停止 |
+
+遇到其他未列出的 `componentName` 也按同一规则处理。只有本文件明确给出 value 格式时，才自动组装该控件。
+
 ---
 
 ## API 不支持的控件
@@ -600,7 +622,7 @@ children 条目（位于容器 value 字符串内部，`key`=子控件 props.id�
 
 1. **每次发起前都重新调用 `form-schema`**，不得复用旧结果（模板可能已被修改）
 2. 先读 `form-schema` 返回的 `content`，识别所有控件的 `label`、`componentName`、`options`、`props.required`
-3. **检查是否存在不支持控件且为必填项（`props.required: true`）**，若有则直接告知用户该模板不支持通过 CLI 发起，请在钉钉客户端操作
+3. **检查是否存在未知控件、未定义稳定格式的控件或不支持控件，且为必填项（`props.required: true`）**；若有则直接告知用户该模板不支持安全自动发起，请在钉钉客户端操作
 4. 按本文档中每种控件的 value 格式组装 `formComponentValues`
 5. **不要把 `form-schema` 的 `content` 当成可直接提交的模板**
 6. 遇到 API 不支持的控件（非必填），跳过并告知用户

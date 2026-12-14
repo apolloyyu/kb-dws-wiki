@@ -1,6 +1,6 @@
 ---
-source_path: "skills/mono/references/products/dingtalk-tag/manage.md"
-source_commit: "7c23b10f"
+source_path: "skills/multi/dingtalk-tag/references/manage.md"
+source_commit: "f3d1119d"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 

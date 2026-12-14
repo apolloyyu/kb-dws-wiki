@@ -1,12 +1,12 @@
 ---
-source_path: "skills/mono/references/products/ding.md"
-source_commit: "7c23b10f"
+source_path: "skills/multi/dingtalk-misc/references/ding.md"
+source_commit: "f3d1119d"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
 # DING 消息
 
-完成根 Skill 前置要求后，本页是 DING 唯一默认 Reference。已知路径直接执行；仅在
+完成 shared 前置读取后，本页是 DING 唯一默认 Reference。已知路径直接执行；仅在
 真实 `unknown command` / `unknown flag` 时读一次 leaf Help，契约不确定时读一次
 compact leaf Schema。业务失败不是命令漂移，不能触发命令探索。
 
@@ -39,7 +39,7 @@ compact leaf Schema。业务失败不是命令漂移，不能触发命令探索�
 | 把聊天消息转为 DING | `dws ding message send-by-message` | 使用目标会话和消息的稳定 ID |
 | 撤回当前用户 DING | `dws ding message recall-personal` | 使用发送回执的 `openDingId` |
 | 撤回机器人 DING | `dws ding message recall` | 使用同一 `robot-code` 和 `openDingId` |
-| 普通聊天、建群、群消息和解散群 | [chat.md](./chat.md) | Chat 拥有群资源，DING 只负责强提醒 |
+| 普通聊天、建群、群消息和解散群 | `dingtalk-chat` | Chat 拥有群资源，DING 只负责强提醒 |
 
 全链使用同一 profile。零/多候选、身份不明或 profile 不一致时停止，禁止取首项或
 按内容猜 ID。成功必须有业务回执；失败、投递未知、未确认状态不得报成功。
@@ -109,9 +109,9 @@ dws ding message recall-personal --id <OPEN_DING_ID> --format json
 
 ## 临时群消息转 DING 的有界状态链
 
-这类跨产品任务只按需读取 [Chat Reference](./chat.md) 的群生命周期章节；不加载聊天消息
-查询、搜索或消息动作章节，除非用户另外要求操作源聊天消息。人员只使用本页已给出的
-person 入口；其他搜人意图才读取 [AISearch Reference](./aisearch.md)。按“身份与稳定 ID”
+这类跨产品任务只为群生命周期加载 `dingtalk-chat` 的 `group-admin.md`；不加载聊天消息
+查询、搜索或消息动作 Reference，除非用户另外要求操作源聊天消息。人员只使用
+`dingtalk-aisearch` 根 Skill 的 person 入口，不加载其二级 Reference；按“身份与稳定 ID”
 一次解析后，同时复用其 `openDingTalkId` 建群和作为 DING 接收人，禁止在 Chat 内再次按
 姓名解析。
 
@@ -178,3 +178,13 @@ dws ding message recall --id <OPEN_DING_ID> --format json
 - 需要调用方控制幂等时，为个人发送或消息转 DING 生成一次稳定 `--uuid`；同一
   逻辑请求的安全重试必须复用，不能为每次尝试生成新键。
 - 跨产品补偿由工作流所有者负责；DING 返回真实失败状态和已产生的稳定资源 ID。
+
+<!-- VISIBLE_SHORTCUTS_START -->
+## Shortcuts（无专用脚本/recipe 时优先）
+
+以下 shortcut 同时进入公开 catalog 与 Runtime Schema。按本 skill/recipe 路由，命中时 Shortcut 优先于原子命令。参数只查 `dws schema --cli-path "ding +<shortcut>" --compact --jq '{cli_path,parameters,constraints,confirmation}' -f json`；仅需且已发布 `result` 时查 `--jq '{cli_path,outcomes:.result.outcomes,pagination}'`，字段级再查 `data_schema`；缺失不以 Help/样例推断。Schema 不可用才读一次已知 leaf Help；`unknown flag` 用同 leaf Help 修正一次。`unknown command` 禁 Help：错误 suggestion → 已加载 Skill/reference 明确入口；均无则报漂移。禁全 Catalog/root/parent/product Help；仅映射、接口或 provenance 审计省略 `--compact`。现有路由和 reference 均无法定位低频能力时，才用 `dws shortcut list --service ding --format json` 发现。
+
+| Shortcut | 风险 | 适用场景 |
+|---|---|---|
+| `dws ding +receiver-status` | read | 查询 DING 消息接收人已读状态 |
+<!-- VISIBLE_SHORTCUTS_END -->

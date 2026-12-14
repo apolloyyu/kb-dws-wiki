@@ -1,6 +1,6 @@
 ---
-source_path: "skills/mono/references/products/oa/template/process-nodes.md"
-source_commit: "7c23b10f"
+source_path: "skills/multi/dingtalk-misc/references/oa/template/process-nodes.md"
+source_commit: "f3d1119d"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
@@ -79,7 +79,7 @@ layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 |------|------|------|------|
 | `name` | string | 是 | 节点显示名称 |
 | `type` | string | 是 | 节点类型标识 |
-| `nodeId` | string | 是 | 节点唯一标识。发起节点固定为 `sid-startevent`，其他节点通过 [`generate_node_id.py`](../../../../scripts/generate_node_id.py) 脚本生成，格式为 `{4位hex}_{4位hex}` |
+| `nodeId` | string | 是 | 节点唯一标识。发起节点固定为 `sid-startevent`，其他节点通过 [`generate_node_id.py`](../../../scripts/generate_node_id.py) 脚本生成，格式为 `{4位hex}_{4位hex}` |
 | `prevId` | string | 是 | 上一个节点的 `nodeId`（发起节点无此字段） |
 | `isDefaultName` | boolean | 否 | 是否为系统默认名称 |
 | `properties` | object | 是 | 节点配置属性（各类型不同） |

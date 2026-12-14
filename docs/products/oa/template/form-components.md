@@ -1,6 +1,6 @@
 ---
-source_path: "skills/mono/references/products/oa/template/form-components.md"
-source_commit: "7c23b10f"
+source_path: "skills/multi/dingtalk-misc/references/oa/template/form-components.md"
+source_commit: "f3d1119d"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
@@ -115,7 +115,7 @@ layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 | 字段 | 类型 | 必填 | 说明 |
 |------|------|------|------|
 | `componentName` | string | 是 | 控件类型标识 |
-| `props.id` | string | 是 | 唯一标识，格式 `{componentName}_{随机字符串}`，通过 [`generate_form_component_id.py`](../../../../scripts/generate_form_component_id.py) 脚本生成 |
+| `props.id` | string | 是 | 唯一标识，格式 `{componentName}_{随机字符串}`，通过 [`generate_form_component_id.py`](../../../scripts/generate_form_component_id.py) 脚本生成 |
 | `props.label` | string/array | 是 | 控件标题，日期区间/地点为 `["开始","结束"]` |
 | `props.placeholder` | string | 否 | 占位提示文字 |
 | `props.required` | boolean | 否 | 是否必填，默认 false |

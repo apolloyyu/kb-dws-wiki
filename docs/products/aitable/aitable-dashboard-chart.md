@@ -1,15 +1,14 @@
 ---
-source_path: "skills/mono/references/products/aitable/aitable-dashboard-chart.md"
-source_commit: "7c23b10f"
+source_path: "skills/multi/dingtalk-aitable/references/aitable/aitable-dashboard-chart.md"
+source_commit: "f3d1119d"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
-# dashboard & chart — 仪表盘与图表
+# dashboard & chart — 专项配置
 
-## 按需处理
+新建或重构分析仪表盘、需要选图/指标/布局、图表批建恢复决策或发现数值/页面异常时读取；Chart config 和 Dashboard 完整 config/自动布局也按本文处理。普通 Dashboard 按名称创建、读取、改名或删除仍走根 Skill 直达。
 
-新建/重构分析仪表盘、选图/指标/布局不明、图表批建恢复决策或异常复验时，执行下方闭环；只有统计步骤可按需读取 [record-stats](aitable-record-stats.md) 或 [psql](aitable-psql.md)。简单修改语义明确且已有合法配置时直接使用，缺少 Dashboard 完整配置时才读取 `dashboard config-example`。
-已有真实 ID 时直接读取对应详情，不重复探索分组导航。
+只有分析仪表盘的统计步骤可按需读取 [record-stats](aitable-record-stats.md) 或 [psql](aitable-psql.md)；不全局放开其他 Reference。命令参数明确时直接执行，不重复发现。
 
 ## 图表与组件类型
 
@@ -177,37 +176,31 @@ SUMMARY 展示单个聚合数字，HISTOGRAM 比较分类，PIE 展示分布占�
 ## 要点
 
 - `dashboard get` 返回的 `charts[].chartId` 可直接给 `chart get` 使用
-- `dashboard share get` 可能返回 `404`（`retryable:true`）——从未分享、甚至刚开启分享后立即查都可能 404；`data` 为 `{}`。按可重试错误处理，不要误判为参数拼错。它有时也会返回 `success + data`（如关闭分享之后），行为不稳定，别用它当"是否已分享"的唯一判据。
-- `chart share get` 稳定返回 `success + data`（含 `enabled` 等），可用于分享状态判断；从未分享时 `enabled=false`，不会 404。
-- ⚠️ **`dashboard share update` 开启 ORG 分享后返回的 `shareType` 是 `"[1]"`（未映射回 `ORG`，服务端已知问题）**；`chart share update --share-type ORG` 则正确返回 `shareType="ORG"`。判断 dashboard 是否 ORG 分享时对 `"[1]"` 做兼容。
-- `chart share update` / `dashboard share update` 的 `--enabled` 是字符串 flag：`--enabled false`（空格）和 `--enabled=false` 都能正确关闭分享。
+- `chart create` 以及携带 `--layout` 的 `chart update` 会在写入前自动调用 `get_dashboard` 并强制校验根网格。只有 `schemaVersionTypeVerified=true` 时才使用原始类型判据：JSON number `2` 为 48 列，其他已验证值为 12 列；证据缺失时命令停止且不调用 Chart 写工具
+- 任务上下文已确认应用模式时，Chart 写命令显式传 `--is-app-mode=true`，DWS 按只读上下文强制使用 48 列；该上下文作为顶层 isAppMode 传给 MCP 作写前校验，不写入 config。未确认应用模式时省略，不能为了绕过 schemaVersion 证据传 true
+- 全局 12/48 列只适用于根布局。存在非根 `parentId` 时使用容器自己的坐标系；拿不到容器真实列数时，创建操作停止，更新操作省略 layout 以保留原值
+- `schemaVersion` 与 `isAppMode` 都是只读字段，不能写入 Dashboard config
+- 删除 dashboard 会级联删除其全部 chart；确认前必须说明该影响
+- `dashboard share get` 可能返回 `404`（资源不存在或未开通），需按可重试错误处理，不要误判为参数拼错
+- `chart share get` 可正常返回 `enabled/shareUrl`，用于分享状态判断
+- Dashboard 普通 CRUD 不在本文重新维护；需要完整配置时才读取 `dashboard config-example`
 
-## dashboard 子命令
+## Dashboard 专项命令
 
 | 命令 | 用途 | 必填参数 | 说明 |
 |------|------|----------|------|
-| `dashboard get` | 获取仪表盘详情（含 charts 列表） | `--base-id` `--dashboard-id` | — |
-| `dashboard create` | 创建仪表盘 | `--base-id` + (`--config` 或 `--name`) | `--name` 简化版创建空看板；`--config` 传完整 JSON |
-| `dashboard update` | 更新仪表盘 | `--base-id` `--dashboard-id` + (`--config` 或 `--name`) | `--name` 仅改名；`--config` 更新完整配置 |
-| `dashboard arrange` | 自动重排仪表盘图表布局 | `--base-id` `--dashboard-id` | 仅用户明确接受按行重排时使用，改变位置与宽高 |
-| `dashboard delete` | 删除仪表盘 | `--base-id` `--dashboard-id` `--yes` | — |
-| `dashboard config-example` | 查看仪表盘配置模板 | 无 | 仅在完整 config 结构缺失时调用一次 |
-| `dashboard share get` | 获取仪表盘分享配置 | `--base-id` `--dashboard-id` | 可能 404，见上方要点 |
-| `dashboard share update` | 更新仪表盘分享配置 | `--base-id` `--dashboard-id` `--enabled` | `--enabled true` 开启，`--share-type` 用 `ORG`（ORG 回显 `shareType="[1]"`）；部分组织禁用了 `PUBLIC` 公开分享；若报 `Illegal argument`，改用 `ORG`（组织内分享）。`--enabled false` 关闭 |
+| `dashboard config-example` | 查看完整仪表盘配置模板 | 无 | 仅在完整 config 结构缺失时调用一次 |
+| `dashboard arrange` | 自动重排图表布局 | `--base-id` `--dashboard-id` | 仅用户明确接受统一按行重排时使用；改变位置、宽高和叠放关系；返回 `{totalColumns, layout, alignedChartCount}` |
 
 ## chart 子命令
 
 | 命令 | 用途 | 必填参数 |
 |------|------|----------|
 | `chart get` | 获取图表详情 | `--base-id` `--dashboard-id` `--chart-id` |
-| `chart create` | 创建图表 | `--base-id` `--dashboard-id` `--config` `--layout` |
+| `chart create` | 创建图表 | `--base-id` `--dashboard-id` `--config` `--layout`；根布局按 Dashboard 元信息选择 12/48 列 |
 | `chart update` | 更新图表配置 | `--base-id` `--dashboard-id` `--chart-id` `--config` |
-| `chart delete` | 删除图表 | `--base-id` `--dashboard-id` `--chart-id` `--yes` |
+| `chart delete` | 删除图表 | `--base-id` `--dashboard-id` `--chart-id` | 不可逆；由 Runtime 请求确认，Reference 不携带确认绕过参数 |
 | `+chart-templates` | 读取请求类型配置与同级说明 | `--chart-types` |
-| `chart share get` | 获取图表分享配置 | `--base-id` `--dashboard-id` `--chart-id` |
-| `chart share update` | 更新图表分享配置（`--enabled true/false`，开启配 `--share-type`，用 `ORG`；部分组织禁用了 `PUBLIC` 公开分享；报 `Illegal argument` 时改用 `ORG`） | `--base-id` `--dashboard-id` `--chart-id` `--enabled` |
-
-> `chart create` 的 `--layout` 是**必填**；它和携带 layout 的 `chart update` 都会在写前自动调用 `get_dashboard` 并强制校验根布局。已确认应用模式时传只读上下文参数 `--is-app-mode=true`，使用 48 列；否则只有 `schemaVersionTypeVerified=true` 时才按原始类型判断，JSON number `2` 为 48 列，其他已验证值为 12 列。证据缺失、布局越界或使用非根容器 `parentId` 时停止且不调用 Chart 写工具；`parentId` 省略、为空或 `root-responsive-layout` 均属于根布局。`schemaVersion` 与 `isAppMode` 不能写入 Dashboard/Chart config。`chart update` 的 `--config` 也**必填**——即便只想改 layout，也要带完整 config，否则服务端拒绝。
 
 ## 配置获取流程
 

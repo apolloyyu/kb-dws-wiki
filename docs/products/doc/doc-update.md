@@ -1,6 +1,6 @@
 ---
 source_path: "skills/multi/dingtalk-doc/references/doc/doc-update.md"
-source_commit: "f3d1119d"
+source_commit: "02d0a1806"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 

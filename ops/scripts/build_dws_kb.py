@@ -5,7 +5,7 @@
 
 产出(全部机器生成,内容通路无 LLM):
   docs/                镜像层(逐字):command-index.md、CHANGELOG.md、products/**(来自
-                       skills/mono/references/products/,上游人写的产品线使用文档)、
+                       skills/multi/*/references/**/*.md,上游人写的产品线使用文档)、
                        skills/<产品>.md(skills/multi/*/SKILL.md)、upstream/*.md(仓库 docs/ 白名单设计文档)、
                        external/<库>/<slug>.md(其他知识库原文,如开放平台 dws 更新日志)
   graph/commands.jsonl 主命令树:命令+描述+适用场景(来自 command-index)+flags(源码静态提取,带 文件:行号)
@@ -130,6 +130,26 @@ def mirror_external(docs, prev):
     return out, warns
 
 
+# 跨 skill 均会出现的通用指南文件名,在 dingtalk-misc 下单独加 misc/ 命名空间以免与具体产品根文档混淆。
+MULTI_GENERIC_REFS = ("url-patterns.md", "intent-guide.md", "lite-recipes.md", "contracts.md")
+
+
+def multi_ref_dest(skill, sub_rel):
+    """将 skills/multi/<skill>/references/<sub_rel> 映射为 docs/ 下相对路径(POSIX)。
+    兼容既有 docs/products/<产品>.md 与 docs/products/<产品>/<子篇>.md 契约,零碰撞。"""
+    sub = sub_rel.replace(os.sep, "/")
+    if skill == "dingtalk-misc":
+        if sub in MULTI_GENERIC_REFS or sub.startswith("recipes/"):
+            return f"products/misc/{sub}"
+        return f"products/{sub}"
+    prod = skill if skill == "dingtalk-tag" else skill.removeprefix("dingtalk-")
+    if prod not in ("dingtalk-tag", "event") and (
+        sub == f"{prod}.md" or sub.startswith(f"{prod}/") or sub.startswith(f"{prod}-")
+    ):
+        return f"products/{sub}"
+    return f"products/{prod}/{sub}"
+
+
 def mirror(src, commit):
     docs = os.path.join(REPO, "docs")
     prev = os.path.join(REPO, ".external-prev")
@@ -141,15 +161,25 @@ def mirror(src, commit):
     copied = []
     plan = [("docs/command-index.md", "command-index.md"),
             ("CHANGELOG.md", "CHANGELOG.md")]
-    prod_src = os.path.join(src, "skills", "mono", "references", "products")
-    for root, _, files in os.walk(prod_src):
-        for fn in sorted(files):
-            sp = os.path.join(root, fn)
-            plan.append((rel(sp, src), os.path.join("products", rel(sp, prod_src))))
     multi = os.path.join(src, "skills", "multi")
+    seen_dest = {}
     for name in sorted(os.listdir(multi)) if os.path.isdir(multi) else []:
         if os.path.exists(os.path.join(multi, name, "SKILL.md")):
             plan.append((f"skills/multi/{name}/SKILL.md", f"skills/{name}.md"))
+        ref_root = os.path.join(multi, name, "references")
+        if os.path.isdir(ref_root):
+            for root, dirs, files in os.walk(ref_root):
+                dirs.sort()
+                for fn in sorted(files):
+                    if not fn.endswith(".md"):
+                        continue
+                    sp = os.path.join(root, fn)
+                    dp_rel = multi_ref_dest(name, rel(sp, ref_root))
+                    sp_rel = rel(sp, src).replace(os.sep, "/")
+                    if dp_rel in seen_dest:
+                        raise ValueError(f"mirror dest collision: {dp_rel} ({seen_dest[dp_rel]} vs {sp_rel})")
+                    seen_dest[dp_rel] = sp_rel
+                    plan.append((sp_rel, dp_rel))
     plan += [(f"docs/{fn}", f"upstream/{fn}") for fn in UPSTREAM_DOCS]
     for sp_rel, dp_rel in plan:
         sp = os.path.join(src, sp_rel)

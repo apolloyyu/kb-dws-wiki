@@ -46,7 +46,7 @@ contract:
 
 - 退避后重试,降低调用频率与并发;能用批量命令的不要逐条调用。
 - 分页拉取时加间隔:`--page-delay <毫秒>` 只能推荐给命令卡里有该参数的命令(如 `chat +chat-messages`、`+recent-conversations` 等);其他命令(如 `chat message search-advanced`)没有这个参数,不得推荐。
-  {{quote: docs/products/chat.md | `--page-delay` 默认 200ms}}
+  {{quote: docs/products/chat/message-query.md | `--page-delay` 默认 200ms}}
 - 需要实时收消息时用事件订阅(`dws event consume`),不要高频轮询拉消息。
 - 持续限流时保留报错里的 Trace ID 和 Server Code,到 dws 开源仓库提 issue 或通过开放平台工单反馈。
 

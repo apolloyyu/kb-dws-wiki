@@ -1,13 +1,13 @@
 ---
-source_path: "skills/mono/references/products/aitable/aitable-attachment.md"
-source_commit: "7c23b10f"
+source_path: "skills/multi/dingtalk-aitable/references/aitable/aitable-attachment.md"
+source_commit: "f3d1119d"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
 # attachment — 附件上传
 
 > **STOP — 不要使用钉盘 (drive) 上传！** 钉盘 fileId 无法写入 attachment 字段。必须使用以下流程。
-
+>
 > 本地文件用 `+attachment-put`（上传并写入已有记录）或以下上传流程；已有可直接下载的在线 URL，可在原子 `record create/update` 的附件字段直接传 `[{"url":"https://..."}]`。URL 转存为 best-effort 异步操作，成功回执只表示已受理，需独立回读并确认附件可用。
 
 钉钉文档节点链接可直接写入 `[{"url":"https://alidocs.dingtalk.com/i/nodes/节点ID"}]`。省略 `isLink` 为默认链接模式；服务端校验源权限后保存真实名称、类型及节点链接，不导出、不转存、不扩大权限。

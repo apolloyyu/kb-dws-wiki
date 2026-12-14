@@ -1,6 +1,6 @@
 ---
 source_path: "docs/architecture.md"
-source_commit: "7c23b10f"
+source_commit: "f3d1119d"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
@@ -51,7 +51,7 @@ layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 - `pkg/edition`: edition detection (oss vs enterprise)
 - `pkg/mcptypes`: MCP protocol type definitions
 - `internal/syncdata`: generated static endpoint and command-routing data synced from the Wukong baseline
-- `skills/`: bundled agent skills (mono/ and multi/ layouts)
+- `skills/multi/`: product and shared Agent Skills bundled with the CLI
 - `test/`: CLI, integration, contract, unit, and skill E2E tests
 - `scripts/`: install scripts, policy checks, and CI helpers
 

@@ -1,6 +1,6 @@
 ---
-source_path: "skills/mono/references/products/openapi-explorer.md"
-source_commit: "7c23b10f"
+source_path: "skills/multi/dingtalk-misc/references/openapi-explorer.md"
+source_commit: "f3d1119d"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
@@ -10,7 +10,7 @@ layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 
 ## 强制发现顺序
 
-1. **先找现有 DWS 能力**：按产品参考、leaf `--help`、Shortcut 和精确 leaf Schema 检查现有命令。已有产品命令能完成时不得退化到 Raw API；`api` 本身继续排除在 Agent Schema 外。
+1. **先找现有 DWS 能力**：按产品 Skill、leaf `--help`、Shortcut 和精确 leaf Schema 检查现有命令。已有产品命令能完成时不得退化到 Raw API；`api` 本身继续排除在 Agent Schema 外。
 2. **读取官方 Agent 索引**：只读取 [`https://open.dingtalk.com/llms.txt`](https://open.dingtalk.com/llms.txt)，再沿其中的产品线 `llms-*.txt` 进入具体 API `.md`。不要使用搜索引擎摘要、第三方博客或缓存副本拼装请求。
 3. **跟随推荐接口**：文档标记旧版、不推荐或给出替代接口时，继续读取官方推荐接口的 `.md`，最终只使用推荐版本。
 4. **提取完整契约**：必须获得 HTTP method、完整 URL、应用类型、Token 类型、权限点、query/body/multipart 参数、分页字段、限制和风险。缺一项就停止，不得猜 path、字段名或枚举值。

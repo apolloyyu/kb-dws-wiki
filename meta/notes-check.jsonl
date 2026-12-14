@@ -1,5 +1,5 @@
 {"note": "calendar-agenda-completeness.md", "kind": "code", "arg": "skills/multi/dingtalk-calendar/scripts/calendar_today_agenda.py | def select_calendars", "ok": true, "detail": "", "line": 86}
-{"note": "calendar-agenda-completeness.md", "kind": "code", "arg": "skills/mono/scripts/calendar_today_agenda.py | MAX_PAGES = 20", "ok": true, "detail": "", "line": 23}
+{"note": "calendar-agenda-completeness.md", "kind": "code", "arg": "skills/multi/dingtalk-calendar/scripts/calendar_today_agenda.py | MAX_PAGES = 20", "ok": true, "detail": "", "line": 23}
 {"note": "calendar-agenda-completeness.md", "kind": "code", "arg": "skills/multi/dingtalk-calendar/scripts/calendar_today_agenda.py | target[\"sources\"].append(source)", "ok": true, "detail": "", "line": 250}
 {"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/chatmsg.go | func ProjectMessageV1(m map[string]any, includeReactions bool)", "ok": true, "detail": "", "line": 370}
 {"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/chatmsg.go | func Text(m map[string]any) any", "ok": true, "detail": "", "line": 278}
@@ -27,7 +27,7 @@
 {"note": "digital-employee.md", "kind": "quote", "arg": "docs/products/dingtalk-tag/dingtalk-tag-index.md | deap-dev", "ok": true, "detail": "", "line": 42}
 {"note": "digital-employee.md", "kind": "confirmed", "arg": "产品方 2026-10-15", "ok": true, "detail": "", "line": 0}
 {"note": "digital-employee.md", "kind": "quote", "arg": "docs/products/dingtalk-tag/dingtalk-tag-index.md | 创建 / 新建数字员工", "ok": true, "detail": "", "line": 22}
-{"note": "digital-employee.md", "kind": "quote", "arg": "docs/external/open-platform/dws-cli-log.md | 数字员工创建灰度申请", "ok": true, "detail": "", "line": 556}
+{"note": "digital-employee.md", "kind": "quote", "arg": "docs/external/open-platform/dws-cli-log.md | 数字员工创建灰度申请", "ok": true, "detail": "", "line": 607}
 {"note": "digital-employee.md", "kind": "code", "arg": "internal/helpers/deap_agent_access_policy.go | validMachineString(b.RuntimeBindingID)", "ok": true, "detail": "", "line": 23}
 {"note": "digital-employee.md", "kind": "quote", "arg": "docs/upstream/digital-employee-adapters.md | 钉钉平台保证私聊可见即可以聊天", "ok": true, "detail": "", "line": 75}
 {"note": "digital-employee.md", "kind": "quote", "arg": "docs/upstream/digital-employee-adapters.md | 投递权限由平台生效", "ok": true, "detail": "", "line": 77}
@@ -48,7 +48,7 @@
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/direct_runtime.go | mcp-gw.dingtalk.com", "ok": true, "detail": "", "line": 119}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/server_failure_classifier.go | operation := \"tools/call\"", "ok": true, "detail": "", "line": 241}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/api_command.go | 直接调用钉钉 OpenAPI", "ok": true, "detail": "", "line": 64}
-{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "README_zh.md | 仅通过 MCP 默认凭证登录不支持 Raw API 调用", "ok": true, "detail": "", "line": 658}
+{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "README_zh.md | 仅通过 MCP 默认凭证登录不支持 Raw API 调用", "ok": true, "detail": "", "line": 618}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/server_failure_classifier.go | if code == \"RATE_LIMIT_ERROR\"", "ok": true, "detail": "", "line": 96}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/server_failure_classifier.go | 请等待 10 秒后重试", "ok": true, "detail": "", "line": 99}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/transport/diagnostics.go | server_error_code", "ok": true, "detail": "", "line": 362}
@@ -58,7 +58,7 @@
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/transport/client.go | defaultMaxRetries    = 1", "ok": true, "detail": "", "line": 71}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/transport/client.go | statusCode == http.StatusTooManyRequests || statusCode >= http.StatusInternalServerError", "ok": true, "detail": "", "line": 1029}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/runner.go | \"business_error\",", "ok": true, "detail": "", "line": 1118}
-{"note": "rate-limit-and-backend.md", "kind": "quote", "arg": "docs/products/chat.md | `--page-delay` 默认 200ms", "ok": true, "detail": "", "line": 33}
+{"note": "rate-limit-and-backend.md", "kind": "quote", "arg": "docs/products/chat/message-query.md | `--page-delay` 默认 200ms", "ok": true, "detail": "", "line": 43}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/helpers/devapp_connect.go | \"user-rate-limit\", 20", "ok": true, "detail": "", "line": 624}
 {"note": "rate-limit-and-backend.md", "kind": "absent", "arg": "x-ratelimit @ internal/transport/*.go !_test.go", "ok": true, "detail": "", "line": 0}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/shortcut/chat/active_conversations_result.go | details[\"retryAfter\"]", "ok": true, "detail": "", "line": 164}

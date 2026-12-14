@@ -1,6 +1,6 @@
 ---
-source_path: "skills/mono/references/products/calendar.md"
-source_commit: "7c23b10f"
+source_path: "skills/multi/dingtalk-calendar/references/calendar.md"
+source_commit: "f3d1119d"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
@@ -136,6 +136,8 @@ Flags:
 **默认行为**：不传 `--start` / `--end` 时，默认返回今天的日程（00:00:00 ~ 23:59:59）。
 **权限**：查询共享日历下的日程时，至少要有reader权限。
 **分页**：单次最多返回 `--limit` 指定的条数（默认/最大 100）；当结果超过 limit 时，返回体包含 `nextCursor` 字段。首次查询无需传 `--cursor`，仅在翻页时将上一次返回的 `nextCursor` 作为 `--cursor` 传入。
+
+**完整汇总**：用户要求“完整”“不要漏掉后面的记录”或跨月计数时，必须持续使用 `nextCursor` 取完每个时间窗，再按月/日聚合。最终答复优先给“月份 → 数量”的完整总表；只有用户明确要求逐条明细时才展开，且应分段或压缩展示，不能让长表截断后续月份和计数。
 
 
 ### 获取日程详情
@@ -300,12 +302,14 @@ Flags:
 
 > **CAUTION:** 不可逆操作 — 所有参会人同步取消，必须先向用户确认。
 
+删除后的 `event get` 可能仍返回历史对象，不可仅凭“还能 get 到”断言删除失败，也不可在返回未含 `status=cancelled` 时编造该状态。可靠口径是：保留删除前的 `eventId`、标题、日历本和起止时间；删除成功后用完全相同的日历本/时间窗查询活跃列表，按 `eventId` 和标题确认目标不再出现。若目标仍在活跃列表中，明确报告终态未确认。
+
 ```
 Usage:
   dws calendar event delete [flags]
 Example:
-  dws calendar event delete --id <EVENT_ID> --yes
-  dws calendar event delete --id <EVENT_ID> --calendar-id <SHARED_CALENDAR_ID> --yes   # 删除其他日历本下的日程
+  dws calendar event delete --id <EVENT_ID>
+  dws calendar event delete --id <EVENT_ID> --calendar-id <SHARED_CALENDAR_ID>   # 删除其他日历本下的日程
 Flags:
       --id string            日程 ID (必填)
       --calendar-id string   日历 ID (可选，默认 primary 主日历；指定其他日历本时填写，可通过 `book list` 获取)
@@ -346,8 +350,8 @@ Flags:
 Usage:
   dws calendar attendee delete [flags]
 Example:
-  dws calendar attendee delete --event <EVENT_ID> --attendees <USER_ID> --yes
-  dws calendar attendee delete --event <EVENT_ID> --attendees <USER_ID> --calendar-id <SHARED_CALENDAR_ID> --yes   # 移除其他日历本下日程的参会人
+  dws calendar attendee delete --event <EVENT_ID> --attendees <USER_ID>
+  dws calendar attendee delete --event <EVENT_ID> --attendees <USER_ID> --calendar-id <SHARED_CALENDAR_ID>   # 移除其他日历本下日程的参会人
 Flags:
       --event string         日程 ID (必填)
       --attendees string     参会人 userId 列表，逗号分隔 (必填)
@@ -439,8 +443,8 @@ Flags:
 Usage:
   dws calendar room delete [flags]
 Example:
-  dws calendar room delete --event <EVENT_ID> --rooms <ROOM_ID> --yes
-  dws calendar room delete --event <EVENT_ID> --rooms <ROOM_ID> --calendar-id <SHARED_CALENDAR_ID> --yes   # 移除其他日历本下日程的会议室
+  dws calendar room delete --event <EVENT_ID> --rooms <ROOM_ID>
+  dws calendar room delete --event <EVENT_ID> --rooms <ROOM_ID> --calendar-id <SHARED_CALENDAR_ID>   # 移除其他日历本下日程的会议室
 Flags:
       --event string         日程 ID (必填)
       --rooms string         会议室 ID 列表 (必填)
@@ -778,7 +782,7 @@ dws calendar event list --start "2026-03-10T14:00:00+08:00" --end "2026-03-10T15
 
 | 脚本 | 场景 | 用法 |
 |------|------|------|
-| [calendar_today_agenda.py](../../scripts/calendar_today_agenda.py) | 发现并汇总本人钉钉、邮箱日历（含完整性和来源） | `python calendar_today_agenda.py yesterday --format json` |
+| [calendar_today_agenda.py](../scripts/calendar_today_agenda.py) | 发现并汇总本人钉钉、邮箱日历（含完整性和来源） | `python calendar_today_agenda.py yesterday --format json` |
 | [calendar_schedule_meeting.py](../scripts/calendar_schedule_meeting.py) | 一键创建日程+添加参会人+预定会议室；搜房失败时输出明确原因并返回非零退出码 | `python calendar_schedule_meeting.py --title "复盘会" --start "2026-03-15T14:00" --end "2026-03-15T15:00" --users userId1 --book-room` |
 | [calendar_free_slot_finder.py](../scripts/calendar_free_slot_finder.py) | 查询多人共同空闲时段 | `python calendar_free_slot_finder.py --users userId1,userId2 --date 2026-03-15` |
 

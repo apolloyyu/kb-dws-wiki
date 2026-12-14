@@ -1,6 +1,6 @@
 ---
-source_path: "skills/mono/references/products/aitable/aitable-best-practices.md"
-source_commit: "7c23b10f"
+source_path: "skills/multi/dingtalk-aitable/references/aitable/aitable-best-practices.md"
+source_commit: "f3d1119d"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
@@ -21,7 +21,7 @@ layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 1. **不要拉全量后在 context 里手动统计** — 自然语言分析先执行 `dws aitable ask -d <baseId> -q '<原问题>' --format json`；仅明确执行已写 SQL/指定底层命令，或 ask 明确失败且非认证/权限拒绝、已说明原因后，才按原意图使用下方统计路由：单表直接标量聚合用 `record stats`，分组/去重用 `record group-stats`，复杂服务端分析用 psql。JSON `outcome=pending` 或 `data.status=pending` 时只按 `meta.operation.next_command` 用同一 `askId` 续等并保持 JSON，缺少命令则保留 pending 并说明缺口，不重新问、不降级；超时或状态未知不作为明确失败。任一入口认证/权限失败均停止并修复，不跨入口规避
 2. **has_more=true 时不能做全局结论** — 数据可能不完整
 3. **优先用 `--filters` 在服务端过滤** — 不要拉全量后在本地 jq/grep
-4. **字段名必须来自 `table get` 真实返回** — 不要猜测 fieldId
+4. **fieldId 必须来自 `field get` 真实返回** — 不要猜测 fieldId
 5. **减少响应体积** — 用 `--field-ids` 仅返回需要的字段
 
 ## 3. 任务选路
@@ -34,7 +34,7 @@ layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 | 分组/去重统计 | `record group-stats` | 不要先拉全量再本地 groupby |
 | 全量导出为文件 | `export data` | 不要 `--all` 拉全量再写文件 |
 | 批量写入 | `record create`（分批 100 条） | 不要一次传超过 100 条 |
-| 附件上传 | `attachment upload` + `record update` | 不要在 cells 里伪造附件值 |
+| 附件/图片上传 | 本地文件用 `+attachment-put`；在线 URL 通过原子 `record create/update` 写入 | URL 转存异步执行，受理回执不代表附件已可下载，需独立验证 |
 | 文件级导入 | `import upload` + `import data` | 不要手动解析 xlsx 再逐条写入 |
 
 ## 4. 创建/修改后回读确认
@@ -44,7 +44,7 @@ layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 | 写操作 | 必须回读命令 | 确认内容 |
 |--------|-------------|----------|
 | `table create` | `table get --table-ids <新tableId>` | 表名、字段列表是否符合预期 |
-| `field create` | `table get --table-ids <tableId>` | 新字段是否出现在字段列表中 |
+| `field create` | `field get --table-id <tableId>` | 新字段是否出现在字段列表中 |
 | `record create/update` | `record query --record-ids <新recordId>` | 写入值是否正确 |
 
 ## 5. AI 字段注意事项

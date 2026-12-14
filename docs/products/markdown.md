@@ -1,12 +1,14 @@
 ---
-source_path: "skills/mono/references/products/markdown.md"
-source_commit: "7c23b10f"
+source_path: "skills/multi/dingtalk-misc/references/markdown.md"
+source_commit: "f3d1119d"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
 # Markdown 文件 (markdown) 命令参考
 
-`markdown` 面向钉盘或文档空间中的原生 `.md` 文件，把内容作为单个纯文本文件读写。在线富文本文档（`adoc`）仍使用 [`doc.md`](./doc.md)。
+> 本文件为 `dingtalk-misc` 内原生 Markdown 产品入口。命令前缀：`dws markdown`。Distinct from `dingtalk-doc`（在线富文本文档与块编辑）、`dingtalk-drive`（任意类型文件的一般存储与传输）。
+
+`markdown` 面向钉盘或文档空间中的原生 `.md` 文件，把内容作为单个纯文本文件读写。在线富文本文档（`adoc`）仍使用 [`dingtalk-doc`](../../dingtalk-doc/references/doc.md)。
 
 ## 命令总览
 
@@ -100,7 +102,7 @@ Flags:
       --context int     unified diff 上下文行数，必须为非负整数（默认 3）
 ```
 
-`--file` 与 `--version2` 互斥；`--file`、`--version`、`--version2` 至少指定一个。历史版本号先通过 `dws drive list --versions --node <fileId>` 获取。`diff` 只读取数据，在本地生成 unified diff；单侧内容上限 10 MB。版本列表、下载指定版本或回滚仍由 [`drive.md`](./drive.md) 负责。
+`--file` 与 `--version2` 互斥；`--file`、`--version`、`--version2` 至少指定一个。历史版本号先通过 `dws drive list --versions --node <fileId>` 获取。`diff` 只读取数据，在本地生成 unified diff；单侧内容上限 10 MB。版本列表、下载指定版本或回滚仍由 [`dingtalk-drive`](../../dingtalk-drive/references/drive.md) 负责。
 
 ## 全量覆盖 Markdown
 
@@ -185,8 +187,8 @@ Flags:
 
 关键区分：
 
-- 原生 `.md` 内容读写用 `markdown`；在线富文本文档读取与块编辑用 `doc`。
-- 任意类型文件的一般上传/下载用 [`drive.md`](./drive.md)；明确需要 Markdown 文本语义时用 `markdown`。
+- 原生 `.md` 内容读写用 `markdown`；在线富文本文档读取与块编辑用 [`dingtalk-doc`](../../dingtalk-doc/references/doc.md)。
+- 任意类型文件的一般上传/下载用 [`dingtalk-drive`](../../dingtalk-drive/references/drive.md)；明确需要 Markdown 文本语义时用 `markdown`。
 - Markdown 内容差异用 `markdown diff`；列版本、下载指定版本和回滚用 `drive`。
 - `create` 只创建新文件；覆盖已有文件用 `overwrite`。
 - `overwrite` 全量替换；`patch` 只替换命中片段。

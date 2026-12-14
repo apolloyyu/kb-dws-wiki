@@ -1,6 +1,6 @@
 ---
-source_path: "skills/mono/references/products/outbound-call.md"
-source_commit: "7c23b10f"
+source_path: "skills/multi/dingtalk-misc/references/outbound-call.md"
+source_commit: "f3d1119d"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
@@ -77,7 +77,7 @@ XX，你好！我是张三的 AI 助手，想和你确认一下明天上午九�
 
 节点三：收尾
 
-根据对方答复简短复述是否参加，不擅自承诺改期或其他未授权安排。完成任务且对方无新问题时，礼貌结束通话。
+完成任务且对方无新问题时，礼貌结束通话。
 
 异常处理：对方不方便或拒绝继续
 

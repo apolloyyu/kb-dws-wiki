@@ -1,54 +1,58 @@
 ---
-source_path: "skills/mono/references/products/devdoc.md"
-source_commit: "7c23b10f"
+source_path: "skills/multi/dingtalk-misc/references/devdoc.md"
+source_commit: "f3d1119d"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
-# 开放平台文档 (devdoc) 命令参考
+# devdoc — 开放平台文档
 
-搜索钉钉**开放平台**开发文档，用于回答开发者关于 OpenAPI、字段、错误码、接入指南、配额等技术问题。
-
-## 命令总览
-
-### 搜索开发文档
+## 搜索开放平台文档
 ```
 Usage:
   dws devdoc article search [flags]
 Example:
-  dws devdoc article search --query "OAuth2 接入"
-  dws devdoc article search --query "消息卡片" --page 2 --size 5
-  dws devdoc article search --query "机器人" --size 10
+  dws devdoc article search --query "OAuth2 接入" --page 1 --size 10 --format json
 Flags:
       --query string     搜索关键词 (必填)
-      --page int         分页页码 (从 1 开始，默认 1)
-      --size int         分页大小 (默认 10)
+      --page string      页码 (默认 1)
+      --size string      每页数量 (默认 10)
 ```
 
 ## 意图判断
 
-用户问开放平台 API / 字段 / 错误码 / SDK / 鉴权 / 回调 / 配额相关的技术细节:
-- 走 `devdoc article search`，把用户问的关键短语作为 `--query`
+- 用户说"开发文档 / API 文档 / 接口文档 / 调用报错" → `devdoc article search`
 
-关键区分:
-- devdoc(钉钉**开放平台**开发者文档，面向研发) vs doc(钉钉在线文档，面向普通用户内容)
-- devdoc 只做搜索，不做读取；命中条目返回标题、摘要、文档链接，由 Agent 引用链接或进一步浏览
+## 相关性、分页与搜索止损
 
-## 核心工作流
+- 优先原主题短语。指定查询词、页数、每页条数时原样执行，不擅自换词或缩减分页；空页也如实记录。未指定时先小页检索，按相关性和用户完整性要求决定续页，不默认翻全量。
+- 按标题、摘要核对产品、动作和接口主题。有返回不等于相关命中；完全无关与空结果都不能充当目标文档。摘要未提供的信息不能当成已读正文或已验证接口行为。
+- 普通查找无相关命中时，最多再用一个有依据的同义词或接口名改写；仍未命中就停止并说明尝试与限制。用户明确要求广搜时再扩大范围，不连续轮换近义词、切 AISearch 或读 help 碰运气。
+- 按实际链接去重，保留要求的标题、摘要、链接和分类，不猜链接。分别说明相关资料、无关返回和空页；未搜到不代表接口不存在。
+- 用户要求整理返回结果时，即使结果全不相关，也将真实条目按要求的标题、摘要、链接去重列出，并标为“无关/不满足主题”；不能只说“查过三页”而遗漏交付列表，也不能把这些条目称为目标文档。纯粹找目标文档则只需报告无相关命中。
+- 混合应用管理任务中文档未命中只阻塞依赖文档才能确定的步骤；已有可信参数的独立操作仍可继续。不为文档搜索创建应用、改权限或建版本。
+- 已知命令直接执行，参数确有疑问时才查一次精确 leaf。只整理用户所需字段，原始 JSON 留在轨迹，不反复复述。所有命令带 `--format json`。
 
-```bash
-# 开发者问"OAuth2 怎么接"
-dws devdoc article search --query "OAuth2 接入" --format json
+## 上下文传递
 
-# 命中结果多时翻页
-dws devdoc article search --query "消息卡片" --page 2 --size 5 --format json
+| 操作 | 从返回中提取 | 用于 |
+|------|-------------|------|
+| `devdoc article search` | 实际标题、摘要、链接及页码 | 判断相关性、去重后展示；无相关命中则明确未找到 |
 
-# 查错误码 / 字段含义
-dws devdoc article search --query "errcode 40078" --format json
-```
+---
 
-## 注意事项
+## SKILL 摘要（原 dingtalk-devdoc/SKILL.md 正文）
 
-- `--query` 必填；建议传用户原话里的关键名词（API 名、错误码、能力名），不要过度改写
-- 返回按相关性排序，默认 `--size 10`；要拿更多结果时先翻页，再考虑换关键词
-- 命中结果里的链接是钉钉开放平台公开文档，可直接给用户做参考
-- 不要把 devdoc 用来查业务数据（那是 aitable / doc / report 的事）；devdoc 只查**官方开发者文档**
+## 意图表
+
+| 用户说 | 命令 |
+|--------|------|
+| "查 OAuth2 接入文档" | `dws devdoc article search --query "OAuth2 接入"` |
+| "API 调用报错怎么办" | `dws devdoc article search --query "<报错关键词>"` |
+| "开放接口文档" | `dws devdoc article search --query "<接口名或场景>"` |
+
+## 跨产品协作
+
+- 钉钉云文档（个人 / 企业内文档）→ 切到 `dingtalk-doc`
+## 局部意图与 Recipe
+
+- [局部意图消歧](devdoc-intent-guide.md)。

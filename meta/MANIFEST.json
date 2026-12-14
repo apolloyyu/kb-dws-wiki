@@ -1,5 +1,5 @@
 {
-  "build_time": "2026-12-12T07:05:38+08:00",
+  "build_time": "2026-12-14T11:12:00+08:00",
   "cards": 1836,
   "cards_full": 1342,
   "commands": 1330,
@@ -83,7 +83,7 @@
     "skills/multi/dingtalk-misc/references/whiteboard/open-nodes-v1/04-text-style.md",
     "skills/multi/dingtalk-misc/references/whiteboard/render.md"
   ],
-  "pages": 253,
+  "pages": 381,
   "shortcuts": 506,
   "snapshot": {
     "anchor": "9e3a5d6f",
@@ -95,7 +95,7 @@
     "origin": "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli",
     "type": "llm-gen"
   },
-  "source_commit": "7c23b10f",
+  "source_commit": "f3d1119d",
   "spec_version": "1.0",
   "tags": [
     "dingtalk",

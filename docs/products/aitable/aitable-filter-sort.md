@@ -1,12 +1,12 @@
 ---
-source_path: "skills/mono/references/products/aitable/aitable-filter-sort.md"
-source_commit: "7c23b10f"
+source_path: "skills/multi/dingtalk-aitable/references/aitable/aitable-filter-sort.md"
+source_commit: "f3d1119d"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
-# filters & sort — 筛选排序语法参考
+# 记录筛选与排序语法
 
-> 视图（view）配置的 filter/sort/group **整体写入**请优先用 `view update filter` / `view update sort` / `view update group` 子命令，详见 [aitable-view-config.md](./aitable-view-config.md)。`record query --filters` 与持久化 View filter 是两套日期值协议：前者使用日期字符串/毫秒数，后者使用保留 JSON 类型的 relative/exact Scheme。不要混用。
+仅在记录查询或按条件批改明确涉及 AND/OR、日期或比较操作符时读取。本文件只负责 `record query --filters` / `--sort` 的记录级语法；视图的 filter/sort/group 由根 Skill 直接路由到视图布局 reference。选中本文后不要再加载视图 reference。
 
 ## filters 结构规范
 
@@ -103,9 +103,10 @@ CLI 同时兼容两种子条件写法（推荐格式 A）：
 dws aitable record query --base-id X --table-id Y \
   --filters '{"operator":"and","operands":[{"operator":"not_before","operands":["fldDate","2026-05-01"]},{"operator":"not_after","operands":["fldDate","2026-05-31"]}]}'
 ```
+
 ### View 日期 Scheme（仅 `view update filter`）
 
-以下结构已经过真实写入、读回和 UI 验证。最外层是数组，内部保留显式 `and/or` 根节点。
+持久化 View 使用经过真实写入、读回和 UI 验证的结构化日期 Scheme，不能与上面的 `record query --filters` 日期字符串协议混用。最外层是数组，内部保留显式 `and/or` 根节点。
 
 | UI 语义 | operator / value | JSON 类型要求 |
 |---|---|---|
@@ -118,27 +119,27 @@ dws aitable record query --base-id X --table-id Y \
 dws aitable view update filter --base-id X --table-id Y --view-id Z \
   --json '[{"operator":"and","operands":[{"operator":"date_eq","operands":["fldDate",{"type":"relative","period":"month","offset":0}]}]}]'
 
-# 过去 30 天；offset 是字符串
+# 过去 30 天；注意 offset 是字符串
 dws aitable view update filter --base-id X --table-id Y --view-id Z \
   --json '[{"operator":"and","operands":[{"operator":"from_now","operands":["fldDate",{"type":"relative","period":"day","offset":"-30"}]}]}]'
 
-# 指定日期；timestamp 是毫秒数字
+# 指定日期；timestamp 是毫秒数字，不是字符串
 dws aitable view update filter --base-id X --table-id Y --view-id Z \
   --json '[{"operator":"and","operands":[{"operator":"date_eq","operands":["fldDate",{"type":"exact","timestamp":1786896000000}]}]}]'
 ```
 
-写入后必须执行 `view get filter`，核对 operator、period、offset/timestamp 的值和 JSON 类型。`[object Object]`、`Invalid Date` 或类型被字符串化均不能判为成功。明确日期范围不得从等值 Scheme 猜测。
+写入成功后仍要执行 `view get filter`。`date_eq.offset` 被保存为字符串、`from_now.offset` 被保存为数字、`timestamp` 被字符串化，或页面出现 `[object Object]` / `Invalid Date`，都不能判为成功。明确日期范围不从上述等值 Scheme 推测；在当前 Runtime Schema 没有真实可验证结构时停止。
 
 ### 常见错误拼写（CLI 会自动提示纠正）
 
 | 错误写法 | 正确写法 | 说明 |
 |------------|-----------|------|
 | `equal` / `equals` / `is` / `==` | `eq` | 等于 |
-| `not_equal` / `not_equals` / `is_not` / `!=` | `ne` | 不等于 |
+| `neq` / `not_eq` / `not_equal` / `not_equals` / `is_not` / `!=` | `ne` | 不等于；CLI 会提示使用规范操作符 `ne` |
 | `like` / `contains` / `include` | `contain` | 文本包含 |
 | `greater_than` | `gt` | 大于 |
 | `less_than` | `lt` | 小于 |
-| `not_eq` / `not_contain` / `is_empty` | `ne` / `exclusive` / `un_exist` | 其他易混淆 |
+| `not_contain` / `is_empty` | `exclusive` / `un_exist` | 其他易混淆 |
 
 ### 错误示例
 
@@ -166,6 +167,10 @@ dws aitable record query --base-id X --table-id Y \
   --filters '{"operator":"and","operands":[{"operator":"eq","operands":["fldStatusId","optDoing"]},{"operator":"gt","operands":["fldStockId",0]}]}'
 ```
 
+分页时只透传服务端真实 `nextCursor`。出现 `pagination_cursor_cycle`、相同 cursor 或重复页时，保留已取记录并立即停止；不要用相同参数重跑，也不要切换到其他查询命令把不完整结果误报为完整。
+
+若写入已返回真实 recordId，但同一 Base/Table 的无筛选查询也无法读到该记录，问题已不属于 filters/sort 语法。保留写入返回和查询证据并停止；不要更换操作符、加载其他 AITable Reference 或 Help、重建表，也不要重放写入。
+
 ## sort 结构规范
 
 `--sort` 传 JSON 数组，排序方向字段**必须是 `direction`**，不要使用 `order`。
@@ -178,41 +183,3 @@ dws aitable record query --base-id X --table-id Y \
 ```bash
 --sort '[{"fieldId":"fldPriority","direction":"desc"},{"fieldId":"fldCreatedAt","direction":"asc"}]'
 ```
-
----
-
-## view update --config 中的 filter / sort 格式
-
-> **重要区分**：`record query --filters` 和 `view update --config` 中的 filter **格式不同**！
-
-| 场景 | filter 格式 | 说明 |
-|------|-------------|------|
-| `record query --filters` | **对象**：`{"operator":"and","operands":[...]}` | 直接传最外层逻辑对象 |
-| `view update --config` 的 filter | **数组**：`[{"operator":"and","operands":[...]}]` | 外面多一层数组包裹 |
-| `view update --config` 的 sort | **数组**：`[{"fieldId":"X","direction":"asc"}]` | 与 record query --sort 一致 |
-
-### 正确示例
-
-```bash
-# view update 设置筛选（filter 是数组）
-dws aitable view update --base-id X --table-id Y --view-id Z \
-  --config '{"filter":[{"operator":"and","operands":[{"operator":"eq","operands":["fldStatus","待处理"]}]}]}'
-
-# view update 设置排序（sort 是数组）
-dws aitable view update --base-id X --table-id Y --view-id Z \
-  --config '{"sort":[{"fieldId":"fldPriority","direction":"desc"}]}'
-
-# 同时设置 filter + sort + visibleFieldIds
-dws aitable view update --base-id X --table-id Y --view-id Z \
-  --config '{"filter":[{"operator":"and","operands":[{"operator":"eq","operands":["fldStatus","进行中"]}]}],"sort":[{"fieldId":"fldDate","direction":"asc"}],"visibleFieldIds":["fld1","fld2","fld3"]}'
-```
-
-### CLI 自动容错
-
-CLI 会自动修正以下常见错误格式（不会报错，但建议直接使用正确格式）：
-
-| 错误写法 | CLI 自动修正为 |
-|----------|---------------|
-| `"filter":{"operator":"and",...}` （对象） | `"filter":[{"operator":"and",...}]` （数组） |
-| `"sort":{"fieldId":"X","direction":"asc"}` （对象） | `"sort":[{"fieldId":"X","direction":"asc"}]` （数组） |
-| 子条件用 MCP 简写 `{"fieldId":"X","operator":"eq","value":"Y"}` | 自动转为 `{"operator":"eq","operands":["X","Y"]}` |

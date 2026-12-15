@@ -1,5 +1,5 @@
 {
-  "build_time": "2026-12-15T07:07:13+08:00",
+  "build_time": "2026-12-16T07:07:26+08:00",
   "cards": 1836,
   "cards_full": 1342,
   "commands": 1330,
@@ -95,7 +95,7 @@
     "origin": "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli",
     "type": "llm-gen"
   },
-  "source_commit": "02d0a1806",
+  "source_commit": "e7a3786b2",
   "spec_version": "1.0",
   "tags": [
     "dingtalk",

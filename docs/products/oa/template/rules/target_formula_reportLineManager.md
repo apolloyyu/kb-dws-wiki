@@ -1,6 +1,6 @@
 ---
 source_path: "skills/multi/dingtalk-misc/references/oa/template/rules/target_formula_reportLineManager.md"
-source_commit: "02d0a1806"
+source_commit: "e7a3786b2"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 

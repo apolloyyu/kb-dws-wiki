@@ -5,7 +5,7 @@ completeness: full
 usage: dws attendance approve templates
 description: 查询补卡/请假/加班/外出/出差审批提交链接
 example: dws attendance approve templates --type leave
-source: internal/helpers/attendance.go:962
+source: internal/helpers/attendance.go:963
 visible_flags: 1
 
 ## Flags

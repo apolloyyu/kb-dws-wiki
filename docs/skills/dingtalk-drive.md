@@ -1,6 +1,6 @@
 ---
 source_path: "skills/multi/dingtalk-drive/SKILL.md"
-source_commit: "e7a3786b2"
+source_commit: "c4966965e"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
@@ -102,6 +102,8 @@ metadata:
 - 未知写入效果先 inspect/list 回读，不盲目重放写操作。
 
 ## 参数与安全边界
+
+- 只查已知节点的元数据时，可用 `dws drive +info --node <dentryUuid>`。`--node-id` 和 `--url` 是等义拼写，支持直接文档节点 URL。缺失或冲突返回 validation（退出码 3）。
 
 - `--node`、`--folder` 使用 dentryUuid/fileId，不使用数字型 dentryId；回收站 restore 使用 recycleItemId。
 - `+list --limit` 最大 50，`+search --limit` 最大 30；超过时分页，不以非法参数反复试错。

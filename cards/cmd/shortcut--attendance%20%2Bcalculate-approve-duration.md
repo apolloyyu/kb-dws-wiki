@@ -4,7 +4,7 @@ kind: shortcut
 completeness: partial
 usage: dws attendance +calculate-approve-duration
 description: 计算加班/请假/外出等考勤审批时长
-source: internal/shortcut/attendance/attendance.go:600
+source: internal/shortcut/attendance/attendance.go:609
 visible_flags: 16
 partial_reason: too_many_flags:16
 

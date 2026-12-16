@@ -6,11 +6,11 @@ usage: dws doc read
 description: Read the content of a DingTalk Doc as Markdown.
 example: dws doc read --node DOC_ID
 use_when: When the agent needs the document body as text for summarization, Q&A, or further editing.
-source: internal/helpers/doc.go:1597
+source: internal/helpers/doc.go:1598
 visible_flags: 10
 
 ## Flags
-- --node <String>: 文档 ID 或 URL (必填)
+- --node <String>: 文档 ID 或 URL (必填，可用 --node-id 或 --url)
 - --content-format <String>: 输出格式: 默认为 markdown，可选 jsonml
 - --output <String>: 输出到本地文件路径（仅 --content-format jsonml 时生效）
 - --scope <String>: 按 scope 筛选节点(需 --content-format jsonml): outline(全部 h1-h6 标题)/range(区间)/section(单块)/tags(配合 --tags 自定义 tag)

@@ -5,7 +5,7 @@ completeness: full
 usage: dws attendance group get
 description: 根据考勤组 ID 查询考勤组全量信息
 example: dws attendance group get --group-id 123456
-source: internal/helpers/attendance.go:2214
+source: internal/helpers/attendance.go:2215
 visible_flags: 1
 
 ## Flags

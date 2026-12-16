@@ -5,14 +5,14 @@ completeness: full
 usage: dws attendance approve list
 description: 查询用户审批单（补卡/加班/请假/出差外出）
 example: dws attendance approve list --users userId1 --types overtime,leave --start 2026-04-01 --end 2026-04-30
-source: internal/helpers/attendance.go:862
+source: internal/helpers/attendance.go:863
 visible_flags: 4
 
 ## Flags
 - --users <String>: 用户 ID 列表，逗号分隔 (必填)
 - --types <String>: 审批类型，逗号分隔：overtime/trip/leave/patch (必填)
-- --start <String>: 起始日期，格式 YYYY-MM-DD (必填)
-- --end <String>: 结束日期，格式 YYYY-MM-DD (必填)
+- --start <String>: （必填）
+- --end <String>: （必填）
 
 ## Related
 - dws attendance approve leave-check

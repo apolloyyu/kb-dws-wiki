@@ -5,7 +5,7 @@ completeness: full
 usage: dws attendance overtime get
 description: 根据加班规则主键 ID 查询加班规则详情
 example: dws attendance overtime get --overtime-id 12345
-source: internal/helpers/attendance.go:1990
+source: internal/helpers/attendance.go:1991
 visible_flags: 1
 
 ## Flags

@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws chat +messages-unset-top
 description: 取消置顶消息
-source: internal/shortcut/chat/chat_message.go:2439
+source: internal/shortcut/chat/chat_message.go:2441
 visible_flags: 2
 
 ## Flags

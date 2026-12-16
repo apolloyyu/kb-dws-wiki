@@ -4,7 +4,7 @@ kind: command
 completeness: partial
 usage: dws aitable workflow history
 description: —
-source: internal/helpers/aitable.go:7782
+source: internal/helpers/aitable.go:7792
 visible_flags: 7
 partial_reason: missing_description
 

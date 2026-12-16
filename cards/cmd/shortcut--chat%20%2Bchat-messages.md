@@ -4,9 +4,9 @@ kind: shortcut
 completeness: partial
 usage: dws chat +chat-messages
 description: 读取指定群聊或单聊的消息记录，支持有界全量分页与原子 JSON 导出
-source: internal/shortcut/smart/chat_messages.go:65
-visible_flags: 29
-partial_reason: too_many_flags:29
+source: internal/shortcut/smart/chat_messages.go:66
+visible_flags: 30
+partial_reason: too_many_flags:30
 
 ## Flags
 - --group <String>: 群名称或 openConversationId，与单聊目标互斥
@@ -17,7 +17,7 @@ partial_reason: too_many_flags:29
 - --user <String>: 单聊对方的 userId，与 --group 互斥
 - --user-query <String>: 按姓名解析唯一 openDingTalkId 的兼容入口
 - --open-dingtalk-id <String>: 单聊对方的 openDingTalkId，与 --group/--user 互斥
-- … 21 more; use dwsdoc cmd/short for full flags
+- … 22 more; use dwsdoc cmd/short for full flags
 
 ## Related
 - dws chat +at-me

@@ -10,7 +10,7 @@ visible_flags: 3
 ## Flags
 - --base-id <String>: Base ID
 - --table-id <String>: Table ID
-- --field-ids <StringSlice>: 字段 ID 列表，逗号分隔，单次最多 10 个（可选）
+- --field-ids <StringSlice>: 字段 ID 列表，逗号分隔。单次最多 10 个。不传则返回当前身份可读的全部字段
 
 ## Related
 - dws aitable +advperm-disable

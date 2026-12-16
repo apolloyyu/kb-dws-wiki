@@ -3,7 +3,7 @@
 kind: shortcut
 completeness: full
 usage: dws aitable +base-delete
-description: 删除指定 Base（不可逆）
+description: 删除整个 Base 及其中的所有数据表和记录（不可逆）
 source: internal/shortcut/aitable/aitable.go:411
 visible_flags: 2
 

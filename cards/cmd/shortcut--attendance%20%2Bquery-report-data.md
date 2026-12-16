@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws attendance +query-report-data
 description: 根据字段查询考勤报表数据（仅管理员）
-source: internal/shortcut/attendance/attendance.go:2309
+source: internal/shortcut/attendance/attendance.go:2330
 visible_flags: 4
 
 ## Flags

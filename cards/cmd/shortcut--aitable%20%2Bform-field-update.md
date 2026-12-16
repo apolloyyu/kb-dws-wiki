@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws aitable +form-field-update
 description: 更新表单字段必填、描述或条件显隐
-source: internal/shortcut/aitable/aitable.go:1958
+source: internal/shortcut/aitable/aitable.go:1969
 visible_flags: 8
 
 ## Flags

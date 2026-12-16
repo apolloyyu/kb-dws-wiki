@@ -5,7 +5,7 @@ completeness: full
 usage: dws attendance class get
 description: 根据班次 ID 查询班次详情
 example: dws attendance class get --class-id 1170996821
-source: internal/helpers/attendance.go:1591
+source: internal/helpers/attendance.go:1592
 visible_flags: 1
 
 ## Flags

@@ -1,8 +1,8 @@
 {
-  "build_time": "2026-12-16T07:07:26+08:00",
-  "cards": 1836,
+  "build_time": "2026-12-17T07:03:34+08:00",
+  "cards": 1838,
   "cards_full": 1342,
-  "commands": 1330,
+  "commands": 1332,
   "contact": "yuweilun.ywl",
   "id": "dws-wiki",
   "language": "zh-CN",
@@ -83,7 +83,7 @@
     "skills/multi/dingtalk-misc/references/whiteboard/open-nodes-v1/04-text-style.md",
     "skills/multi/dingtalk-misc/references/whiteboard/render.md"
   ],
-  "pages": 381,
+  "pages": 382,
   "shortcuts": 506,
   "snapshot": {
     "anchor": "9e3a5d6f",
@@ -95,7 +95,7 @@
     "origin": "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli",
     "type": "llm-gen"
   },
-  "source_commit": "e7a3786b2",
+  "source_commit": "c4966965e",
   "spec_version": "1.0",
   "tags": [
     "dingtalk",

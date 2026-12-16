@@ -4,7 +4,7 @@ kind: command
 completeness: partial
 usage: dws dev app permission list
 description: —
-source: internal/helpers/devapp.go:1056
+source: internal/helpers/devapp.go:1070
 visible_flags: 6
 partial_reason: missing_description
 
@@ -18,4 +18,5 @@ partial_reason: missing_description
 
 ## Related
 - dws dev app permission add
+- dws dev app permission data-scope
 - dws dev app permission remove

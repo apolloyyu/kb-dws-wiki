@@ -4,11 +4,11 @@ kind: shortcut
 completeness: full
 usage: dws attendance +get-summary
 description: 查询某个人的考勤统计摘要（周/月）
-source: internal/shortcut/attendance/attendance.go:2103
+source: internal/shortcut/attendance/attendance.go:2112
 visible_flags: 3
 
 ## Flags
-- --user <String>: 钉钉用户 userId
+- --user <String>: 单个钉钉用户 userId；兼容 --users，两种写法不可同时提供
 - --date <String>: 查询日期 YYYY-MM-DD 或 yyyy-MM-dd HH:mm:ss
 - --stats-type <String>: —
 

@@ -5,7 +5,7 @@ completeness: full
 usage: dws attendance check record
 description: 查询打卡流水
 example: dws attendance check record --users userId1 --start 2026-04-01 --end 2026-04-30
-source: internal/helpers/attendance.go:742
+source: internal/helpers/attendance.go:743
 visible_flags: 3
 
 ## Flags

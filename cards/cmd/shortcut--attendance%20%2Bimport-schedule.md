@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws attendance +import-schedule
 description: 导入排班记录到排班制考勤组
-source: internal/shortcut/attendance/attendance.go:1150
+source: internal/shortcut/attendance/attendance.go:1159
 visible_flags: 2
 
 ## Flags

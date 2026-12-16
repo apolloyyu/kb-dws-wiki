@@ -630,6 +630,8 @@
 {"completeness": "partial", "key": "dev app member remove", "kind": "command", "path": "cards/cmd/command--dev%20app%20member%20remove.md", "product": "dev"}
 {"completeness": "partial", "key": "dev app permission", "kind": "command", "path": "cards/cmd/command--dev%20app%20permission.md", "product": "dev"}
 {"completeness": "partial", "key": "dev app permission add", "kind": "command", "path": "cards/cmd/command--dev%20app%20permission%20add.md", "product": "dev"}
+{"completeness": "partial", "key": "dev app permission data-scope", "kind": "command", "path": "cards/cmd/command--dev%20app%20permission%20data-scope.md", "product": "dev"}
+{"completeness": "partial", "key": "dev app permission data-scope get", "kind": "command", "path": "cards/cmd/command--dev%20app%20permission%20data-scope%20get.md", "product": "dev"}
 {"completeness": "partial", "key": "dev app permission list", "kind": "command", "path": "cards/cmd/command--dev%20app%20permission%20list.md", "product": "dev"}
 {"completeness": "partial", "key": "dev app permission remove", "kind": "command", "path": "cards/cmd/command--dev%20app%20permission%20remove.md", "product": "dev"}
 {"completeness": "partial", "key": "dev app robot", "kind": "command", "path": "cards/cmd/command--dev%20app%20robot.md", "product": "dev"}

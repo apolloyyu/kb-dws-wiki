@@ -6,7 +6,7 @@ usage: dws attendance shift list
 description: Batch-query the assigned shifts for a set of employees over a date range.
 example: dws attendance shift list --users userId1,userId2 --start 2026-03-03 --end 2026-03-07
 use_when: When the agent needs to plan around team shifts or compile a shift-based roster.
-source: internal/helpers/attendance.go:1448
+source: internal/helpers/attendance.go:1449
 visible_flags: 3
 
 ## Flags

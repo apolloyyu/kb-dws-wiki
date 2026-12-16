@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws attendance +get-approve-template
 description: 查询补卡/请假/加班/外出/出差审批提交链接
-source: internal/shortcut/attendance/attendance.go:540
+source: internal/shortcut/attendance/attendance.go:549
 visible_flags: 1
 
 ## Flags

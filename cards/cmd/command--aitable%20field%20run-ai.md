@@ -5,7 +5,7 @@ completeness: full
 usage: dws aitable field run-ai
 description: 提交 AI 字段运行任务（异步）
 example: dws aitable field run-ai --base-id BASE_ID --table-id TABLE_ID --field-ids fldAI1,fldAI2
-source: internal/helpers/aitable.go:3555
+source: internal/helpers/aitable.go:3565
 visible_flags: 4
 
 ## Flags

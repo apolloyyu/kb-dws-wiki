@@ -4,7 +4,7 @@ kind: command
 completeness: partial
 usage: dws dev app robot get
 description: —
-source: internal/helpers/devapp.go:1439
+source: internal/helpers/devapp.go:1506
 visible_flags: 1
 partial_reason: missing_description
 

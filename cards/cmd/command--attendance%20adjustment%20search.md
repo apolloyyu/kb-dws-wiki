@@ -5,7 +5,7 @@ completeness: full
 usage: dws attendance adjustment search
 description: 查询当前用户可管理的补卡规则列表
 example: dws attendance adjustment search --page 1 --limit 20
-source: internal/helpers/attendance.go:1917
+source: internal/helpers/attendance.go:1918
 visible_flags: 3
 
 ## Flags

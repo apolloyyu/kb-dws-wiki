@@ -1,6 +1,6 @@
 ---
 source_path: "skills/multi/dingtalk-todo/SKILL.md"
-source_commit: "e7a3786b2"
+source_commit: "c4966965e"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
@@ -63,6 +63,8 @@ metadata:
 5. **跨步骤只传稳定 ID**：Shortcut 与原子命令可以共存，但只传递规范化后的 `taskId`、`commentId`、`attachmentId`、`tagCode`、`userId`；不要假设两类入口的完整返回结构相同。
 
 ## Golden Routes
+
+只问待办数量时，按用户指定的组织、角色、状态和时间语义选择下列只读入口。例如，当前组织由本人执行的未完成待办用 `todo +get-my-tasks --all --status false`，指定今天到期的未完成待办用对应汇总脚本。只有在选定范围完整可证时才报数字，完整空集合答 0，读取失败或不完整则标待办数量未知。合问日程时保留已核实的日程数，只答所问数量与必要口径；明确要明细时仍按下列原路径处理。
 
 | 用户意图 | 首选入口 | 关键结果 / 边界 |
 |---|---|---|

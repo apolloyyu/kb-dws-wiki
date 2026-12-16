@@ -5,7 +5,7 @@ completeness: partial
 usage: dws chat thread promote
 description: 已下线：消息转话题历史兼容入口
 example: dws chat thread promote --conversation-id <openConversationId> --message-id <openMessageId>
-source: internal/helpers/chat_thread.go:93
+source: internal/helpers/chat_thread.go:94
 visible_flags: 12
 partial_reason: unverified_flags,empty_flag_name
 

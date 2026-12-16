@@ -1,6 +1,6 @@
 ---
 source_path: "skills/multi/dingtalk-aitable/references/aitable-record-ops.md"
-source_commit: "e7a3786b2"
+source_commit: "c4966965e"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 

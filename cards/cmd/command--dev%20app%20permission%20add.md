@@ -4,7 +4,7 @@ kind: command
 completeness: partial
 usage: dws dev app permission add
 description: —
-source: internal/helpers/devapp.go:1101
+source: internal/helpers/devapp.go:1115
 visible_flags: 2
 partial_reason: missing_description
 
@@ -13,5 +13,6 @@ partial_reason: missing_description
 - --scope-values <String> required: 权限点 scopeValue，多个用逗号或分号分隔
 
 ## Related
+- dws dev app permission data-scope
 - dws dev app permission list
 - dws dev app permission remove

@@ -4,7 +4,7 @@ kind: command
 completeness: partial
 usage: dws dev app scope get
 description: —
-source: internal/helpers/devapp.go:714
+source: internal/helpers/devapp.go:728
 visible_flags: 1
 partial_reason: missing_description
 

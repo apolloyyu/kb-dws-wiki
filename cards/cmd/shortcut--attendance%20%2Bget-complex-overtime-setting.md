@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws attendance +get-complex-overtime-setting
 description: 查询员工在指定日期适用的复杂加班规则
-source: internal/shortcut/attendance/attendance.go:989
+source: internal/shortcut/attendance/attendance.go:998
 visible_flags: 2
 
 ## Flags

@@ -1,6 +1,6 @@
 ---
 source_path: "skills/multi/dingtalk-chat/references/chat/chat-conversation.md"
-source_commit: "e7a3786b2"
+source_commit: "c4966965e"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
@@ -45,7 +45,7 @@ spaceId；直接用 `message send --msg-type file|audio|video --file`。
 
 ```bash
 dws chat conversation-file upload --conversation-id <openConversationId> --file ./report.pdf --format json
-dws chat conversation-file upload --open-dingtalk-id <openDingTalkId> --file ./report.pdf --format json
+dws chat conversation-file upload --open-dingtalk-id <openDingTalkId> --file "./报告 草稿.pdf" --format json
 ```
 
 命令只执行当前文件消息复用的本地上传链路，返回 `dentryId`、`spaceId`、`fileName`、`fileType` 和 `fileSize`。`--conversation-id`、`--user`、`--open-dingtalk-id` 必须且只能指定一个；文件必须是工作目录内的相对路径。URL 代传不受支持。

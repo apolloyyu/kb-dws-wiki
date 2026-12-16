@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws attendance +get-class
 description: 根据班次 ID 查询班次详情
-source: internal/shortcut/attendance/attendance.go:1339
+source: internal/shortcut/attendance/attendance.go:1348
 visible_flags: 1
 
 ## Flags

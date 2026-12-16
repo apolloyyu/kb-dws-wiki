@@ -5,7 +5,7 @@ completeness: full
 usage: dws attendance group search
 description: 查询当前用户可管理的考勤组列表
 example: dws attendance group search --query "研发"
-source: internal/helpers/attendance.go:2115
+source: internal/helpers/attendance.go:2116
 visible_flags: 6
 
 ## Flags

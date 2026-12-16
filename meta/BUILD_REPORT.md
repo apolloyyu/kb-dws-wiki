@@ -1,11 +1,11 @@
 # 构建对账
 
-- 源码 commit:e7a3786b2
-- 镜像文件:364
-- 主命令:1330(带 flags:962,归属未定:204)
+- 源码 commit:c4966965e
+- 镜像文件:365
+- 主命令:1332(带 flags:963,归属未定:205)
 - shortcuts:506
-- 答案卡:1836(full:1342,73.1%;partial:494)
-- 文档索引:381 篇
+- 答案卡:1838(full:1342,73.0%;partial:496)
+- 文档索引:382 篇
 
 ## 归属未定(退回源码 grep,不影响存在性判断)
 - agoal contract
@@ -100,6 +100,7 @@
 - dev app event
 - dev app member
 - dev app permission
+- dev app permission data-scope
 - dev app robot
 - dev app scope
 - dev app security

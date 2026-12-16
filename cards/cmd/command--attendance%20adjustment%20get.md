@@ -5,7 +5,7 @@ completeness: full
 usage: dws attendance adjustment get
 description: 根据补卡规则主键 ID 查询补卡规则详情
 example: dws attendance adjustment get --adjustment-id 12345
-source: internal/helpers/attendance.go:1865
+source: internal/helpers/attendance.go:1866
 visible_flags: 1
 
 ## Flags

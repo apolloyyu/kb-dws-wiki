@@ -1,6 +1,6 @@
 ---
 source_path: "skills/multi/dingtalk-aitable/references/recipes/conventions.md"
-source_commit: "b30f23742"
+source_commit: "c81288799"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 

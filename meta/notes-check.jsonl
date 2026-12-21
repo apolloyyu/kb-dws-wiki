@@ -3,7 +3,7 @@
 {"note": "calendar-agenda-completeness.md", "kind": "code", "arg": "skills/multi/dingtalk-calendar/scripts/calendar_today_agenda.py | target[\"sources\"].append(source)", "ok": true, "detail": "", "line": 250}
 {"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/chatmsg.go | func ProjectMessageV1(m map[string]any, includeReactions bool)", "ok": true, "detail": "", "line": 434}
 {"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/chatmsg.go | func Text(m map[string]any) any", "ok": true, "detail": "", "line": 287}
-{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/chatmsg.go | func richItemTexts(node any) []string", "ok": true, "detail": "", "line": 1410}
+{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/chatmsg.go | func richItemTexts(node any) []string", "ok": true, "detail": "", "line": 1593}
 {"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/decrypt.go | DecryptChatMessageItems decrypts encrypted message items in place before", "ok": true, "detail": "", "line": 229}
 {"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/decrypt.go | messageDecryptClient == nil || messageDecryptClient.BackendReady == nil", "ok": true, "detail": "", "line": 237}
 {"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | **管理入口**", "ok": true, "detail": "", "line": 43}
@@ -29,11 +29,11 @@
 {"note": "digital-employee.md", "kind": "quote", "arg": "docs/products/dingtalk-tag/dingtalk-tag-index.md | 创建 / 新建数字员工", "ok": true, "detail": "", "line": 22}
 {"note": "digital-employee.md", "kind": "quote", "arg": "docs/external/open-platform/dws-cli-log.md | 数字员工创建灰度申请", "ok": true, "detail": "", "line": 699}
 {"note": "digital-employee.md", "kind": "code", "arg": "internal/helpers/deap_agent_access_policy.go | validMachineString(b.RuntimeBindingID)", "ok": true, "detail": "", "line": 23}
-{"note": "digital-employee.md", "kind": "quote", "arg": "docs/upstream/digital-employee-adapters.md | 钉钉平台保证私聊可见即可以聊天", "ok": true, "detail": "", "line": 82}
-{"note": "digital-employee.md", "kind": "quote", "arg": "docs/upstream/digital-employee-adapters.md | 投递权限由平台生效", "ok": true, "detail": "", "line": 84}
+{"note": "digital-employee.md", "kind": "quote", "arg": "docs/upstream/digital-employee-adapters.md | 钉钉平台保证私聊可见即可以聊天", "ok": true, "detail": "", "line": 83}
+{"note": "digital-employee.md", "kind": "quote", "arg": "docs/upstream/digital-employee-adapters.md | 投递权限由平台生效", "ok": true, "detail": "", "line": 85}
 {"note": "digital-employee.md", "kind": "code", "arg": "internal/helpers/deap_agent_runtime.go | employeeBindingAccessPolicy(r.cfg.Binding) == \"platform\"", "ok": true, "detail": "", "line": 258}
-{"note": "digital-employee.md", "kind": "quote", "arg": "docs/upstream/digital-employee-adapters.md | 其他本地通道和机器人保留本地用户/群白名单", "ok": true, "detail": "", "line": 84}
-{"note": "digital-employee.md", "kind": "quote", "arg": "docs/products/dingtalk-tag/manage-and-connect.md | 默认仅主管可用", "ok": true, "detail": "", "line": 61}
+{"note": "digital-employee.md", "kind": "quote", "arg": "docs/upstream/digital-employee-adapters.md | 其他本地通道和机器人保留本地用户/群白名单", "ok": true, "detail": "", "line": 85}
+{"note": "digital-employee.md", "kind": "quote", "arg": "docs/products/dingtalk-tag/manage-and-connect.md | 默认仅主管可用", "ok": true, "detail": "", "line": 64}
 {"note": "digital-employee.md", "kind": "quote", "arg": "docs/skills/dingtalk-tag.md | robotUid", "ok": true, "detail": "", "line": 52}
 {"note": "digital-employee.md", "kind": "quote", "arg": "docs/skills/dingtalk-tag.md | 不要回退到机器人创建流程", "ok": true, "detail": "", "line": 53}
 {"note": "digital-employee.md", "kind": "absent", "arg": "robotcode @ internal/helpers/deap_agent*.go", "ok": true, "detail": "", "line": 0}
@@ -59,7 +59,7 @@
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/transport/client.go | statusCode == http.StatusTooManyRequests || statusCode >= http.StatusInternalServerError", "ok": true, "detail": "", "line": 1029}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/runner.go | \"business_error\",", "ok": true, "detail": "", "line": 1151}
 {"note": "rate-limit-and-backend.md", "kind": "quote", "arg": "docs/products/chat/message-query.md | `--page-delay` 默认 200ms", "ok": true, "detail": "", "line": 51}
-{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/helpers/devapp_connect.go | \"user-rate-limit\", 20", "ok": true, "detail": "", "line": 644}
+{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/helpers/devapp_connect.go | \"user-rate-limit\", 20", "ok": true, "detail": "", "line": 673}
 {"note": "rate-limit-and-backend.md", "kind": "absent", "arg": "x-ratelimit @ internal/transport/*.go !_test.go", "ok": true, "detail": "", "line": 0}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/shortcut/chat/active_conversations_result.go | details[\"retryAfter\"]", "ok": true, "detail": "", "line": 164}
 {"note": "sport-admin-and-group-binding.md", "kind": "code", "arg": "internal/helpers/sport_read.go | func newSportOrgAdminCmd()", "ok": true, "detail": "", "line": 378}
@@ -71,13 +71,13 @@
 {"note": "token-lifetime.md", "kind": "code", "arg": "pkg/config/constants.go | DefaultAccessTokenExpiry = 7200", "ok": true, "detail": "", "line": 124}
 {"note": "token-lifetime.md", "kind": "code", "arg": "internal/auth/oauth_helpers.go | expiresIn = config.DefaultAccessTokenExpiry", "ok": true, "detail": "", "line": 417}
 {"note": "token-lifetime.md", "kind": "code", "arg": "internal/auth/token.go | Give 5-minute buffer before actual expiry", "ok": true, "detail": "", "line": 253}
-{"note": "token-lifetime.md", "kind": "code", "arg": "internal/app/auth_command.go | json:\"refresh_expires_at,omitempty\"", "ok": true, "detail": "", "line": 1905}
+{"note": "token-lifetime.md", "kind": "code", "arg": "internal/app/auth_command.go | json:\"refresh_expires_at,omitempty\"", "ok": true, "detail": "", "line": 1910}
 {"note": "token-lifetime.md", "kind": "code", "arg": "pkg/config/constants.go | ManualTokenExpiry = 24 * time.Hour", "ok": true, "detail": "", "line": 114}
-{"note": "token-lifetime.md", "kind": "code", "arg": "internal/app/auth_command.go | ExpiresAt:   time.Now().Add(config.ManualTokenExpiry)", "ok": true, "detail": "", "line": 191}
-{"note": "token-lifetime.md", "kind": "code", "arg": "internal/app/auth_command.go | AccessToken: cfg.Token,", "ok": true, "detail": "", "line": 190}
+{"note": "token-lifetime.md", "kind": "code", "arg": "internal/app/auth_command.go | ExpiresAt:   time.Now().Add(config.ManualTokenExpiry)", "ok": true, "detail": "", "line": 192}
+{"note": "token-lifetime.md", "kind": "code", "arg": "internal/app/auth_command.go | AccessToken: cfg.Token,", "ok": true, "detail": "", "line": 191}
 {"note": "token-lifetime.md", "kind": "code", "arg": "internal/auth/device_flow.go | maxPollTotalWait = 10 * time.Minute", "ok": true, "detail": "", "line": 45}
-{"note": "token-lifetime.md", "kind": "code", "arg": "internal/auth/device_flow.go | elapsed >= maxPollTotalWait || elapsed >= deadline", "ok": true, "detail": "", "line": 528}
-{"note": "token-lifetime.md", "kind": "code", "arg": "internal/auth/device_flow.go | resp.ExpiresIn = 900", "ok": true, "detail": "", "line": 454}
+{"note": "token-lifetime.md", "kind": "code", "arg": "internal/auth/device_flow.go | elapsed >= maxPollTotalWait || elapsed >= deadline", "ok": true, "detail": "", "line": 539}
+{"note": "token-lifetime.md", "kind": "code", "arg": "internal/auth/device_flow.go | resp.ExpiresIn = 900", "ok": true, "detail": "", "line": 465}
 {"note": "token-lifetime.md", "kind": "code", "arg": "pkg/config/constants.go | DeviceFlowTimeout = 16 * time.Minute", "ok": true, "detail": "", "line": 117}
 {"note": "token-lifetime.md", "kind": "code", "arg": "internal/auth/oauth_provider.go | oauthLoginTimeout         = 5 * time.Minute", "ok": true, "detail": "", "line": 48}
 {"note": "token-lifetime.md", "kind": "code", "arg": "internal/auth/oauth_provider.go | time.NewTimer(oauthLoginTimeout)", "ok": true, "detail": "", "line": 661}

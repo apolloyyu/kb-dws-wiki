@@ -1,6 +1,6 @@
 ---
 source_path: "skills/multi/dingtalk-misc/references/sheet/sheet-style-format.md"
-source_commit: "c81288799"
+source_commit: "6a854d44c"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 

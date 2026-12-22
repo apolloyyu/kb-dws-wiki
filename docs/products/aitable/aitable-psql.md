@@ -1,6 +1,6 @@
 ---
 source_path: "skills/multi/dingtalk-aitable/references/aitable/aitable-psql.md"
-source_commit: "6a854d44c"
+source_commit: "9ebbd25b8"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 

@@ -5,8 +5,8 @@ completeness: partial
 usage: dws chat +messages-send
 description: 按身份和目标统一发送消息，Bot 多群返回逐目标 ledger
 source: internal/shortcut/chat/unified_send.go:43
-visible_flags: 37
-partial_reason: too_many_flags:37
+visible_flags: 38
+partial_reason: too_many_flags:38
 
 ## Flags
 - --identity <String>: —
@@ -17,7 +17,7 @@ partial_reason: too_many_flags:37
 - --groups-file <String>: 工作目录内相对文本文件（仅 bot；受发送身份能力矩阵约束），每行或逗号分隔一个群 openConversationId
 - --chat-query <String>: 按群名解析唯一群聊（仅 user 的高级发送场景）；受发送身份能力矩阵约束
 - --user <String>: 单聊接收者 userId（user；直传 receiverUserId 由 MCP 服务端转换，无需通讯录解析，字符串保留前导零）；受发送身份能力矩阵约束
-- … 29 more; use dwsdoc cmd/short for full flags
+- … 30 more; use dwsdoc cmd/short for full flags
 
 ## Related
 - dws chat +at-me

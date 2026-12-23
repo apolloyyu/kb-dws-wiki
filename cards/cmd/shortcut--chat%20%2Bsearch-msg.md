@@ -4,7 +4,7 @@ kind: shortcut
 completeness: partial
 usage: dws chat +search-msg
 description: 按稳定 ID、内容、时间等条件搜索消息，可校验会话范围、全量翻页并批量富化
-source: internal/shortcut/smart/search_msg.go:55
+source: internal/shortcut/smart/search_msg.go:58
 visible_flags: 38
 partial_reason: too_many_flags:38
 

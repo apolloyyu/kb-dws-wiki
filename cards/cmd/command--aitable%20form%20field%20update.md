@@ -4,7 +4,7 @@ kind: command
 completeness: partial
 usage: dws aitable form field update
 description: —
-source: internal/helpers/aitable.go:6927
+source: internal/helpers/aitable.go:6916
 visible_flags: 8
 partial_reason: missing_description
 

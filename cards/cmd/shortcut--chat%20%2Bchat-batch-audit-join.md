@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws chat +chat-batch-audit-join
 description: 批量审批入群验证（同一群 1-50 条，通过/拒绝）
-source: internal/shortcut/chat/chat_group.go:1344
+source: internal/shortcut/chat/chat_group.go:1039
 visible_flags: 2
 
 ## Flags

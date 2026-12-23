@@ -4,7 +4,7 @@ kind: shortcut
 completeness: partial
 usage: dws chat +chat-search
 description: 按关键词分页搜索群聊，支持有界自动翻页和完整性检查
-source: internal/shortcut/chat/chat_group.go:43
+source: internal/shortcut/chat/chat_group.go:42
 visible_flags: 16
 partial_reason: too_many_flags:16
 

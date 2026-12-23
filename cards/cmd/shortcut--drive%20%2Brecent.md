@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws drive +recent
 description: 获取最近访问/编辑的文档列表
-source: internal/shortcut/drive/drive.go:609
+source: internal/shortcut/drive/drive.go:613
 visible_flags: 7
 
 ## Flags

@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws doc +access-grant
 description: 按姓名解析后批量授予文档权限
-source: internal/shortcut/smart/doc_access.go:74
+source: internal/shortcut/smart/doc_access.go:81
 visible_flags: 0
 
 ## Flags

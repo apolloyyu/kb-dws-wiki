@@ -1,10 +1,12 @@
 ---
 source_path: "skills/multi/dingtalk-aitable/references/aitable/aitable-record-create.md"
-source_commit: "9ebbd25b8"
+source_commit: "c1fff15d3"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
 # record create — 新增记录
+
+使用 `+record-batch-create` 时，记录回读可能返回 `verified_with_projection`。按[记录写入回执](../aitable-record-ops.md)转述不可逐值证实的字段与警告，保留原回执。
 
 ## 命令格式
 

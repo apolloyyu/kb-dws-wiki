@@ -1,6 +1,6 @@
 ---
 source_path: "skills/multi/dingtalk-misc/references/oa/template/components/IdCardField.md"
-source_commit: "9ebbd25b8"
+source_commit: "c1fff15d3"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 

@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws chat +chat-role-update
 description: 更新群身份名称
-source: internal/shortcut/chat/chat_group.go:1974
+source: internal/shortcut/chat/chat_group.go:1669
 visible_flags: 3
 
 ## Flags

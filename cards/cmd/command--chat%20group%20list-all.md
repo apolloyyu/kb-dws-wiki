@@ -1,12 +1,13 @@
 # dws chat group list-all
 
 kind: command
-completeness: full
+completeness: partial
 usage: dws chat group list-all
 description: 分页拉取我所有群列表
 example: dws chat group list-all
-source: internal/helpers/chat.go:10362
+source: internal/helpers/chat.go:10556
 visible_flags: 2
+partial_reason: unverified_flags
 
 ## Flags
 - --limit <Int>: 每页返回数量（默认 100，最大 200）

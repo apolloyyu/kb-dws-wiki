@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws chat +chat-quit
 description: 退出群聊
-source: internal/shortcut/chat/chat_group.go:598
+source: internal/shortcut/chat/chat_group.go:418
 visible_flags: 1
 
 ## Flags

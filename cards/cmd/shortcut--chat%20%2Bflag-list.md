@@ -15,7 +15,7 @@ visible_flags: 9
 - --size <Int>: —
 - --page-token <String>: Lark 对齐的起始分页参数；起始 cursor 必须是非负整数
 - --cursor <Int>: —
-- --page-all <Bool>: 自动读取全部收藏分页；--page-limit 仅与 --page-all 一起使用且范围 1-500；--max-items/--page-delay 仅与 --page-all 一起使用；值必须大于等于 0
+- --page-all <Bool>: 自动读取全部收藏分页；--page-limit 仅与 --page-all 一起使用且范围 1-500；--max-items/--page-delay 仅与 --page-all 一起使用；值必须大于等于 0。检查 complete、st
 - --page-limit <Int>: —
 
 ## Related

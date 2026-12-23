@@ -4,7 +4,7 @@ kind: command
 completeness: partial
 usage: dws ec ls
 description: —
-source: internal/app/context_query.go:72
+source: internal/app/context_query.go:86
 visible_flags: 0
 partial_reason: unverified_usage,unverified_flags,missing_description
 
@@ -13,6 +13,7 @@ partial_reason: unverified_usage,unverified_flags,missing_description
 
 ## Related
 - dws ec add-resource
+- dws ec connector
 - dws ec mkdir
 - dws ec retry
 - dws ec source

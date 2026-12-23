@@ -4,12 +4,12 @@ kind: shortcut
 completeness: full
 usage: dws calendar +room-find
 description: 按时间段搜索可用会议室（不传时间默认当前起 1 小时）
-source: internal/shortcut/calendar/calendar.go:433
+source: internal/shortcut/calendar/calendar.go:428
 visible_flags: 7
 
 ## Flags
-- --start <String>: 开始时间 ISO-8601；起止时间必须是 RFC3339/ISO-8601，且 end 晚于 start
-- --end <String>: 结束时间 ISO-8601；起止时间必须是 RFC3339/ISO-8601，且 end 晚于 start
+- --start <String>: 开始时间 ISO-8601；支持日期、本地日期时间、RFC3339 或秒/毫秒时间戳，且 end 晚于 start
+- --end <String>: 结束时间 ISO-8601；支持日期、本地日期时间、RFC3339 或秒/毫秒时间戳，且 end 晚于 start
 - --available <Bool>: 仅返回可用会议室；保留已发布参数兼容性
 - --group-id <String>: 会议室分组 ID
 - --room-name <String>: 会议室名称过滤

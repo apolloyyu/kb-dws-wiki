@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws contact +friend-list
 description: 查询当前用户的好友列表
-source: internal/shortcut/contact/friend.go:43
+source: internal/shortcut/contact/friend.go:47
 visible_flags: 2
 
 ## Flags

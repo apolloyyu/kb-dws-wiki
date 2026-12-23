@@ -1,13 +1,14 @@
 # dws chat search
 
 kind: command
-completeness: full
+completeness: partial
 usage: dws chat search [query]
 description: Search group conversations the user belongs to by group name keyword; optional `--group-type INTERNAL/EXTERNAL/NORMAL` filter.
 example: dws chat search --query "项目冲刺"
 use_when: When the agent needs to resolve a group name to a conversation ID.
-source: internal/helpers/chat.go:2170
+source: internal/helpers/chat.go:2344
 visible_flags: 5
+partial_reason: unverified_flags
 
 ## Flags
 - --query <String>: 搜索关键词 (必填)

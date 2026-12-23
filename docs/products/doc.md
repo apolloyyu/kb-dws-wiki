@@ -1,10 +1,14 @@
 ---
 source_path: "skills/multi/dingtalk-doc/references/doc.md"
-source_commit: "9ebbd25b8"
+source_commit: "c1fff15d3"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
 # dingtalk-doc 低频能力索引
+
+## 快捷命令身份与结果
+
+- `doc +share/+share-doc/+grant-and-share --to` 接受姓名、`userId` 或 `openDingTalkId`，重名时用稳定 ID。用 `userId` 分享时要核对同一员工的 `openDingTalkId`。返回 `resolution_incomplete` 表示通讯录候选未读全，可直接用已确认的 `openDingTalkId`。
 
 本页只在根 Skill 的 Golden Route 和精确任务 Reference 都无法选路时加载。它不是创建、读取或更新任务的前置必读，也不要求预加载样式、JSONML 或完整产品帮助。
 

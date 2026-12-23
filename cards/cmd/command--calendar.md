@@ -5,7 +5,7 @@ completeness: full
 usage: dws calendar
 description: 日历日程 / 会议室 / 闲忙
 example: dws calendar event [list|get|create|update|delete|suggest|respond|instances|share-info] 日程管理
-source: internal/helpers/calendar.go:52
+source: internal/helpers/calendar.go:57
 visible_flags: 0
 
 ## Flags

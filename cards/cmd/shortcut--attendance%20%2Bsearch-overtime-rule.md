@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws attendance +search-overtime-rule
 description: 查询当前用户可管理的加班规则列表
-source: internal/shortcut/attendance/attendance.go:1716
+source: internal/shortcut/attendance/attendance.go:1746
 visible_flags: 3
 
 ## Flags

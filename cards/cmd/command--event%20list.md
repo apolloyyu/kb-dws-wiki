@@ -5,7 +5,7 @@ completeness: partial
 usage: dws event list
 description: 列出个人事件目录
 example: dws event list --category card --format json
-source: internal/app/event_command.go:926
+source: internal/app/event_command.go:934
 visible_flags: 10
 partial_reason: unverified_flags
 

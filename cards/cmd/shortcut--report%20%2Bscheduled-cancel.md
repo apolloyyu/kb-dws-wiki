@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws report +scheduled-cancel
 description: 取消一条未发送的定时日志
-source: internal/shortcut/report/scheduled.go:74
+source: internal/shortcut/report/scheduled.go:61
 visible_flags: 1
 
 ## Flags

@@ -1,10 +1,12 @@
 ---
 source_path: "skills/multi/dingtalk-aitable/references/aitable/aitable-record-upsert.md"
-source_commit: "9ebbd25b8"
+source_commit: "c1fff15d3"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
 # 行记录 Upsert（record upsert）
+
+使用 `+record-upsert` 时，记录回读可能返回 `verified_with_projection`。按[记录写入回执](../aitable-record-ops.md)转述不可逐值证实的字段与警告，保留原回执。
 
 按 `recordId` 是否存在，自动把入参拆分到 update 链路或 create 链路：批次混合"已存在改 + 新出现建"时用，省掉客户端按 ID 分批的逻辑。
 

@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws todo +reminder
 description: 设置或清除待办提醒（仅终端回执）
-source: internal/shortcut/todo/lifecycle.go:413
+source: internal/shortcut/todo/lifecycle.go:410
 visible_flags: 5
 
 ## Flags

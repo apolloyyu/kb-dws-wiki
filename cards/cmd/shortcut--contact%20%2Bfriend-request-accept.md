@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws contact +friend-request-accept
 description: 同意指定用户发来的好友申请
-source: internal/shortcut/contact/friend.go:259
+source: internal/shortcut/contact/friend.go:223
 visible_flags: 2
 
 ## Flags

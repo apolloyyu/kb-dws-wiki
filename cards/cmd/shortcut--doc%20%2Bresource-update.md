@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws doc +resource-update
 description: 从本地图片或 HTTPS URL 设置文档封面
-source: internal/shortcut/doc/media_style_shortcuts.go:148
+source: internal/shortcut/doc/media_style_shortcuts.go:152
 visible_flags: 5
 
 ## Flags

@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws chat +chat-update-icon
 description: 更新群头像
-source: internal/shortcut/chat/chat_group.go:615
+source: internal/shortcut/chat/chat_group.go:435
 visible_flags: 2
 
 ## Flags

@@ -13,7 +13,5 @@ partial_reason: unverified_flags,missing_description,missing_source
 - none
 
 ## Related
-- dws conference meeting
-- dws conference meeting reserve
 - dws conference member
-- dws conference member invite
+- dws conference member list

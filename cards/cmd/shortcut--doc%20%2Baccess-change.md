@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws doc +access-change
 description: 预检已有协作者后变更文档角色
-source: internal/shortcut/smart/doc_access.go:102
+source: internal/shortcut/smart/doc_access.go:109
 visible_flags: 0
 
 ## Flags

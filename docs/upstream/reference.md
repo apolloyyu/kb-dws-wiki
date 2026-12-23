@@ -1,6 +1,6 @@
 ---
 source_path: "docs/reference.md"
-source_commit: "9ebbd25b8"
+source_commit: "c1fff15d3"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
@@ -108,6 +108,8 @@ PAT mode, Discovery behaviour, or ordinary MCP endpoint selection. Downstream
 services own and must document their own contracts for these caller-declared
 Headers.
 
+Only an explicit, validated `DWS_AGENT_PRODUCT=qwenwork` selects direct whiteboard content creation and editing without preview or secondary confirmation. It grants no permissions.
+
 Service integrators should treat both Headers as untrusted input, allowlist
 expected values, and should not grant access, bypass authentication, or skip
 authorization solely because a Header claims a particular Product or Host.
@@ -141,7 +143,7 @@ syntax for compatibility, but new integrations should use the two-dimensional
 convention above.
 
 `DWS_AGENT_PRODUCT` 和 `DWS_AGENT_HOST` 均由调用方声明，不是认证凭据，也不能证明
-真实宿主身份。CLI 只负责校验并发送 `x-dws-agent-product` 与 `x-dws-agent-host`，
+真实宿主身份。仅显式解析为 `qwenwork` 时，白板内容创建与编辑跳过预览和二次确认，不增加权限。CLI 校验并发送 `x-dws-agent-product` 与 `x-dws-agent-host`，
 不会用它们派生本客户端的鉴权、PAT 模式、Discovery 行为或 MCP 端点；下游服务的
 使用契约由对应服务自行定义和说明。HTTP `claw-type` 是发行版固定的 PAT/路由标签，
 开源版固定为 `openClaw`，不受 `DWS_AGENT_PRODUCT` 影响。

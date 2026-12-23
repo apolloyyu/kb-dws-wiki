@@ -5,7 +5,7 @@ completeness: full
 usage: dws whiteboard update
 description: 追加或整页重建白板内容
 example: dws whiteboard update --node DOC_ID_OR_URL --part-id WHITEBOARD_PART_ID --source ./whiteboard.json --format json
-source: internal/helpers/whiteboard.go:143
+source: internal/helpers/whiteboard.go:150
 visible_flags: 7
 
 ## Flags

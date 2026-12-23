@@ -6,7 +6,7 @@ usage: dws chat group members add
 description: Add one or more users to an existing group chat.
 example: dws chat group members add --id <openconversation_id> --users userId1,userId2
 use_when: When the agent expands a group to include additional participants.
-source: internal/helpers/chat.go:3946
+source: internal/helpers/chat.go:4121
 visible_flags: 2
 
 ## Flags

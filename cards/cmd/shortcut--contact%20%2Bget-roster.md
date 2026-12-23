@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws contact +get-roster
 description: 查询员工花名册字段信息（学历、家庭、银行卡、合同等）
-source: internal/shortcut/contact/contact.go:763
+source: internal/shortcut/contact/contact.go:764
 visible_flags: 2
 
 ## Flags

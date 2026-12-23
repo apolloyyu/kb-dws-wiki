@@ -1,6 +1,6 @@
 ---
 source_path: "skills/multi/dingtalk-misc/references/whiteboard/open-nodes-v1/04-text-style.md"
-source_commit: "9ebbd25b8"
+source_commit: "c1fff15d3"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
@@ -92,7 +92,7 @@ interface OpenText extends OpenTextWrite {
 - 垂直对齐只写在 `text.verticalAlign`（frame 标题为 `title.text.verticalAlign`），
   不得写进 `text.blocks[i]`；block 的对齐字段是 `horizontalAlign`。
   DWS 在 render、创建、diff 和更新前拒绝 block 内的 `verticalAlign`，返回节点 ID、
-  字段路径与正确位置（validation / 退出码 3）。修正 source 后重新预览和确认，
+  字段路径与正确位置（validation / 退出码 3）。修正 source 后按来源流程继续，
   不直接重试旧的 sourceDigest。此本地检查不替代服务端完整 Schema 校验。
 
 - `blocks.length >= 1`，每个 block 的 `type` 必须是 `paragraph`、

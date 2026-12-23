@@ -1,6 +1,6 @@
 ---
 source_path: "skills/multi/dingtalk-minutes/references/minutes.md"
-source_commit: "9ebbd25b8"
+source_commit: "c1fff15d3"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
@@ -9,6 +9,8 @@ layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 > 返回入口：[DingTalk Minutes Skill](../SKILL.md)
 
 本文件只在必须使用原子命令、需要确认 URL/参数边界，或 Shortcut 无法表达底层控制时读取。Golden Route 已能完成任务时不要降级为手写多步原子调用。
+
+读取 `+transcript` 后检查 `data.complete`、`stopReason` 和 `warnings`。后续页失败时从 `error.details.partialResult` 取得已读段落。续读时从成功结果的 `meta.pagination.next_token` 或失败结果的 `error.details.partialResult.nextToken` 取有效游标，没有有效游标就停止。即使首次省略了 `--id`，续读也必须用上次返回的 `taskUuid` 显式传入 `--id <taskUuid>`，保持原 `--direction` 并传入 `--cursor`，避免新听记出现后错用游标。
 
 ## Reference 与脚本索引
 
@@ -66,6 +68,8 @@ dws minutes <group> <leaf> --help
 | `minutes list shared` | 共享给我的 | 单页接口；继续读取必须透传真实 cursor/nextToken |
 | `minutes list all` | 后端 noLimit 视图 | 不能仅凭该端点宣称等于完整 `mine + shared` |
 
+无筛选条件的 `dws minutes +search` 默认列出最近听记。预览不能证明全量。`--page-limit` 必须配合 `--page-all` 使用。`--scope all --page-all --page-limit 3` 会分别读取 `mine` 和 `shared`，每个范围最多 3 页。核对 `complete`、`stopReason` 和 `warnings`，中途失败从 `partialResult` 查看已读听记。
+
 完整检索优先用 `+search --page-all` 或 `+list-* --page-all`。这些 Shortcut 使用统一结果信封：业务集合与范围完整性位于 `data.scope/count/minutes/pages/complete`，端点耗尽与续页信息位于 `meta.pagination.endpoint_exhausted/next_token`。原子列表只有一页，必须解析真实 `itemList`，不能把未知响应形态当空数组。
 
 定位规则：
@@ -86,6 +90,7 @@ python3 scripts/format_timestamp.py --unit ms --timezone Asia/Shanghai 0 1000
 ```
 
 - 输出为 JSON：`items` 中含原值、单位、时区、带 UTC 偏移的 `datetime` 和 `weekday`。任一输入非法则整批非零退出，stdout 无部分成功结果，错误写 stderr；不把错误当作日期。负值放在 `--` 后。无 Python、时区数据库缺失或转换报错时，使用可用的等价日期工具；仍无法计算则展示原始值并说明未转换，不能猜日期或星期。
+- `dws minutes +search --start 2026-11-20` 搜索 CLI 进程时区的当天，从本地零点到最后一毫秒。用户指定其他时区时，先在该时区计算起止，再传带偏移的 RFC3339。
 - “本周”等相对范围基于同一时区的真实当前时间，用日期库计算本周一和下周一边界；传给搜索前按其端点包含规则生成 RFC3339 参数，不能靠手算固定 UTC 偏移处理有夏令时的地区。
 - 交付时直接引用计算输出，保留时区；不手动改日期、不补算星期。用户不需要星期时可省略；已有明确时区且无冲突的可读时间无需额外执行转换或重复查询 DWS。
 

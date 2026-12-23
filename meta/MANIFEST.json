@@ -1,8 +1,8 @@
 {
-  "build_time": "2026-12-23T07:04:32+08:00",
-  "cards": 1838,
-  "cards_full": 1342,
-  "commands": 1332,
+  "build_time": "2026-12-24T07:06:32+08:00",
+  "cards": 1839,
+  "cards_full": 1338,
+  "commands": 1333,
   "contact": "yuweilun.ywl",
   "id": "dws-wiki",
   "language": "zh-CN",
@@ -548,7 +548,7 @@
     "skills/multi/dingtalk-aitable/references/aitable/aitable-attachment.md",
     "skills/multi/dingtalk-aitable/scripts/read_import_headers.py"
   ],
-  "pages": 382,
+  "pages": 383,
   "shortcuts": 506,
   "snapshot": {
     "anchor": "9e3a5d6f",
@@ -560,7 +560,7 @@
     "origin": "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli",
     "type": "llm-gen"
   },
-  "source_commit": "9ebbd25b8",
+  "source_commit": "c1fff15d3",
   "spec_version": "1.0",
   "tags": [
     "dingtalk",

@@ -5,9 +5,9 @@ completeness: partial
 usage: dws chat message list-topic-replies
 description: —
 example: dws chat message list-topic-replies --conversation-id <openconversation_id> --topic-id <topicId>
-source: internal/helpers/chat.go:5080
+source: internal/helpers/chat.go:5255
 visible_flags: 5
-partial_reason: missing_description
+partial_reason: unverified_flags,missing_description
 
 ## Flags
 - --conversation-id <String> required: 群会话 openconversationId (必填)

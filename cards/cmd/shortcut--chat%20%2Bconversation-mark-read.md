@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws chat +conversation-mark-read
 description: 标记消息已读（该消息及之前的消息都标记为已读）
-source: internal/shortcut/chat/chat_conversation.go:985
+source: internal/shortcut/chat/chat_conversation.go:934
 visible_flags: 2
 
 ## Flags

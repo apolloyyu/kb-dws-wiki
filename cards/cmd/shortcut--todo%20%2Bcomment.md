@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws todo +comment
 description: 添加待办评论并读回验证
-source: internal/shortcut/todo/lifecycle.go:332
+source: internal/shortcut/todo/lifecycle.go:329
 visible_flags: 2
 
 ## Flags

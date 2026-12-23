@@ -4,7 +4,7 @@ kind: command
 completeness: full
 usage: dws whiteboard template
 description: 独立白板模板管理
-source: internal/helpers/whiteboard_template.go:21
+source: internal/helpers/whiteboard_template.go:23
 visible_flags: 0
 
 ## Flags

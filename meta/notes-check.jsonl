@@ -1,11 +1,11 @@
 {"note": "calendar-agenda-completeness.md", "kind": "code", "arg": "skills/multi/dingtalk-calendar/scripts/calendar_today_agenda.py | def select_calendars", "ok": true, "detail": "", "line": 86}
 {"note": "calendar-agenda-completeness.md", "kind": "code", "arg": "skills/multi/dingtalk-calendar/scripts/calendar_today_agenda.py | MAX_PAGES = 20", "ok": true, "detail": "", "line": 23}
 {"note": "calendar-agenda-completeness.md", "kind": "code", "arg": "skills/multi/dingtalk-calendar/scripts/calendar_today_agenda.py | target[\"sources\"].append(source)", "ok": true, "detail": "", "line": 250}
-{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/chatmsg.go | func ProjectMessageV1(m map[string]any, includeReactions bool)", "ok": true, "detail": "", "line": 434}
-{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/chatmsg.go | func Text(m map[string]any) any", "ok": true, "detail": "", "line": 287}
-{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/chatmsg.go | func richItemTexts(node any) []string", "ok": true, "detail": "", "line": 1516}
-{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/decrypt.go | DecryptChatMessageItems decrypts encrypted message items in place before", "ok": true, "detail": "", "line": 229}
-{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/decrypt.go | messageDecryptClient == nil || messageDecryptClient.BackendReady == nil", "ok": true, "detail": "", "line": 237}
+{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/chatmsg.go | func ProjectMessageV1(m map[string]any, includeReactions bool)", "ok": true, "detail": "", "line": 455}
+{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/chatmsg.go | func Text(m map[string]any) any", "ok": true, "detail": "", "line": 300}
+{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/chatmsg.go | func richItemTexts(node any) []string", "ok": true, "detail": "", "line": 1569}
+{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/decrypt.go | DecryptChatMessageItems decrypts encrypted message items in place before", "ok": true, "detail": "", "line": 252}
+{"note": "chat-and-messaging.md", "kind": "code", "arg": "internal/shortcut/chatmsg/decrypt.go | messageDecryptClient == nil || messageDecryptClient.BackendReady == nil", "ok": true, "detail": "", "line": 260}
 {"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | **管理入口**", "ok": true, "detail": "", "line": 43}
 {"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dingtalk-cli-performing-tasks-within.md | CLI 访问管理", "ok": true, "detail": "", "line": 144}
 {"note": "cli-permission-control.md", "kind": "quote", "arg": "docs/external/open-platform/dws-permission-management-guide.md | 「DWS CLI管理」卡片右上角开关", "ok": true, "detail": "", "line": 68}
@@ -38,30 +38,30 @@
 {"note": "digital-employee.md", "kind": "quote", "arg": "docs/skills/dingtalk-tag.md | 不要回退到机器人创建流程", "ok": true, "detail": "", "line": 53}
 {"note": "digital-employee.md", "kind": "absent", "arg": "robotcode @ internal/helpers/deap_agent*.go", "ok": true, "detail": "", "line": 0}
 {"note": "event-system.md", "kind": "code", "arg": "internal/event/bus/lockfile.go | func Acquire(path string)", "ok": true, "detail": "", "line": 53}
-{"note": "event-system.md", "kind": "code", "arg": "internal/app/event_command.go | 仅 --foreground 模式生效：跳过单实例锁", "ok": true, "detail": "", "line": 422}
+{"note": "event-system.md", "kind": "code", "arg": "internal/app/event_command.go | 仅 --foreground 模式生效：跳过单实例锁", "ok": true, "detail": "", "line": 429}
 {"note": "event-system.md", "kind": "code", "arg": "internal/event/source/personal.go | emit(raw)", "ok": true, "detail": "", "line": 364}
 {"note": "event-system.md", "kind": "code", "arg": "internal/event/source/personal.go | resp := payload.NewSuccessDataFrameResponse()", "ok": true, "detail": "", "line": 342}
 {"note": "event-system.md", "kind": "code", "arg": "internal/event/source/personal.go | personal source: write ack:", "ok": true, "detail": "", "line": 370}
 {"note": "outbound-call-receipts.md", "kind": "code", "arg": "internal/helpers/outbound_call_result.go | taskIDArg = \"TASK_ID\"", "ok": true, "detail": "", "line": 64}
 {"note": "outbound-call-receipts.md", "kind": "quote", "arg": "docs/products/outbound-call.md | 已有 taskId 时使用 `detail` 查询", "ok": true, "detail": "", "line": 17}
 {"note": "rate-limit-and-backend.md", "kind": "quote", "arg": "docs/upstream/architecture.md | execute MCP JSON-RPC calls", "ok": true, "detail": "", "line": 16}
-{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/direct_runtime.go | mcp-gw.dingtalk.com", "ok": true, "detail": "", "line": 119}
-{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/server_failure_classifier.go | operation := \"tools/call\"", "ok": true, "detail": "", "line": 241}
+{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/direct_runtime.go | mcp-gw.dingtalk.com", "ok": true, "detail": "", "line": 120}
+{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/server_failure_classifier.go | operation := \"tools/call\"", "ok": true, "detail": "", "line": 242}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/api_command.go | 直接调用钉钉 OpenAPI", "ok": true, "detail": "", "line": 64}
-{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "README_zh.md | 仅通过 MCP 默认凭证登录不支持 Raw API 调用", "ok": true, "detail": "", "line": 618}
-{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/server_failure_classifier.go | if code == \"RATE_LIMIT_ERROR\"", "ok": true, "detail": "", "line": 96}
-{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/server_failure_classifier.go | 请等待 10 秒后重试", "ok": true, "detail": "", "line": 99}
+{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "README_zh.md | 仅通过 MCP 默认凭证登录不支持 Raw API 调用", "ok": true, "detail": "", "line": 622}
+{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/server_failure_classifier.go | if code == \"RATE_LIMIT_ERROR\"", "ok": true, "detail": "", "line": 97}
+{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/server_failure_classifier.go | 请等待 10 秒后重试", "ok": true, "detail": "", "line": 100}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/transport/diagnostics.go | server_error_code", "ok": true, "detail": "", "line": 362}
 {"note": "rate-limit-and-backend.md", "kind": "absent", "arg": "qps @ internal/**/*.go", "ok": true, "detail": "", "line": 0}
 {"note": "rate-limit-and-backend.md", "kind": "absent", "arg": "限流阈值 @ internal/**/*.go", "ok": true, "detail": "", "line": 0}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/transport/diagnostics.go | \"retryable\", \"server_retryable\"", "ok": true, "detail": "", "line": 64}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/transport/client.go | defaultMaxRetries    = 1", "ok": true, "detail": "", "line": 71}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/transport/client.go | statusCode == http.StatusTooManyRequests || statusCode >= http.StatusInternalServerError", "ok": true, "detail": "", "line": 1029}
-{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/runner.go | \"business_error\",", "ok": true, "detail": "", "line": 1151}
-{"note": "rate-limit-and-backend.md", "kind": "quote", "arg": "docs/products/chat/message-query.md | `--page-delay` 默认 200ms", "ok": true, "detail": "", "line": 51}
+{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/app/runner.go | \"business_error\",", "ok": true, "detail": "", "line": 1180}
+{"note": "rate-limit-and-backend.md", "kind": "quote", "arg": "docs/products/chat/message-query.md | `--page-delay` 默认 200ms", "ok": true, "detail": "", "line": 53}
 {"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/helpers/devapp_connect.go | \"user-rate-limit\", 20", "ok": true, "detail": "", "line": 673}
 {"note": "rate-limit-and-backend.md", "kind": "absent", "arg": "x-ratelimit @ internal/transport/*.go !_test.go", "ok": true, "detail": "", "line": 0}
-{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/shortcut/chat/active_conversations_result.go | details[\"retryAfter\"]", "ok": true, "detail": "", "line": 164}
+{"note": "rate-limit-and-backend.md", "kind": "code", "arg": "internal/shortcut/chat/active_conversations_result.go | details[\"retryAfter\"]", "ok": true, "detail": "", "line": 99}
 {"note": "sport-admin-and-group-binding.md", "kind": "code", "arg": "internal/helpers/sport_read.go | func newSportOrgAdminCmd()", "ok": true, "detail": "", "line": 378}
 {"note": "sport-admin-and-group-binding.md", "kind": "code", "arg": "internal/helpers/sport.go | 与 group-id 至少一个", "ok": true, "detail": "", "line": 664}
 {"note": "token-lifetime.md", "kind": "code", "arg": "pkg/config/constants.go | DefaultRefreshTokenLifetime = 30 * 24 * time.Hour", "ok": true, "detail": "", "line": 127}
@@ -79,6 +79,6 @@
 {"note": "token-lifetime.md", "kind": "code", "arg": "internal/auth/device_flow.go | elapsed >= maxPollTotalWait || elapsed >= deadline", "ok": true, "detail": "", "line": 539}
 {"note": "token-lifetime.md", "kind": "code", "arg": "internal/auth/device_flow.go | resp.ExpiresIn = 900", "ok": true, "detail": "", "line": 465}
 {"note": "token-lifetime.md", "kind": "code", "arg": "pkg/config/constants.go | DeviceFlowTimeout = 16 * time.Minute", "ok": true, "detail": "", "line": 117}
-{"note": "token-lifetime.md", "kind": "code", "arg": "internal/auth/oauth_provider.go | oauthLoginTimeout         = 5 * time.Minute", "ok": true, "detail": "", "line": 48}
-{"note": "token-lifetime.md", "kind": "code", "arg": "internal/auth/oauth_provider.go | time.NewTimer(oauthLoginTimeout)", "ok": true, "detail": "", "line": 661}
+{"note": "token-lifetime.md", "kind": "code", "arg": "internal/auth/oauth_provider.go | oauthLoginTimeout         = 5 * time.Minute", "ok": true, "detail": "", "line": 49}
+{"note": "token-lifetime.md", "kind": "code", "arg": "internal/auth/oauth_provider.go | time.NewTimer(oauthLoginTimeout)", "ok": true, "detail": "", "line": 662}
 {"note": "token-lifetime.md", "kind": "code", "arg": "pkg/config/constants.go | OAuthFlowTimeout = 6 * time.Minute", "ok": true, "detail": "", "line": 120}

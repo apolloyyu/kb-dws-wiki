@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws chat +messages-list-direct
 description: 拉取单聊会话消息
-source: internal/shortcut/chat/chat_message.go:616
+source: internal/shortcut/chat/chat_message.go:618
 visible_flags: 9
 
 ## Flags
@@ -14,7 +14,7 @@ visible_flags: 9
 - --forward <Bool>: —
 - --limit <Int>: 每页返回数量；显式页大小必须大于 0
 - --size <Int>: --limit 的旧版别名；显式页大小必须大于 0
-- --page-all <Bool>: 沿毫秒级 nextCursor 自动读取全部单聊消息；--page-limit 仅与 --page-all 一起使用且范围 1-500
+- --page-all <Bool>: 沿毫秒级 nextCursor 自动读取全部单聊消息；--page-limit 仅与 --page-all 一起使用且范围 1-500。检查 complete、stopReason、warnings，后续页失败保留 partialResul
 - --page-limit <Int>: —
 - --no-reactions <Bool>: 不输出消息 reaction（默认输出）
 

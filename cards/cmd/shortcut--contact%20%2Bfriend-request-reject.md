@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws contact +friend-request-reject
 description: 删除（忽略）指定用户发来的好友申请
-source: internal/shortcut/contact/friend.go:313
+source: internal/shortcut/contact/friend.go:277
 visible_flags: 1
 
 ## Flags

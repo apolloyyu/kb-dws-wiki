@@ -4,7 +4,7 @@ kind: shortcut
 completeness: partial
 usage: dws chat +chat-messages
 description: 读取指定群聊或单聊的消息记录，支持有界全量分页与原子 JSON 导出
-source: internal/shortcut/smart/chat_messages.go:66
+source: internal/shortcut/smart/chat_messages.go:68
 visible_flags: 30
 partial_reason: too_many_flags:30
 

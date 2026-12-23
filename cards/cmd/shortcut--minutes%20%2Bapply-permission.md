@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws minutes +apply-permission
 description: 为当前用户申请语义化的听记访问权限
-source: internal/shortcut/minutes/alignment.go:184
+source: internal/shortcut/minutes/alignment.go:189
 visible_flags: 2
 
 ## Flags

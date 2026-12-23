@@ -4,7 +4,7 @@ kind: command
 completeness: partial
 usage: dws outbound-call detail
 description: —
-source: internal/helpers/outbound_call.go:147
+source: internal/helpers/outbound_call.go:150
 visible_flags: 1
 partial_reason: missing_description
 

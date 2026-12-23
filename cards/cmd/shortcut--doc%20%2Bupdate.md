@@ -4,7 +4,7 @@ kind: shortcut
 completeness: partial
 usage: dws doc +update
 description: 追加、覆盖或按 block 精确更新文档内容
-source: internal/shortcut/doc/content_shortcuts.go:429
+source: internal/shortcut/doc/content_shortcuts.go:431
 visible_flags: 16
 partial_reason: too_many_flags:16
 

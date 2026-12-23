@@ -1,6 +1,6 @@
 ---
 source_path: "skills/multi/dingtalk-shared/references/workflow-routing.md"
-source_commit: "9ebbd25b8"
+source_commit: "c1fff15d3"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
@@ -43,7 +43,7 @@ skill 完成。
 
 - “催审批”是 OA 审批操作，走 `dingtalk-misc`，不是普通消息发送。
 - “会后/听记生成待办”优先听记场景，不是普通待办创建。
-- “安排日程/订会议室”走 calendar；“发起或预约视频会议”当前 CLI 不支持，请在钉钉客户端操作；“读取
+- “安排日程/订会议室”走 calendar；“查询视频会议参会人名单”走 `conference`（`dingtalk-misc`）；“发起实时视频会议”请在钉钉客户端操作；“读取
   会后内容”走 minutes。
 - “汇总多次会议/多个来源并生成报告”走工作汇报行动指南，不是单篇文档编辑。
 - “整理项目全部讨论”是跨源汇总；“编辑指定文档”才是单产品 doc 操作。

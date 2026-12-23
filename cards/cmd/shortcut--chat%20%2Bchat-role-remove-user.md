@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws chat +chat-role-remove-user
 description: 移除用户的指定群身份
-source: internal/shortcut/chat/chat_group.go:2337
+source: internal/shortcut/chat/chat_group.go:2032
 visible_flags: 3
 
 ## Flags

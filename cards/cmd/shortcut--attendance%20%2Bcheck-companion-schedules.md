@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws attendance +check-companion-schedules
 description: 校验出差/外出同行人的班次是否允许一起提交
-source: internal/shortcut/attendance/attendance.go:876
+source: internal/shortcut/attendance/attendance.go:894
 visible_flags: 5
 
 ## Flags

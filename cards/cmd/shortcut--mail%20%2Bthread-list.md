@@ -4,11 +4,11 @@ kind: shortcut
 completeness: full
 usage: dws mail +thread-list
 description: 列出指定邮箱文件夹下的邮件会话（thread）
-source: internal/shortcut/mail/mail.go:52
+source: internal/shortcut/mail/mail.go:55
 visible_flags: 7
 
 ## Flags
-- --email <String>: 会话所属邮箱地址
+- --email <String>: 邮箱地址，省略时取当前登录身份首个邮箱
 - --folder <String>: 邮件文件夹 ID（不是文件夹名称）
 - --limit <Int>: —
 - --cursor <String>: 分页游标，首次请求可不传

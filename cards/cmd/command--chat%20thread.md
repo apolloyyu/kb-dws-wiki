@@ -4,7 +4,7 @@ kind: command
 completeness: full
 usage: dws chat thread
 description: 群聊话题（Thread）管理
-source: internal/helpers/chat_thread.go:67
+source: internal/helpers/chat_thread.go:69
 visible_flags: 0
 
 ## Flags

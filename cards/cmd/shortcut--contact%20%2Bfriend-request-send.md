@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws contact +friend-request-send
 description: 向指定用户发起好友申请
-source: internal/shortcut/contact/friend.go:205
+source: internal/shortcut/contact/friend.go:169
 visible_flags: 2
 
 ## Flags

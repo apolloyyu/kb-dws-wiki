@@ -373,7 +373,7 @@
 {"completeness": "full", "key": "chat group invite-url", "kind": "command", "path": "cards/cmd/command--chat%20group%20invite-url.md", "product": "chat"}
 {"completeness": "full", "key": "chat group join-by-group-id", "kind": "command", "path": "cards/cmd/command--chat%20group%20join-by-group-id.md", "product": "chat"}
 {"completeness": "full", "key": "chat group join-by-invite-url", "kind": "command", "path": "cards/cmd/command--chat%20group%20join-by-invite-url.md", "product": "chat"}
-{"completeness": "full", "key": "chat group list-all", "kind": "command", "path": "cards/cmd/command--chat%20group%20list-all.md", "product": "chat"}
+{"completeness": "partial", "key": "chat group list-all", "kind": "command", "path": "cards/cmd/command--chat%20group%20list-all.md", "product": "chat"}
 {"completeness": "full", "key": "chat group list-join-validations", "kind": "command", "path": "cards/cmd/command--chat%20group%20list-join-validations.md", "product": "chat"}
 {"completeness": "full", "key": "chat group list-my-groups", "kind": "command", "path": "cards/cmd/command--chat%20group%20list-my-groups.md", "product": "chat"}
 {"completeness": "full", "key": "chat group members", "kind": "command", "path": "cards/cmd/command--chat%20group%20members.md", "product": "chat"}
@@ -465,7 +465,7 @@
 {"completeness": "full", "key": "chat mute", "kind": "command", "path": "cards/cmd/command--chat%20mute.md", "product": "chat"}
 {"completeness": "full", "key": "chat mute-at-all", "kind": "command", "path": "cards/cmd/command--chat%20mute-at-all.md", "product": "chat"}
 {"completeness": "full", "key": "chat mute-red-envelope", "kind": "command", "path": "cards/cmd/command--chat%20mute-red-envelope.md", "product": "chat"}
-{"completeness": "full", "key": "chat search", "kind": "command", "path": "cards/cmd/command--chat%20search.md", "product": "chat"}
+{"completeness": "partial", "key": "chat search", "kind": "command", "path": "cards/cmd/command--chat%20search.md", "product": "chat"}
 {"completeness": "partial", "key": "chat search-common", "kind": "command", "path": "cards/cmd/command--chat%20search-common.md", "product": "chat"}
 {"completeness": "full", "key": "chat set-top", "kind": "command", "path": "cards/cmd/command--chat%20set-top.md", "product": "chat"}
 {"completeness": "partial", "key": "chat text", "kind": "command", "path": "cards/cmd/command--chat%20text.md", "product": "chat"}
@@ -495,10 +495,8 @@
 {"completeness": "partial", "key": "chat toolbar update-custom", "kind": "command", "path": "cards/cmd/command--chat%20toolbar%20update-custom.md", "product": "chat"}
 {"completeness": "partial", "key": "completion", "kind": "command", "path": "cards/cmd/command--completion.md", "product": "completion"}
 {"completeness": "partial", "key": "conference", "kind": "command", "path": "cards/cmd/command--conference.md", "product": "conference"}
-{"completeness": "partial", "key": "conference meeting", "kind": "command", "path": "cards/cmd/command--conference%20meeting.md", "product": "conference"}
-{"completeness": "full", "key": "conference meeting reserve", "kind": "command", "path": "cards/cmd/command--conference%20meeting%20reserve.md", "product": "conference"}
 {"completeness": "partial", "key": "conference member", "kind": "command", "path": "cards/cmd/command--conference%20member.md", "product": "conference"}
-{"completeness": "full", "key": "conference member invite", "kind": "command", "path": "cards/cmd/command--conference%20member%20invite.md", "product": "conference"}
+{"completeness": "partial", "key": "conference member list", "kind": "command", "path": "cards/cmd/command--conference%20member%20list.md", "product": "conference"}
 {"completeness": "partial", "key": "contact", "kind": "command", "path": "cards/cmd/command--contact.md", "product": "contact"}
 {"completeness": "partial", "key": "contact account", "kind": "command", "path": "cards/cmd/command--contact%20account.md", "product": "contact"}
 {"completeness": "full", "key": "contact account create", "kind": "command", "path": "cards/cmd/command--contact%20account%20create.md", "product": "contact"}
@@ -865,6 +863,9 @@
 {"completeness": "full", "key": "drive upload-info", "kind": "command", "path": "cards/cmd/command--drive%20upload-info.md", "product": "drive"}
 {"completeness": "partial", "key": "ec", "kind": "command", "path": "cards/cmd/command--ec.md", "product": "ec"}
 {"completeness": "partial", "key": "ec add-resource", "kind": "command", "path": "cards/cmd/command--ec%20add-resource.md", "product": "ec"}
+{"completeness": "partial", "key": "ec connector", "kind": "command", "path": "cards/cmd/command--ec%20connector.md", "product": "ec"}
+{"completeness": "partial", "key": "ec connector call", "kind": "command", "path": "cards/cmd/command--ec%20connector%20call.md", "product": "ec"}
+{"completeness": "partial", "key": "ec connector ls", "kind": "command", "path": "cards/cmd/command--ec%20connector%20ls.md", "product": "ec"}
 {"completeness": "partial", "key": "ec ls", "kind": "command", "path": "cards/cmd/command--ec%20ls.md", "product": "ec"}
 {"completeness": "partial", "key": "ec mkdir", "kind": "command", "path": "cards/cmd/command--ec%20mkdir.md", "product": "ec"}
 {"completeness": "partial", "key": "ec retry", "kind": "command", "path": "cards/cmd/command--ec%20retry.md", "product": "ec"}

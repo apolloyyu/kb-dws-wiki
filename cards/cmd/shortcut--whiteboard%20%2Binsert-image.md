@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws whiteboard +insert-image
 description: 把本地 PNG/JPEG 插入已有文档内嵌或独立白板
-source: internal/shortcut/whiteboard/insert_image.go:71
+source: internal/shortcut/whiteboard/insert_image.go:73
 visible_flags: 8
 
 ## Flags

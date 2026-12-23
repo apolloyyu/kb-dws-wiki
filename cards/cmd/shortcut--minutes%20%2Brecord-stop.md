@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws minutes +record-stop
 description: 结束听记录音
-source: internal/shortcut/minutes/minutes.go:485
+source: internal/shortcut/minutes/minutes.go:498
 visible_flags: 2
 
 ## Flags

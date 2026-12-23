@@ -13,6 +13,7 @@ partial_reason: unverified_usage,unverified_flags,missing_description
 
 ## Related
 - dws ec add-resource
+- dws ec connector
 - dws ec ls
 - dws ec retry
 - dws ec source

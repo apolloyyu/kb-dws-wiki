@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws chat +category-list-conversations
 description: 按稳定 categoryId 列出会话分组中的会话
-source: internal/shortcut/chat/chat_conversation.go:1154
+source: internal/shortcut/chat/chat_conversation.go:1103
 visible_flags: 2
 
 ## Flags

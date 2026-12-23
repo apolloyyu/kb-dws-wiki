@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws drive +search
 description: 搜索钉盘文件
-source: internal/shortcut/drive/drive.go:244
+source: internal/shortcut/drive/drive.go:245
 visible_flags: 14
 
 ## Flags

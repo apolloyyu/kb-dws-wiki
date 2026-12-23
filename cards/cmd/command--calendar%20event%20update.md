@@ -6,7 +6,7 @@ usage: dws calendar event update
 description: Update an existing calendar event's fields such as time, title, participants, or location.
 example: dws calendar event update --id EVENT_ID --title "新标题"
 use_when: When the agent needs to reschedule or amend a previously created event.
-source: internal/helpers/calendar.go:373
+source: internal/helpers/calendar.go:378
 visible_flags: 21
 partial_reason: too_many_flags:21
 

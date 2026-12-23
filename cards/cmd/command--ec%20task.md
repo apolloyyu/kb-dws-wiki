@@ -14,6 +14,7 @@ partial_reason: unverified_flags,missing_description,missing_source
 
 ## Related
 - dws ec add-resource
+- dws ec connector
 - dws ec ls
 - dws ec mkdir
 - dws ec retry

@@ -12,6 +12,7 @@ partial_reason: unverified_usage,unverified_flags,missing_description
 - none
 
 ## Related
+- dws ec connector
 - dws ec ls
 - dws ec mkdir
 - dws ec retry

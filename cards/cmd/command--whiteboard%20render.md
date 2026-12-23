@@ -4,7 +4,7 @@ kind: command
 completeness: partial
 usage: dws whiteboard render
 description: —
-source: internal/helpers/whiteboard_render.go:31
+source: internal/helpers/whiteboard_render.go:33
 visible_flags: 3
 partial_reason: missing_description
 

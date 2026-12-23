@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws report +scheduled-list
 description: 列出我未发送的定时日志
-source: internal/shortcut/report/scheduled.go:24
+source: internal/shortcut/report/scheduled.go:25
 visible_flags: 2
 
 ## Flags

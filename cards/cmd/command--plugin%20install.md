@@ -4,7 +4,7 @@ kind: command
 completeness: partial
 usage: dws plugin install
 description: —
-example: dws plugin install --dir ./conference
+example: dws plugin install --dir ./my-plugin
 source: internal/app/plugin_cmd.go:96
 visible_flags: 2
 partial_reason: missing_description

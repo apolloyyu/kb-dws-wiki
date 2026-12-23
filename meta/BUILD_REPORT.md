@@ -1,11 +1,11 @@
 # 构建对账
 
-- 源码 commit:9ebbd25b8
-- 镜像文件:365
-- 主命令:1332(带 flags:963,归属未定:205)
+- 源码 commit:c1fff15d3
+- 镜像文件:366
+- 主命令:1333(带 flags:962,归属未定:205)
 - shortcuts:506
-- 答案卡:1838(full:1342,73.0%;partial:496)
-- 文档索引:382 篇
+- 答案卡:1839(full:1338,72.8%;partial:501)
+- 文档索引:383 篇
 
 ## 归属未定(退回源码 grep,不影响存在性判断)
 - agoal contract
@@ -75,7 +75,6 @@
 - chat message
 - chat text
 - conference
-- conference meeting
 - conference member
 - contact account
 - contact dept
@@ -141,6 +140,7 @@
 - drive publish
 - drive recycle
 - drive star
+- ec connector
 - ec source
 - ec task
 - ec task watch

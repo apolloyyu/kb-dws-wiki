@@ -3,8 +3,8 @@
 kind: shortcut
 completeness: full
 usage: dws chat +messages-list
-description: 拉取群聊会话消息
-source: internal/shortcut/chat/chat_message.go:294
+description: 拉取群聊会话消息，返回可用的 messageType 和独立 Markdown 标题 markdownTitle
+source: internal/shortcut/chat/chat_message.go:295
 visible_flags: 8
 
 ## Flags

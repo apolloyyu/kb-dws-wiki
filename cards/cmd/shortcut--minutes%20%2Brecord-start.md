@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws minutes +record-start
 description: 发起听记（开始录音）
-source: internal/shortcut/minutes/minutes.go:377
+source: internal/shortcut/minutes/minutes.go:390
 visible_flags: 1
 
 ## Flags

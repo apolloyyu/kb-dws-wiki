@@ -3,8 +3,8 @@
 kind: shortcut
 completeness: full
 usage: dws whiteboard +update
-description: 确认后更新文档内嵌或独立白板并精确读回
-source: internal/shortcut/whiteboard/whiteboard.go:277
+description: 按产品策略更新文档内嵌或独立白板并精确读回
+source: internal/shortcut/whiteboard/whiteboard.go:320
 visible_flags: 7
 
 ## Flags

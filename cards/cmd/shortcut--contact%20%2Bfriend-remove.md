@@ -4,7 +4,7 @@ kind: shortcut
 completeness: full
 usage: dws contact +friend-remove
 description: 删除指定好友
-source: internal/shortcut/contact/friend.go:363
+source: internal/shortcut/contact/friend.go:327
 visible_flags: 1
 
 ## Flags

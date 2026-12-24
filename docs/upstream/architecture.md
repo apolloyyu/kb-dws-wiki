@@ -1,6 +1,6 @@
 ---
 source_path: "docs/architecture.md"
-source_commit: "c1fff15d3"
+source_commit: "799331862"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 

@@ -1,6 +1,6 @@
 ---
 source_path: "skills/multi/dingtalk-tag/references/dingtalk-tag-index.md"
-source_commit: "799331862"
+source_commit: "9ea59823e"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 

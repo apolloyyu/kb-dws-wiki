@@ -1,6 +1,6 @@
 ---
 source_path: "skills/multi/dingtalk-wiki/references/wiki.md"
-source_commit: "9ea59823e"
+source_commit: "28b93fad9"
 layer: mirror   # 逐字镜像,正文与上游一致,勿手工修改
 ---
 
